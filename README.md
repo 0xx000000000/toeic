@@ -3,7 +3,7 @@
 Cinq TOEIC Listening & Reading blancs complets (5 × 200 questions), dans le navigateur : https://0xx000000000.github.io/toeic/
 
 - **Entraînement** : correction et explication après chaque réponse, audio réécoutable, accès direct à chaque partie.
-- **Examen** : 45 minutes d'écoute sans pause, 75 minutes de lecture, score et correction à la fin.
+- **Examen** : environ 40 minutes d'écoute sans pause, 75 minutes de lecture, score et correction à la fin.
 - **Bilan** : score estimé sur 990, réussite par partie, parties à travailler, feuille de réponses corrigée.
 
 Les réponses et les résultats restent dans le navigateur (localStorage).

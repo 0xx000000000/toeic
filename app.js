@@ -56,7 +56,7 @@ function home() {
         <label class="mode"><input type="radio" name="mode" value="train" checked><i class="bubble">A</i>
           <span><b>Entraînement</b>Correction et explication après chaque réponse. Sans chrono, l'audio se réécoute, et tu commences par la partie de ton choix.</span></label>
         <label class="mode"><input type="radio" name="mode" value="exam"><i class="bubble">B</i>
-          <span><b>Examen</b>Comme le jour J : 45 minutes d'écoute sans pause ni retour en arrière, puis 75 minutes de lecture. Score et correction à la fin.</span></label>
+          <span><b>Examen</b>Comme le jour J : environ 40 minutes d'écoute sans pause ni retour en arrière, puis 75 minutes de lecture. Score et correction à la fin.</span></label>
       </fieldset>
       <div class="actions"><button class="main">Commencer</button><button type="button" id="sound">Tester le son</button></div>
     </form>
