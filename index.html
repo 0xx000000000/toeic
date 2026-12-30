@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TOEIC blanc</title>
+<meta name="description" content="Cinq TOEIC Listening & Reading blancs complets, avec audio, correction et bilan par partie.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><circle cx='16' cy='16' r='13' fill='%233b3f4a' stroke='%235a6cb8' stroke-width='3'/></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible+Next:wght@400;600;800&family=Literata:opsz,wght@7..72,400;7..72,600&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header id="bar" hidden>
+  <select id="part" aria-label="Aller à une partie"></select>
+  <audio id="audio" controls preload="auto"></audio>
+  <progress id="prog" max="1" value="0" aria-label="Avancement de l'audio"></progress>
+  <span id="clock" role="timer" aria-label="Temps restant"></span>
+  <button id="open-sheet"></button>
+  <button id="quit">Quitter</button>
+</header>
+<main id="app"></main>
+<dialog id="sheet" aria-label="Feuille de réponses"></dialog>
+<noscript>Ce site a besoin de JavaScript pour lancer les épreuves.</noscript>
+<script type="module" src="app.js"></script>
+</body>
+</html>

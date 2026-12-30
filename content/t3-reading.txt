@@ -1,0 +1,876 @@
+=== P5
+
+The new headquarters is ------- larger than the previous one.
+significantly
+significant
+signify
+significance
+! [forme] Un adverbe modifie le comparatif « larger ».
+
+Ms. Rossi will be out of the office ------- Wednesday.
+until
+by
+within
+since
+! [préposition] « until » : l'absence se prolonge jusqu'à mercredi. « by » indiquerait une date limite.
+
+Guests can request extra pillows ------- calling the front desk.
+by
+for
+with
+to
+! [préposition] « by + -ing » exprime le moyen.
+
+The contract must be signed by both ------- before work can begin.
+parties
+portions
+parts
+partitions
+! [vocabulaire] « both parties » : les deux parties d'un contrat.
+
+The seminar was so popular that the organizers ------- to repeat it next month.
+have decided
+decides
+deciding
+to decide
+! [verbe] Verbe conjugué au pluriel, en lien avec le présent : present perfect.
+
+Mr. Kang's suggestions were more useful than -------.
+mine
+my
+me
+myself
+! [pronom] Pronom possessif : « mine » = « my suggestions ».
+
+Our prices are ------- lower than those of our competitors.
+consistently
+consistent
+consistency
+consist
+! [forme] Un adverbe est nécessaire devant « lower ».
+
+------- you need further assistance, please do not hesitate to contact us.
+Should
+Would
+Could
+Had
+! [connecteur] « Should you need... » : inversion équivalente à « If you need ».
+
+The company is seeking a sales representative with ------- communication skills.
+excellent
+excel
+excellently
+excellence
+! [forme] Un adjectif précède « communication skills ».
+
+All the food was prepared ------- a team of local chefs.
+by
+of
+from
+in
+! [préposition] Complément d'agent de la voix passive : « by ».
+
+The store's parking area is ------- for customers only.
+reserved
+observed
+deserved
+preserved
+! [vocabulaire] « reserved for » : réservé à.
+
+Before ------- the machine, make sure the safety cover is closed.
+starting
+start
+started
+starts
+! [verbe] Après la préposition « before », on emploie la forme en -ing.
+
+The architect showed us two designs, but ------- of them met our needs.
+neither
+nobody
+either
+both
+! [pronom] Deux éléments et un sens négatif après « but » : « neither of them ».
+
+The number of online subscribers ------- by ten percent last year.
+grew
+grow
+has grown
+growing
+! [verbe] « last year » impose le prétérit.
+
+The hiring committee was impressed by the candidate's ------- of the industry.
+knowledge
+knowing
+known
+knowledgeable
+! [forme] Un nom est attendu après « candidate's ».
+
+Please read the instructions carefully ------- you assemble the bookcase.
+before
+unless
+whereas
+in spite of
+! [connecteur] Lire avant de monter le meuble.
+
+The café is located directly ------- the street from the library.
+across
+opposite
+against
+through
+! [préposition] « across the street from » : de l'autre côté de la rue.
+
+The hotel offers a ------- breakfast for all guests, at no extra charge.
+complimentary
+complementary
+compliment
+complete with
+! [vocabulaire] « complimentary » : offert. « complementary » signifie complémentaire.
+
+The factory has been operating at full ------- since March.
+capacity
+capable
+ability
+capacitor
+! [vocabulaire] « at full capacity » : à plein régime.
+
+The editor requested that the article ------- shortened by two paragraphs.
+be
+is
+was
+being
+! [verbe] Après « request that », on emploie le subjonctif : base verbale « be ».
+
+Employees are ------- to wear identification badges at all times.
+expected
+expecting
+expectant
+expectation
+! [forme] « be expected to » : être tenu de.
+
+------- his lack of experience, Mr. Doyle was offered the position.
+In spite of
+Even though
+Because
+As long as
+! [connecteur] « in spite of » + nom exprime la concession.
+
+The deadline for submitting entries has been ------- to October 15.
+extended
+expanded
+enlarged
+exceeded
+! [vocabulaire] « extend a deadline » : reporter une date limite.
+
+The report compares the results ------- the two studies.
+of
+on
+at
+to
+! [préposition] « the results of the studies » : les résultats des études.
+
+The city council meets ------- to discuss local issues.
+regularly
+regular
+regulate
+regularity
+! [forme] Un adverbe modifie le verbe « meets ».
+
+Ms. Haddad prefers to answer customer inquiries -------, rather than leaving them to her assistant.
+herself
+hers
+her
+she
+! [pronom] Pronom d'insistance : elle-même.
+
+We are pleased to ------- you that your application has been accepted.
+inform
+announce
+explain
+mention
+! [vocabulaire] « inform someone that ». Les autres verbes demandent « to you ».
+
+The train to Lyon ------- from platform three in ten minutes.
+departs
+departing
+to depart
+departure
+! [verbe] Il faut un verbe conjugué ; le présent simple s'emploie pour les horaires.
+
+The film received mixed reviews; -------, it was a success at the box office.
+nevertheless
+therefore
+moreover
+otherwise
+! [connecteur] Contraste entre critiques mitigées et succès : « néanmoins ».
+
+This jacket is made from ------- materials, so it is better for the environment.
+recycled
+recycle
+recycling
+recycles
+! [forme] Participe passé employé comme adjectif : des matériaux recyclés.
+
+=== P6
+
+# notice
+## To our customers
+Since opening in 1989, Rialto Hardware has been proud to serve this neighborhood. We are now preparing for the future. From July 6 to July 20, our store will be closed [1] we install new shelves and lighting. During this time, you can still place orders by telephone. [2]. Our staff will bring your items to the side door, so you will not even have to leave your car.
+We will celebrate our [3] on July 21 with live music and special offers. We hope to see you there, and we thank you for your [4] support over the years.
+?
+while
+during
+from
+until then
+! [connecteur] « while » + sujet + verbe : pendant que nous installons.
+?
+These can be picked up between 9 A.M. and 5 P.M.
+Our telephone was invented in the nineteenth century.
+All our employees will be on vacation.
+We do not accept orders from new customers.
+! « These » reprend « orders », et la suite explique comment récupérer les articles.
+?
+reopening
+reopen
+reopened
+reopens
+! [forme] Un nom est attendu après « our ».
+?
+loyal
+royal
+legal
+lawful
+! [vocabulaire] « loyal support » : soutien fidèle.
+
+# e-mail
+To: Danika Weber
+From: Hugo Salas
+Subject: Conference presentation
+Hi Danika,
+I have just heard that our presentation has been [1] for the conference in Vienna. Congratulations! They received over two hundred proposals, so this is a real achievement.
+We have twenty minutes, plus ten for questions. I suggest that you present the research, [2] I talk about the results. [3]. That way, we will have time to practice in front of the team.
+The organizers will pay for the hotel, but we have to book [4] own flights. Shall I look for some?
+Hugo
+?
+selected
+selecting
+selection
+select
+! [verbe] « has been selected » : voix passive.
+?
+and
+or
+nor
+yet
+! [connecteur] « and » relie les deux tâches réparties entre eux.
+?
+Let's try to finish the slides by the end of March.
+Vienna is famous for its music.
+The hotel has a large swimming pool.
+I have never been to a conference.
+! « That way, we will have time to practice » découle de la date proposée.
+?
+our
+ours
+us
+ourselves
+! [pronom] « our own flights » : adjectif possessif devant « own ».
+
+# article
+## Buses to run through the night
+From September, passengers in Kelford will no longer have to worry about [1] the last bus home. The city's transport department has announced that four bus lines will run all night on Fridays and Saturdays.
+The decision follows a six-month trial on Line 7, which was more successful than [2]. "We thought we would carry young people going home from concerts," said department head Paula Reinholt. "[3]. We will be hiring twelve new drivers, and a ticket will cost the [4] as during the day."
+?
+missing
+losing
+leaving
+wasting
+! [vocabulaire] « miss the bus » : rater le bus.
+?
+expected
+expecting
+expect
+expectation
+! [forme] « than expected » : que prévu.
+?
+But many of our passengers were nurses and bakers.
+The concerts usually end at eleven o'clock.
+Bus drivers need a special license.
+Our office is next to the bus station.
+! La citation corrige l'attente initiale (« We thought... ») par un contraste.
+?
+same
+similar
+equal
+like
+! [vocabulaire] « the same as » : le même prix que.
+
+# letter
+Dear Ms. Anand,
+Thank you for applying for the position of laboratory assistant. We were very impressed by your qualifications, and we would like to invite you to [1] interview on Tuesday, May 6, at 11 A.M. The interview will last [2] one hour and will be followed by a tour of the laboratory.
+[3]. If you are traveling by car, please use the entrance on Tower Street, where there is parking for visitors.
+Please confirm [4] you are able to attend by calling 555-0128.
+We look forward to meeting you.
+Sincerely,
+Jonas Keller
+?
+an
+the
+any
+some
+! [pronom] Première mention d'un nom singulier dénombrable commençant par une voyelle : « an ».
+?
+approximately
+approximate
+approximation
+approximating
+! [forme] Un adverbe modifie « one hour ».
+?
+Our building is a five-minute walk from Hill Station.
+The previous assistant moved to another city.
+Laboratories must be kept clean.
+We have already chosen another candidate.
+! La phrase donne l'accès à pied, et la suivante l'accès en voiture.
+?
+whether
+although
+about
+despite
+! [connecteur] « confirm whether » : confirmer si.
+
+=== P7
+
+# coupon
+## Marigold Café
+Buy any breakfast and get a second one at half price
+Valid Monday to Thursday, 7–11 A.M., at our Elm Street and Harbor locations
+Not valid on public holidays or together with other offers. One coupon per table.
+Expires March 31
+? When can the coupon be used?
+On a Tuesday morning
+On a Friday morning
+On a Wednesday afternoon
+On a public holiday
+! Valable du lundi au jeudi de 7 h à 11 h.
+? What is suggested about Marigold Café?
+It has more than one location.
+It has recently opened.
+It serves dinner.
+It is closed on weekends.
+! « at our Elm Street and Harbor locations ».
+
+# text-message chain
+Ellis Grant (10:05 A.M.) I'm at the paper store. They don't have the cream color you wanted for the invitations. White or light gray?
+Yuna Seo (10:06 A.M.) Hmm. How does the gray look?
+Ellis Grant (10:07 A.M.) Quite elegant, actually. It feels thicker, too.
+Yuna Seo (10:08 A.M.) Then go for it. Can you get 150 sheets? We added twenty guests this morning.
+Ellis Grant (10:09 A.M.) They only come in packs of 100.
+Yuna Seo (10:10 A.M.) Two packs, then. We can use the rest for the menus.
+? At 10:08 A.M., what does Ms. Seo mean when she writes, "Then go for it"?
+Mr. Grant should buy the gray paper.
+Mr. Grant should go to another store.
+Mr. Grant should ask for a discount.
+Mr. Grant should wait for the cream paper.
+! Elle approuve le papier gris qu'il trouve élégant.
+? What does Ms. Seo plan to do with the extra paper?
+Print menus
+Return it to the store
+Send more invitations
+Give it to a colleague
+! « We can use the rest for the menus ».
+
+# notice
+## Attention, gym members
+The changing rooms on the lower level will be painted on Wednesday, January 22. Please use the ones next to the climbing wall on that day. Lockers on the lower level must be empty by 9 P.M. on Tuesday. Anything left inside will be stored at reception.
+All classes will take place as usual, but yoga will be moved to Studio 2 because of the smell of the paint.
+? What are members asked to do before Wednesday?
+Empty their lockers
+Sign up for a class
+Pay at reception
+Return their keys
+! « Lockers... must be empty by 9 P.M. on Tuesday ».
+? What will be different about the yoga class on Wednesday?
+Its location
+Its instructor
+Its length
+Its starting time
+! « yoga will be moved to Studio 2 ».
+
+# e-mail
+To: Gregory Tan
+From: customer.care@northlight-camera.example
+Date: July 14
+Subject: Your camera
+Dear Mr. Tan,
+We have received your camera and examined it. The problem you described is caused by sand inside the lens. Damage of this kind is not covered by the guarantee.
+We can clean the lens for $75 or replace it for $190. If you prefer not to have it repaired, we will return the camera to you free of charge.
+Please let us know your decision by July 28.
+Northlight Customer Care
+? What caused the problem with the camera?
+Sand
+Water
+A fall
+An old battery
+! « caused by sand inside the lens ».
+? What is Mr. Tan asked to do?
+Choose an option
+Send the camera
+Extend a guarantee
+Provide a photograph
+! Nettoyer, remplacer ou renvoyer : il doit communiquer sa décision.
+
+# article
+## A second life for theater costumes
+When the Grand Opera of Marlis cleaned out its storerooms last winter, it found more than 4,000 costumes that no one had worn for decades. Rather than throw them away, it decided to hold a sale.
+"We thought a few collectors might come," said costume manager Birgit Halvorsen. By seven in the morning, the line went around the block. Film companies bought entire racks of uniforms, while one man left with a dragon.
+The sale raised €92,000. The money will be used to train three young tailors, since the opera's two current tailors, both in their sixties, plan to retire soon.
+? Why did the opera hold a sale?
+To clear out unused items
+To pay for a new building
+To celebrate an anniversary
+To attract young singers
+! Les réserves contenaient 4 000 costumes que personne ne portait plus.
+? What is suggested about the sale?
+It attracted more people than expected.
+It lasted an entire week.
+It was only for film companies.
+It took place in the evening.
+! On attendait « a few collectors », mais la file faisait le tour du pâté de maisons.
+? What will the money be used for?
+Training new employees
+Buying new costumes
+Repairing the storerooms
+Producing a film
+! « to train three young tailors ».
+
+# information
+## Using the self-service kiosk
+Collect your car in three easy steps.
+Step 1. Scan your reservation code. If you have booked by telephone, enter your last name and date of birth instead.
+Step 2. Insert your driver's license, and look into the camera so that we can check your identity.
+Step 3. Choose your insurance and pay. The kiosk will then give you a key and a map showing where your car is parked.
+Please photograph the car from all sides before you drive away. If you notice any damage, press the red button on the key to speak to a member of our team. The kiosk accepts cards only. If you want to pay in cash, please go to the counter in Terminal 1.
+? Who is the information most likely for?
+People who are renting a car
+People who are selling a car
+People who are checking in for a flight
+People who are taking a driving test
+! Retrait de voiture avec réservation : des clients d'une agence de location.
+? What are customers advised to do before driving away?
+Take pictures
+Fill the tank
+Return the map
+Call the office
+! « photograph the car from all sides ».
+? Why would a customer go to Terminal 1?
+To use cash
+To report damage
+To collect a key
+To change a reservation
+! La borne n'accepte que les cartes.
+
+# e-mail
+To: All employees
+From: Sunita Rao
+Date: November 12
+Subject: Winter clothing drive
+Dear colleagues,
+Thank you for making last year's clothing drive such a success. We collected 640 coats, which were given to families through the charity Warm Start. This year, our goal is 800.
+Boxes will be placed next to the elevators on every floor from November 18 to December 6. We are looking for clean coats, scarves, and gloves in good condition. Children's sizes are needed most. Please do not leave shoes, as Warm Start has no space to store them.
+We also need three people with a large car to help take the boxes to the charity on December 9. If you can help, please reply to this message.
+Sunita Rao
+? What is stated about last year's event?
+Hundreds of coats were donated.
+It did not reach its goal.
+It was organized by another company.
+It took place in the spring.
+! « We collected 640 coats ».
+? What should NOT be put in the boxes?
+Shoes
+Scarves
+Gloves
+Coats for children
+! « Please do not leave shoes ».
+? What does Ms. Rao need volunteers to do?
+Transport boxes
+Wash clothes
+Sort items by size
+Collect money
+! Trois personnes avec une grande voiture pour porter les cartons à l'association.
+
+# article
+## The bridge that sings
+Residents of Oldenmoor have been complaining about a strange sound since April. On windy evenings, the town's new footbridge produces a low note that can be heard up to a kilometer away. —[1]—.
+Engineers believe that the sound is caused by the thin metal bars on both sides of the bridge. When the wind comes from the west, the bars vibrate like the strings of a guitar. —[2]—. "It is completely safe," said the bridge's designer, Marek Dvorak. "But I understand that people want to sleep."
+The town has asked Mr. Dvorak's firm to solve the problem before winter. One idea is to attach small rubber rings to every second bar. —[3]—. This would cost about $15,000.
+Not everyone wants the bridge to be silent, however. A local composer, Anneli Roos, has recorded it and used the sound in a piece for orchestra. —[4]—. It will be performed at the town hall on October 4.
+? What is the article mainly about?
+An unusual noise
+A new concert hall
+A dangerous road
+A guitar maker
+! Un pont piéton qui émet une note par grand vent.
+? According to the article, when does the problem occur?
+When the wind blows from a certain direction
+When many people cross the bridge
+When the temperature falls
+When it rains heavily
+! « When the wind comes from the west ».
+? What is Mr. Dvorak's firm expected to do?
+Find a solution before winter
+Build a second bridge
+Pay the residents
+Perform at the town hall
+! « solve the problem before winter ».
+?< Tests on a model suggest that this would stop the vibration.
+[3]
+! « this » renvoie à l'idée des anneaux en caoutchouc : position [3].
+
+# online chat discussion
+Amir Hosseini (11:20 A.M.) Has anyone heard from the hotel in Porto about our sales meeting?
+Lucia Ferro (11:22 A.M.) Yes, just now. They can give us 45 rooms from the 9th to the 12th, but the conference hall is only free from the 10th.
+Amir Hosseini (11:23 A.M.) So we'd lose the first day.
+Greta Olin (11:25 A.M.) Not necessarily. We could use the 9th for team activities. People have been asking for something outdoors since last year.
+Lucia Ferro (11:26 A.M.) There's a company that does boat trips on the river. It's fifty euros per person.
+Amir Hosseini (11:27 A.M.) That's a lot for 45 people. What would we have paid for the hall that day?
+Lucia Ferro (11:29 A.M.) Let me look. Two thousand one hundred.
+Greta Olin (11:30 A.M.) So it's nearly the same.
+Amir Hosseini (11:31 A.M.) I can live with that. Lucia, please confirm with the hotel. Greta, can you talk to the boat company?
+Greta Olin (11:32 A.M.) Will do. I'll ask if they offer lunch on board as well.
+? What are the writers planning?
+A company meeting in another city
+A family vacation
+The opening of a hotel
+A sports competition
+! « our sales meeting » dans un hôtel à Porto.
+? What problem does Ms. Ferro mention?
+A room is not available on one of the dates.
+The hotel has too few bedrooms.
+A boat trip has been canceled.
+The price of the rooms has increased.
+! La salle de conférence n'est libre qu'à partir du 10.
+? At 11:31 A.M., what does Mr. Hosseini mean when he writes, "I can live with that"?
+He accepts the cost.
+He plans to move to Porto.
+He will share a room.
+He enjoys boat trips.
+! Le bateau coûte presque autant que la salle : le montant est acceptable.
+? What will Ms. Olin ask about?
+A meal
+A discount
+A larger boat
+A parking space
+! « I'll ask if they offer lunch on board ».
+
+# article
+## Slow and steady
+In an industry where phones are replaced every two years, Tomasz Wilk sells one that is meant to last for ten. His company, Longview, has no advertising budget and only nineteen employees, yet it has shipped 300,000 phones since 2019.
+The secret is a small screwdriver. It comes in the box, and with it, anyone can open the phone and change the battery, the screen, or the camera in a few minutes. Spare parts are sold on the company's website for as little as $12.
+Mr. Wilk, a former repair technician, says he was tired of telling customers that it would be cheaper to buy a new device. "I felt like a doctor who could only recommend funerals," he jokes.
+Critics point out that the phone is heavier than its rivals and that its camera is average. Mr. Wilk does not argue. "If you want the best camera, buy a camera," he says. Next year, the company will apply the same idea to laptops.
+? What is special about the Longview phone?
+It is easy to repair.
+It is the lightest on the market.
+It has an excellent camera.
+It is replaced for free every two years.
+! Un tournevis fourni permet de changer soi-même les pièces.
+? What did Mr. Wilk do before he started his company?
+He repaired phones.
+He worked as a doctor.
+He sold cameras.
+He wrote advertisements.
+! « a former repair technician ».
+? The word "average" in paragraph 4 is closest in meaning to
+ordinary
+total
+medium-sized
+broken
+! « average camera » : un appareil photo moyen, ordinaire.
+? What is Longview planning to do?
+Produce another type of device
+Hire more technicians
+Lower the price of its phones
+Open repair shops
+! « apply the same idea to laptops ».
+
+# flyer
+## Oakridge Neighborhood Clean-up and Swap
+Saturday, April 26, in Oakridge Park
+| Time | Activity
+| 9:00–11:30 | Clean-up (gloves and bags provided)
+| 11:30–12:30 | Free lunch for helpers
+| 12:30–3:00 | Swap market: bring something, take something
+| 3:00 | Raffle
+For the swap market, please bring items that are clean and working. Large furniture cannot be accepted. Bring a photo of it instead, and pin it to our board.
+Questions? Contact Dale Pritchard at 555-0136.
+# e-mail
+To: Dale Pritchard
+From: Mei-ling Chu
+Date: April 28
+Subject: Thank you!
+Dear Mr. Pritchard,
+My family moved to Oakridge only last month, and Saturday's event was a wonderful way to meet people. My sons filled six bags with rubbish and were very proud of themselves. The vegetable curry was so good that I asked the cook for the recipe.
+I pinned up a picture of our old piano, and by the end of the day, three people had called me. It will go to the primary school next week.
+I have one suggestion. A lot of people brought books, but they were in boxes under the tables and hard to see. I work at a library, and I would be happy to organize a proper book table next year.
+Best wishes,
+Mei-ling Chu
+? What is indicated about the clean-up?
+Equipment was supplied.
+It lasted all day.
+It was only for adults.
+It took place on a street.
+! « gloves and bags provided ».
+? What did Ms. Chu most likely do between 11:30 and 12:30?
+She had lunch.
+She pinned up a photo.
+She took part in a raffle.
+She looked at books.
+! Elle a goûté le curry servi aux bénévoles pendant ce créneau.
+? Why did Ms. Chu bring a photo of the piano?
+Because large items were not allowed
+Because the piano was broken
+Because it had already been sold
+Because she lives far from the park
+! Les gros meubles n'étaient pas acceptés, mais une photo l'était.
+? What is suggested about Ms. Chu?
+She is new to the area.
+She teaches at a primary school.
+She cooked for the event.
+She knew Mr. Pritchard before the event.
+! « My family moved to Oakridge only last month ».
+? What does Ms. Chu offer to do?
+Arrange books at a future event
+Donate boxes
+Provide a recipe
+Lead the next clean-up
+! « organize a proper book table next year ».
+
+# e-mail
+To: Hana Kobayashi
+From: Luis Ortega, Ortega Interiors
+Date: September 8
+Subject: Offer for your dental practice
+Dear Ms. Kobayashi,
+Thank you for showing me your practice on Friday. Here is my offer for the waiting room.
+| Work | Price
+| Painting walls and ceiling | $1,400
+| Wooden floor | $3,200
+| Twelve chairs | $1,900
+| Children's corner | $650
+The work would take eight days. As you suggested, we could do it while you are on vacation in October. If you sign before September 30, I will include new curtains at no cost.
+Luis Ortega
+# e-mail
+To: Luis Ortega
+From: Hana Kobayashi
+Date: September 15
+Subject: RE: Offer for your dental practice
+Dear Mr. Ortega,
+Your offer looks good, and I would like to go ahead. I have two changes, however. My assistant pointed out that a wooden floor would be noisy, and patients next door are already nervous enough! Could you suggest something softer? Also, we would like to keep our own chairs. They were only bought last year.
+My vacation is from October 13 to 24. My assistant, Joel, will be there every morning to let your team in.
+I will sign the contract as soon as I receive the new price.
+Hana Kobayashi
+? What did Mr. Ortega do before writing his e-mail?
+He visited the practice.
+He sent a contract.
+He bought some curtains.
+He had an appointment with a dentist.
+! « Thank you for showing me your practice on Friday ».
+? What part of the offer does Ms. Kobayashi no longer want?
+The chairs
+The painting
+The children's corner
+The curtains
+! Elle garde ses propres chaises.
+? Why does Ms. Kobayashi want a different type of floor?
+To reduce noise
+To save money
+To match the walls
+To make cleaning easier
+! « a wooden floor would be noisy ».
+? What can be inferred about the curtains?
+Ms. Kobayashi may receive them for free.
+They will cost $650.
+They were chosen by Joel.
+They will be delivered on September 8.
+! Offerts si elle signe avant le 30 septembre, ce qu'elle semble prête à faire.
+? What will Joel do during Ms. Kobayashi's vacation?
+Open the door for workers
+Treat patients
+Choose the paint
+Sign a contract
+! « will be there every morning to let your team in ».
+
+# Web page
+## Fjordline Ferries: Summer Pass
+Travel as much as you like from June 1 to August 31.
+| Pass | Price | Includes
+| Walker | €90 | One person
+| Cyclist | €120 | One person and a bicycle
+| Driver | €310 | One car and up to two people
+| Family | €390 | One car and up to five people
+Passes are not valid on the night ferry to Skagen. Dogs travel free. A lost pass can be replaced for €10.
+# e-mail
+To: help@fjordline.example
+From: Astrid Nyman
+Date: June 20
+Subject: Two questions
+Hello,
+My husband and I bought a Driver Pass three weeks ago. We love it, and we have already been to four islands. In July, my sister and her daughter are coming to stay with us, and we would like to take them along in our car. Can we change our pass, or do we have to buy a new one?
+Second, on Sunday, the 9 A.M. ferry to Lyngholm left ten minutes early, and we had to wait three hours for the next one. We were not the only people on the quay. Is there anything you can do about that?
+Astrid Nyman
+# e-mail
+To: Astrid Nyman
+From: Fjordline Ferries
+Date: June 21
+Subject: RE: Two questions
+Dear Ms. Nyman,
+Thank you for your message. You can change to the Family Pass at any time by paying the difference in price. Simply show your current pass at any of our ticket offices.
+I am very sorry about what happened on Sunday. I have checked, and you are right. The captain wanted to leave before a storm arrived, but the passengers should have been told. To apologize, I would like to offer you a free dinner on board for the whole party when your guests are here. Your voucher is attached.
+We hope you enjoy the rest of your summer.
+Kristian Dahl
+? What is true about all the passes?
+They cannot be used on the ferry to Skagen.
+They include a bicycle.
+They are valid for one month.
+They cost more in July.
+! « Passes are not valid on the night ferry to Skagen ».
+? How much will Ms. Nyman have to pay to change her pass?
+€80
+€10
+€120
+€390
+! 390 − 310 = 80 €.
+? What does Ms. Nyman complain about?
+A ferry that departed too soon
+A dirty cabin
+A high price
+A lost pass
+! Le ferry de 9 h est parti dix minutes en avance.
+? According to Mr. Dahl, why did the captain change the departure time?
+Because of the weather
+Because of a mechanical problem
+Because the ferry was full
+Because a passenger was ill
+! « The captain wanted to leave before a storm arrived ».
+? How many people will most likely receive a free dinner?
+Four
+Two
+Three
+Five
+! Mme Nyman, son mari, sa sœur et sa nièce.
+
+# job advertisement
+## Museum guide, Hallstead Maritime Museum
+We are looking for a part-time guide for our summer season (May to September). You will lead three tours a day for groups of up to 25 visitors and answer their questions.
+We offer: 24 hours a week, including one weekend day; $21 per hour; free entry to all museums in the city.
+We expect: a clear voice, good knowledge of local history, and fluent English. Other languages are welcome.
+No experience as a guide? No problem. We provide a two-week training course in April.
+Apply by March 1 to Noelle Achebe, nachebe@hallstead-museum.example.
+# e-mail
+To: Noelle Achebe
+From: Patrick Lamont
+Date: February 20
+Subject: Guide position
+Dear Ms. Achebe,
+I retired last year after thirty years as a ship's engineer, and I would love to work at your museum. I grew up in Hallstead, and my grandfather worked at the shipyard shown in your main exhibition. I have never been a guide, but I have trained many young engineers, so I am used to explaining difficult things in simple words.
+There is one problem. I sing in a choir, and we have concerts every Sunday in the summer. Saturdays are not an issue.
+Patrick Lamont
+# e-mail
+To: Patrick Lamont
+From: Noelle Achebe
+Date: February 27
+Subject: RE: Guide position
+Dear Mr. Lamont,
+Your letter made our whole team smile. We would be very happy to have you. The day you are free is our busiest, so that works perfectly.
+I have a question for you. We own an engine from 1920 that has not worked since the 1960s. Would you take a look at it during your training? If there is any chance of getting it to run again, visitors would love it.
+The training starts on April 7. Please bring a copy of your passport and your bank details on the first day.
+Noelle Achebe
+? What is mentioned about the position?
+It is seasonal.
+It is full-time.
+It requires experience as a guide.
+It includes accommodation.
+! « our summer season (May to September) ».
+? What requirement does Mr. Lamont show that he meets by mentioning his childhood?
+Knowledge of the area's history
+A clear voice
+The ability to speak English
+Availability on weekends
+! Il a grandi à Hallstead et son grand-père y travaillait au chantier naval.
+? What day will Mr. Lamont most likely work every week?
+Saturday
+Sunday
+Monday
+Friday
+! Il chante le dimanche, mais les samedis ne posent pas de problème.
+? In the first e-mail, the word "issue" in paragraph 2 is closest in meaning to
+difficulty
+publication
+topic
+result
+! « Saturdays are not an issue » : ne posent pas de problème.
+? What does Ms. Achebe ask Mr. Lamont to do?
+Examine an old engine
+Train other guides
+Sing for visitors
+Send his passport by mail
+! « Would you take a look at it during your training? »
+
+# notice
+## Maple Street Community Garden: plots available
+We have four free plots for the coming season.
+| Plot | Size | Notes
+| 3 | 20 m² | Shade in the afternoon
+| 8 | 35 m² | Next to the water tap
+| 11 | 20 m² | Full sun
+| 15 | 50 m² | Full sun, greenhouse
+Yearly rent is $2 per square meter. Members must help with common work for four hours a month. Please write to Gerda Lund by February 10.
+# e-mail
+To: Gerda Lund
+From: Omar Siddiqui
+Date: February 3
+Subject: Garden plot
+Dear Ms. Lund,
+I would like to rent a plot in the community garden. I want to grow tomatoes and melons, so I need as much sun as possible. I have never had a garden, and I think 50 square meters would be too much work for me.
+I am a carpenter, so I could do my four hours by building or repairing things. I noticed that the fence near the gate is falling down.
+Is it possible to visit the garden before I decide?
+Omar Siddiqui
+# e-mail
+To: Omar Siddiqui
+From: Gerda Lund
+Date: February 5
+Subject: RE: Garden plot
+Dear Mr. Siddiqui,
+A carpenter! We have been waiting for someone like you for years. The plot you want is yours if you like it. You can see it on Sunday between 2 and 4 P.M., when I am always there.
+Your neighbor would be Mrs. Petrova, who has won prizes for her tomatoes. She gives advice whether you ask for it or not, and she is always right.
+One more thing. We turn the water on only at the end of April, so please do not plant anything before then.
+Gerda Lund
+? How much rent will Mr. Siddiqui probably pay per year?
+$40
+$20
+$70
+$100
+! Parcelle 11 : 20 m² en plein soleil à 2 $ le mètre carré.
+? What does Mr. Siddiqui offer to do?
+Repair a fence
+Teach carpentry
+Build a greenhouse
+Water the plants
+! Il propose de faire ses heures en réparant, et cite la clôture abîmée.
+? What does Ms. Lund suggest that Mr. Siddiqui do?
+Visit on Sunday
+Rent a larger plot
+Buy a prize-winning plant
+Send a payment
+! « You can see it on Sunday between 2 and 4 P.M. »
+? What is implied about Mrs. Petrova?
+She knows a lot about growing vegetables.
+She does not like visitors.
+She is leaving the garden.
+She is a carpenter.
+! Elle a remporté des prix pour ses tomates et donne toujours de bons conseils.
+? Why should Mr. Siddiqui wait until the end of April?
+Water is not available before then.
+The plot is being used by someone else.
+The gate is locked in winter.
+Ms. Lund will be away.
+! « We turn the water on only at the end of April ».

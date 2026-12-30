@@ -1,0 +1,872 @@
+=== P5
+
+Mr. Novak is responsible for ------- new staff members in the Prague office.
+training
+train
+trained
+trainer
+! [verbe] Après la préposition « for », on emploie la forme en -ing.
+
+The museum offers guided tours in ------- languages, including Arabic and Mandarin.
+several
+every
+much
+each
+! [vocabulaire] « several » + nom pluriel. « every » et « each » précèdent un singulier.
+
+Passengers should keep their seat belts fastened ------- the captain turns off the sign.
+until
+since
+during
+by
+! [connecteur] « until » + proposition : jusqu'à ce que.
+
+The new packaging is not only attractive ------- environmentally friendly.
+but also
+as well
+and also
+in addition
+! [connecteur] « not only... but also... » : non seulement... mais aussi...
+
+Ms. Ferreira gave a very ------- speech at the graduation ceremony.
+inspiring
+inspired
+inspire
+inspiration
+! [forme] Le discours produit l'effet : participe présent « inspiring ».
+
+A security deposit is ------- when you return the keys in person.
+refunded
+refunding
+refund
+to refund
+! [verbe] La caution est remboursée : voix passive.
+
+The company moved its headquarters from Boston ------- Atlanta in 2020.
+to
+at
+into
+until
+! [préposition] « move from... to... ».
+
+The hotel manager apologized to the guests ------- luggage had been lost.
+whose
+who
+their
+which
+! [pronom] « whose » indique la possession : les bagages des clients.
+
+Please contact the help desk if you ------- any difficulty with the new system.
+experience
+expand
+perform
+practice
+! [vocabulaire] « experience difficulty » : rencontrer une difficulté.
+
+The price of raw materials has risen ------- over the last six months.
+sharply
+sharp
+sharpen
+sharpness
+! [forme] Un adverbe modifie le verbe « has risen ».
+
+The invoice should ------- to the address shown at the top of the form.
+be sent
+send
+sending
+have sent
+! [verbe] La facture est envoyée : passif après le modal « should ».
+
+Although the two products look alike, there is a significant ------- in quality.
+difference
+different
+differently
+differ
+! [forme] Un nom est attendu après « a significant ».
+
+Our technicians are on call 24 hours a day, ------- weekends and holidays.
+including
+includes
+inclusive
+include
+! [préposition] « including » introduit des exemples compris dans l'ensemble.
+
+The workshop has been canceled ------- a lack of interest.
+because of
+because
+since
+whereas
+! [connecteur] « because of » + nom.
+
+The CEO will visit the plant herself to see how the work is -------.
+progressing
+progression
+progressive
+progressed
+! [verbe] « is progressing » : présent continu.
+
+The bakery on Main Street sells the ------- bread in town.
+freshest
+fresher
+freshly
+freshness
+! [forme] « the... in town » : superlatif.
+
+Mr. Lam was given an award in ------- of his 25 years of service.
+recognition
+reception
+relation
+reservation
+! [vocabulaire] « in recognition of » : en reconnaissance de.
+
+Tickets are valid ------- three months from the date of purchase.
+for
+since
+at
+until
+! [préposition] « for » + durée.
+
+If we had known about the traffic, we ------- the train.
+would have taken
+will take
+had taken
+would be taken
+! [verbe] Condition irréelle dans le passé : « if + past perfect », puis « would have + participe passé ».
+
+Each applicant must provide two letters of -------.
+recommendation
+recommend
+recommended
+recommending
+! [forme] Un nom suit la préposition « of ».
+
+The café attracts students and office workers -------.
+alike
+similar
+likely
+same
+! [vocabulaire] « students and office workers alike » : aussi bien les étudiants que les employés.
+
+The board will make a decision ------- it has reviewed all the proposals.
+once
+despite
+rather
+whether
+! [connecteur] « once » : une fois que.
+
+Visitors are not ------- to take photographs inside the gallery.
+permitted
+submitted
+committed
+admitted
+! [vocabulaire] « be permitted to » : être autorisé à.
+
+Most of ------- who responded to the survey were satisfied with the service.
+those
+them
+these
+they
+! [pronom] « those who » : ceux qui.
+
+The seminar covers topics ------- from basic budgeting to international tax law.
+ranging
+arranging
+reaching
+raging
+! [vocabulaire] « ranging from... to... » : allant de... à...
+
+The assistant placed the documents ------- on the manager's desk.
+neatly
+neat
+neater
+neatness
+! [forme] Un adverbe modifie le verbe « placed ».
+
+Our new branch is within easy ------- of the train station.
+reach
+touch
+arrival
+length
+! [vocabulaire] « within easy reach of » : facilement accessible depuis.
+
+------- interested in joining the hiking club should speak to Ms. Bauer.
+Anyone
+Whoever
+Someone's
+Everything
+! [pronom] « Anyone interested in... » : toute personne intéressée. « Whoever » demanderait un verbe (« is »).
+
+The team worked ------- the night to repair the damaged cables.
+throughout
+between
+above
+toward
+! [préposition] « throughout the night » : toute la nuit.
+
+The restaurant is ------- to raise its prices because of higher rents.
+likely
+probable
+possibly
+maybe
+! [vocabulaire] « be likely to » : il est probable que.
+
+=== P6
+
+# e-mail
+To: All tenants, Quayside Business Center
+From: Building Management
+Subject: New access cards
+From Monday, October 5, you will need an electronic card to enter the building. The old metal keys will no longer [1].
+Cards can be collected from the reception desk this week between 8 A.M. and 6 P.M. Please bring your rental agreement [2] we can confirm which office you use. [3]. If you need more, there will be a charge of $10 for each additional card.
+If you lose your card, inform us at once so that we can [4] it.
+?
+work
+works
+working
+worked
+! [verbe] Après « will no longer », base verbale.
+?
+so that
+in order
+due to
+even so
+! [connecteur] « so that we can » exprime le but.
+?
+Each office will receive three cards free of charge.
+The reception desk was painted last year.
+Metal keys are heavier than plastic cards.
+Your rent will not change this year.
+! La suite (« If you need more... ») suppose qu'un nombre de cartes vient d'être indiqué.
+?
+deactivate
+deactivation
+deactivated
+deactivating
+! [forme] Après « can », base verbale.
+
+# Web page
+## About Tidewater Tea
+Tidewater Tea was started in 2009 by two sisters who were tired of drinking tea without [1] where it came from. They sold everything they had and spent a year visiting farms in Sri Lanka and Kenya. Today, the company buys [2] from thirty small farms.
+Every packet has a number printed on it. [3]. You can even send a message to the farmer to say thank you.
+In the past ten years, Tidewater Tea [4] fourteen international prizes, and it now sells its products in eleven countries.
+?
+knowing
+known
+knowledge
+knew
+! [verbe] Après la préposition « without », forme en -ing.
+?
+directly
+direct
+direction
+directed
+! [forme] Un adverbe modifie « buys ».
+?
+Enter it on our website to see who grew your tea.
+Packets should be kept in a dry place.
+We accept all major credit cards.
+Tea is the most popular drink in the world.
+! « it » reprend le numéro imprimé, et la phrase suivante parle du producteur ainsi identifié.
+?
+has won
+wins
+will win
+had won
+! [verbe] « In the past ten years » appelle le present perfect.
+
+# memo
+To: Restaurant staff
+From: Giulia Moretti
+Subject: Online reservations
+I would like to thank everyone for their hard work during our first month with the online reservation system. The number of guests who make a reservation and do not [1] has dropped by half, probably because the system sends them a reminder.
+There is still one problem. Some guests write [2] requests, such as a birthday cake or a high chair, in the comments. These are easy to overlook. [3]. The person at the front desk should then pass them on to the kitchen.
+Please speak to me if anything is [4].
+?
+show up
+show off
+turn down
+set out
+! [vocabulaire] « show up » : se présenter, venir.
+?
+special
+specially
+specialize
+specialty
+! [forme] Un adjectif précède « requests ».
+?
+From now on, please check the comments every morning at ten.
+Our cakes are made by a local bakery.
+The number of high chairs is limited.
+We are open every day except Monday.
+! La consigne résout le problème des commentaires oubliés, et « then » enchaîne ensuite.
+?
+unclear
+clearly
+clarity
+clearing
+! [forme] Un adjectif attribut suit « is ».
+
+# press release
+## Norrby Motors to build buses in Tampere
+Norrby Motors announced today that it will build a new factory in Tampere, [1] electric city buses will be produced. Construction will begin in the spring and is expected to take two years. The factory will create about 400 jobs.
+"Tampere has an excellent technical university, and that was the most important [2] in our decision," said company president Elina Koskinen. [3].
+Norrby Motors currently produces 900 buses a year. With the new factory, this number will rise [4] 1,500.
+?
+where
+which
+what
+when
+! [pronom] « where » reprend un lieu : l'usine de Tampere.
+?
+factor
+factory
+fact
+faculty
+! [vocabulaire] « the most important factor » : le facteur le plus important.
+?
+"We hope that many of its graduates will join us."
+"Our first bus was built in 1964."
+"Public transport is free on Sundays."
+"The winters are long in this region."
+! La citation prolonge l'idée de l'université : recruter ses diplômés.
+?
+to
+at
+of
+with
+! [préposition] « rise to » : atteindre un niveau.
+
+=== P7
+
+# invitation
+## You are invited!
+Dr. Paulo Mendes and Dr. Ingrid Aune
+invite you to the opening of their new dental practice
+Friday, October 11, 5–8 P.M.
+77 Chestnut Avenue, second floor
+Drinks, live jazz, and a tour of the treatment rooms
+Please reply by October 4 to hello@mendes-aune.example
+? What is being celebrated?
+The opening of a business
+A wedding
+A retirement
+The release of a jazz album
+! L'ouverture d'un nouveau cabinet dentaire.
+? What are guests asked to do?
+Respond to the invitation
+Bring a drink
+Make a dental appointment
+Arrive before 5 P.M.
+! « Please reply by October 4 ».
+
+# text-message chain
+Rosa Jimenez (3:20 P.M.) Hi, Kwame. Did the electrician come this morning?
+Kwame Asante (3:22 P.M.) He did, but he couldn't finish. The lights in the kitchen are working, but the ones in the dining room aren't.
+Rosa Jimenez (3:23 P.M.) We open at six!
+Kwame Asante (3:24 P.M.) I know. He went to get a part. He promised to be back by four.
+Rosa Jimenez (3:25 P.M.) Let's have a plan B. There's a box of candles in the storeroom.
+Kwame Asante (3:26 P.M.) Already on the tables. Our guests may even prefer it.
+? Where do the writers most likely work?
+At a restaurant
+At a candle shop
+At an electrical company
+At a theater
+! Une cuisine, une salle à manger et des clients à 18 h : un restaurant.
+? At 3:26 P.M., what does Mr. Asante mean when he writes, "Already on the tables"?
+He has put out the candles.
+The food has been served.
+The guests have arrived.
+The electrician left his tools.
+! Il répond à la proposition des bougies : elles sont déjà installées.
+
+# label
+## Alpine Glow floor cleaner
+For wood, tile, and stone. Not suitable for carpets.
+Mix one cap with five liters of warm water. Clean the floor with a soft cloth or mop. There is no need to rinse.
+Keep out of the reach of children. If the product gets in your eyes, wash them with plenty of water and see a doctor.
+Bottle made of 100% recycled plastic. Refill bags available at alpineglow.example.
+? What is stated about the product?
+It should be mixed with water.
+It can be used on carpets.
+It must be rinsed off.
+It smells of flowers.
+! « Mix one cap with five liters of warm water ».
+? What can customers do online?
+Buy refills
+Watch a video
+Speak to a doctor
+Return empty bottles
+! « Refill bags available at alpineglow.example ».
+
+# e-mail
+To: Subscribers
+From: Dockside Cinema
+Date: February 24
+Subject: This week at Dockside
+Dear film lovers,
+On Thursday at 7 P.M., we will show the documentary The Salt Road. Director Leila Benali will be here to answer your questions after the film. This event always fills up quickly, so we recommend booking online.
+Please note that Screen 2 will be closed until March 10 while we replace the seats. If you would like to give one of the old seats a new home, you can buy it for $20. All of the money will go to our film club for children.
+See you soon!
+? What will happen after the film on Thursday?
+A discussion with the director
+A party for children
+A second documentary
+A sale of tickets
+! « Director Leila Benali will be here to answer your questions ».
+? What can people purchase?
+Used cinema seats
+Film posters
+Children's books
+Popcorn at a discount
+! Les anciens sièges sont vendus 20 $ pièce.
+
+# article
+## Fewer meetings, better results
+Two years ago, software firm Brightpath did something unusual. It removed every regular meeting from the calendar for one month. If employees wanted to hold a meeting, they had to explain in writing why an e-mail would not be enough.
+"At first, people were afraid they would miss something," says director Oliver Tamm. By the end of the month, however, the company had finished two projects ahead of schedule. A survey showed that 83 percent of the staff did not want to go back to the old system.
+Today, Brightpath holds about a third as many meetings as before, and none on Wednesdays. The rule about giving a reason still applies, even to Mr. Tamm. "Last week, my own request was turned down," he admits. "They were right."
+? What did Brightpath do two years ago?
+It tried a new way of working.
+It moved to a new office in another city.
+It stopped using e-mail.
+It hired a new director.
+! Suppression de toutes les réunions régulières pendant un mois.
+? What was one result of the change?
+Some work was completed early.
+Employees missed important news.
+Projects became more expensive.
+Staff worked fewer days.
+! « finished two projects ahead of schedule ».
+? What is suggested about Mr. Tamm?
+He has to follow the same rules as his staff.
+He is in favor of longer but less frequent meetings.
+He does not work on Wednesdays.
+He plans to leave the company.
+! Sa propre demande de réunion a été refusée.
+
+# notice
+## Request for volunteers: sleep study
+The University of Aldern is studying how light affects sleep. We are looking for 60 healthy adults between the ages of 25 and 50.
+Participants will wear a small wristband for three weeks and fill in a short questionnaire every morning. They will also visit our laboratory twice, once at the start and once at the end. Each visit takes about an hour.
+You will receive $150 when the study is finished, along with a personal report about your sleep.
+You cannot take part if you work at night or if you have flown to another time zone in the past month.
+To register, call Dr. Ivo Lang at 555-0169.
+? What must participants do every day?
+Answer some questions
+Visit a laboratory
+Call a doctor
+Take medicine
+! « fill in a short questionnaire every morning ».
+? When will participants be paid?
+At the end of the study
+After the first visit
+Every week
+Before they receive a wristband
+! « $150 when the study is finished ».
+? Who would NOT be accepted for the study?
+A person who has just returned from a long flight
+A person who is 40 years old
+A person who works in an office during the day
+A person who sleeps well
+! Exclus : ceux qui ont changé de fuseau horaire depuis un mois.
+
+# e-mail
+To: Carmen Vidal
+From: Ralf Neumann
+Date: June 18
+Subject: Office plants
+Hi Carmen,
+Thank you for looking after the plants while I was on leave. They have never looked better. What is your secret?
+I have been asked to choose new ones for the reception area. It has no windows, so most plants would not survive there for long. The company that supplies our plants suggested artificial ones. I must admit that I was not keen on the idea, but they brought some samples yesterday, and I touched them twice before I realized they were not real.
+They would cost more at first, about $900 for six. But we currently spend $40 a month on replacing the plants that die there. Before I decide, I would like your opinion. The samples are on my desk. Could you have a look before Friday?
+Ralf
+? Why does Mr. Neumann thank Ms. Vidal?
+She took care of something in his absence.
+She bought him a gift.
+She recommended a supplier.
+She cleaned the reception area before he arrived.
+! Elle s'est occupée des plantes pendant son congé.
+? What is the problem with the reception area?
+It does not get natural light.
+It is too cold.
+It is too small for plants.
+It is far from Mr. Neumann's office.
+! « It has no windows ».
+? What does Mr. Neumann imply about the artificial plants?
+They look very realistic.
+They are less expensive to buy.
+They were damaged.
+They are difficult to clean.
+! Il les a touchées deux fois avant de comprendre qu'elles étaient fausses.
+
+# article
+## The librarian of lost words
+When Beatrix Holloway began writing down unusual words that she heard on the island of Skarra, she was a nurse, not a language expert. "I was visiting old people at home, and they used words my own parents had forgotten," she remembers. —[1]—.
+That was in 1987. Since then, she has filled 212 notebooks. —[2]—. There is a word for the light just before snow and another for a person who arrives when all the work is done.
+Last year, the University of Kirkness offered to turn the collection into an online dictionary. —[3]—. Volunteers have already recorded 3,000 words, and people can listen to them free of charge.
+Mrs. Holloway, who is now 81, is pleased but a little worried about her notebooks. —[4]—. "My handwriting is terrible," she says. "Two students have been trying to read one page since Monday."
+? What was Mrs. Holloway's profession in 1987?
+Nurse
+Librarian
+Teacher
+Writer
+! « she was a nurse, not a language expert ».
+? How did Mrs. Holloway learn the words?
+By listening to older people
+By reading old books
+By studying at a university
+By talking to her parents
+! Elle notait les mots entendus chez les personnes âgées.
+? What is mentioned about the online dictionary?
+It includes sound recordings.
+It is only for students.
+It has been completed.
+It costs very little to use.
+! Des mots ont été enregistrés et peuvent être écoutés gratuitement.
+?< Many of the entries describe the weather or the sea, but others are about people.
+[2]
+! La phrase introduit les deux exemples (la lumière avant la neige, une personne) : position [2].
+
+# online chat discussion
+Hector Ruiz (4:02 P.M.) Hi, all. The travel magazine wants to do a story on our bakery. They'd like to send a photographer next Thursday.
+Miriam Katz (4:03 P.M.) That's amazing! Which magazine?
+Hector Ruiz (4:04 P.M.) Wayfarer.
+Miriam Katz (4:04 P.M.) My mother reads that. Everybody's mother reads that!
+Jamal Reed (4:06 P.M.) Thursday is tricky, though. We're baking 300 rolls for the hospital that morning.
+Hector Ruiz (4:07 P.M.) She only wants to come in the afternoon. She says the light is better.
+Jamal Reed (4:08 P.M.) Then there won't be much left to photograph. By two o'clock, the shelves are nearly empty.
+Miriam Katz (4:10 P.M.) I could come in at noon and bake a second batch just for the pictures.
+Hector Ruiz (4:11 P.M.) Would you? You'd get Friday off, of course.
+Miriam Katz (4:12 P.M.) Deal. And we should finally fix the sign outside. The letter B has been hanging down since March.
+Jamal Reed (4:13 P.M.) I'll bring my ladder tomorrow.
+? What are the writers mainly discussing?
+Preparing for a magazine article
+Applying for a job at a magazine
+Delivering bread to a hospital
+Opening a second bakery
+! Un magazine envoie une photographe à la boulangerie.
+? What is suggested about Wayfarer?
+It is widely read.
+It is a new magazine.
+It is about food.
+It is published weekly.
+! « Everybody's mother reads that! »
+? At 4:12 P.M., what does Ms. Katz mean when she writes, "Deal"?
+She agrees to work in exchange for a day off.
+She will sell more bread.
+She wants a higher salary.
+She will speak to the photographer about the shelves.
+! Elle accepte de venir jeudi en échange de son vendredi.
+? What will Mr. Reed most likely do tomorrow?
+Repair a sign
+Bake 300 rolls
+Take some photographs
+Buy a new shelf
+! Il apporte son échelle pour réparer l'enseigne.
+
+# article
+## Small seeds, big business
+ALMERE (March 3) — Joost van Rijn's office smells of mustard. On the shelves behind him stand 1,400 glass jars, each containing a different kind of seed. "This is my bank," he says. "It just isn't very good at giving out money."
+Mr. van Rijn's company, Zaad & Co., sells seeds of vegetables that have disappeared from supermarkets, such as white carrots and blue beans. When he started in 2011, his customers were mainly restaurant chefs looking for something new. Then, five years ago, orders from private gardeners suddenly shot up. They now make up 80 percent of his sales.
+The company has never borrowed money, and Mr. van Rijn has refused three offers from larger firms. He is also in no hurry to export. "Seeds are local," he explains. "What grows well here may do badly 500 kilometers away."
+He does share, however. Every autumn, he gives away 10,000 packets to schools. "Children who grow a blue bean will eat a blue bean," he says. "Their parents have written to thank me."
+? What is kept in Mr. van Rijn's office?
+A collection of seeds
+A large amount of money
+Fresh vegetables
+Jars of mustard
+! 1 400 bocaux contenant chacun une sorte de graine.
+? What is indicated about Zaad & Co.'s customers?
+Most of them are now home gardeners.
+Most of them are chefs.
+Most of them live abroad.
+Most of them are supermarkets and restaurants.
+! Les particuliers représentent désormais 80 % des ventes.
+? The phrase "shot up" in paragraph 2 is closest in meaning to
+increased quickly
+were fired
+stopped
+arrived late
+! « orders shot up » : les commandes ont bondi.
+? Why does Mr. van Rijn not sell his seeds in other countries?
+They may not grow well there.
+It is too expensive.
+Larger firms will not allow it.
+Schools need all of his seeds.
+! « What grows well here may do badly 500 kilometers away ».
+
+# notice
+## Riverside Apartments: parking changes
+From April 1, all residents who want to park in our garage must have a numbered space.
+| Level | Monthly fee | Notes
+| Ground floor | $90 | Wide spaces
+| Level 1 | $70 | Electric charging available
+| Level 2 | $55 | —
+| Roof | $30 | Not covered
+Please send your request to Marcus Bell by March 15. Spaces will be given out in the order in which requests are received. Bicycles can be kept in the new bicycle room at no charge.
+# e-mail
+To: Marcus Bell
+From: Soo-ah Kim
+Date: March 12
+Subject: Parking space
+Dear Mr. Bell,
+I live in apartment 5C. I am buying an electric car next month and would like a space where I can charge it overnight.
+If none are left, I would take the cheapest covered space for now and change later if possible.
+I would also like to reserve a place for my bicycle. Do I need a key for the bicycle room? Finally, my parents visit me every other weekend. Is there anywhere they can park?
+Thank you,
+Soo-ah Kim
+? What is the purpose of the notice?
+To explain a new system
+To announce repairs to a garage
+To advertise an apartment
+To increase the rent
+! Des places numérotées deviennent obligatoires à partir du 1er avril.
+? How will parking spaces be assigned?
+On a first-come, first-served basis
+By apartment number
+By drawing names
+According to the size of the car
+! « in the order in which requests are received ».
+? How much does the space that Ms. Kim prefers cost per month?
+$70
+$90
+$55
+$30
+! La recharge électrique se trouve au niveau 1 : 70 $.
+? If her first choice is not available, where would Ms. Kim like to park?
+On Level 2
+On Level 1
+On the ground floor
+On the roof
+! La moins chère des places couvertes : le niveau 2 (le toit n'est pas couvert).
+? What does Ms. Kim ask about?
+Parking for visitors
+The price of the bicycle room
+The date of the next meeting
+A larger apartment
+! Ses parents viennent un week-end sur deux.
+
+# e-mail
+To: Editorial team
+From: Nadine Vogel
+Date: May 2
+Subject: Summer issue
+Dear all,
+Here is the plan for the summer issue of Table & Garden. Please send me your articles by the dates below.
+| Article | Writer | Due
+| Ten salads for hot days | Piet Aalders | May 16
+| Growing herbs on a balcony | Rania Saleh | May 19
+| A weekend in Ljubljana | Tom Whitby | May 23
+| Interview: chef Ana Sousa | Piet Aalders | May 26
+Each article should be about 1,200 words, except for the interview, which will fill four pages. I need photographs a week after the text at the latest.
+Nadine
+# e-mail
+To: Nadine Vogel
+From: Tom Whitby
+Date: May 14
+Subject: RE: Summer issue
+Hi Nadine,
+I have some bad news. My trip had to be canceled because of the rail strike, and I cannot go before June. That will be too late for this issue.
+However, I do have something else. In April, I spent four days on a houseboat in Friesland, and I took hundreds of pictures. The text is almost finished. I could send you everything by the original deadline.
+Also, Piet asked me to tell you that Ana Sousa is now only available on May 25. He is worried about having enough time to write the interview. Could he have a few more days?
+Tom
+? Which article will be longer than the others?
+The interview
+The one about salads
+The one about herbs
+The one about Ljubljana
+! « except for the interview, which will fill four pages ».
+? Why was Mr. Whitby's trip canceled?
+There was a transportation problem.
+The weather was bad.
+He was ill.
+The hotel was full.
+! « because of the rail strike ».
+? What does Mr. Whitby suggest?
+Replacing an article with another one
+Delaying the magazine
+Buying photographs from someone else
+Traveling with Mr. Aalders
+! Un article sur la péniche en Frise à la place de Ljubljana.
+? By what date can Mr. Whitby send his work?
+May 23
+May 14
+May 16
+May 30
+! « by the original deadline » : le 23 mai pour lui.
+? What is suggested about Mr. Aalders?
+He will have only one day to write an article.
+He has already interviewed Ms. Sousa.
+He has not started writing his article about salads.
+He will go to Ljubljana.
+! Interview le 25 mai et texte à rendre le 26 mai.
+
+# advertisement
+## Kestrel Outdoor Gear: end-of-season sale
+November 1–15, in stores and online
+| Category | Discount
+| Tents | 20%
+| Sleeping bags | 30%
+| Hiking boots | 25%
+| Backpacks | 40%
+Members of the Kestrel Club receive an extra 5% on everything. Sale items cannot be returned, but they can be exchanged for another size within 30 days.
+# order form
+## Kestrel Outdoor Gear: online order 40712
+Customer: Ines Carvalho (Kestrel Club member since 2018)
+Date: November 9
+| Item | Size | Quantity
+| Ridgeway hiking boots | 38 | 1
+| Merlin backpack | 45 L | 1
+Delivery: Home address  Gift wrapping: Backpack only
+Message on card: Happy birthday, Dad! Now you have no excuse not to come with me.
+# e-mail
+To: service@kestrel-gear.example
+From: Ines Carvalho
+Date: November 16
+Subject: Order 40712
+Hello,
+My order arrived on Friday, and the backpack is perfect. Unfortunately, the boots are too tight. I normally wear a 38, but with thick socks, I need a larger size.
+We are leaving for the mountains on November 29. Would I have the new boots by then if I sent these back today? If not, I could go to your store in Braga, but I would like to be sure that they have my size before I drive there.
+Thank you for your help.
+Ines Carvalho
+? What discount did Ms. Carvalho receive on the backpack?
+45%
+40%
+30%
+25%
+! 40 % sur les sacs à dos + 5 % pour les membres du club.
+? Who is the backpack for?
+Ms. Carvalho's father
+Ms. Carvalho
+A friend
+A colleague
+! « Happy birthday, Dad! » et emballage cadeau pour le sac.
+? Why did Ms. Carvalho write the e-mail?
+To exchange an item
+To get her money back
+To report a missing item
+To cancel her membership
+! Les bottes sont trop petites, elle veut une taille au-dessus.
+? What is true about the boots?
+They can be exchanged because they were bought recently.
+They cannot be exchanged because they were on sale.
+They were delivered to the store in Braga.
+They were a gift.
+! Les articles soldés peuvent être échangés pour une autre taille pendant 30 jours.
+? What is Ms. Carvalho concerned about?
+Receiving the boots before a trip
+Paying for delivery
+Finding the store in Braga
+Buying the wrong socks
+! Elle part en montagne le 29 novembre.
+
+# article
+## City seeks design for new square
+The city of Harborough is inviting architects and residents to submit ideas for the old bus terminal on Kent Street, which will be torn down in the fall. The city wants to create a public square with room for a weekly market.
+Designs must include at least forty trees and a place for children to play. The budget is $3 million. A committee will choose three finalists in June, and residents will vote for the winner in July.
+Designs should be sent to Alana Pryce at the city's planning office by May 15.
+# e-mail
+To: Alana Pryce
+From: Dennis Moy
+Date: May 10
+Subject: Kent Street square
+Dear Ms. Pryce,
+I drove a bus from that terminal for twenty-six years. I am not an architect, but my granddaughter helped me with the attached drawing.
+My idea is simple. Keep the roof. It was built in 1936, and the ironwork is beautiful. The market could take place under it, even when it rains, and you would not have to pay to remove it. Around it, I have drawn fifty trees and a small playground in the shape of a bus.
+I hope that my idea is not against the rules.
+Dennis Moy
+# e-mail
+To: Dennis Moy
+From: Alana Pryce
+Date: June 12
+Subject: RE: Kent Street square
+Dear Mr. Moy,
+I am delighted to tell you that your design is one of the three finalists. We received 118, and most of them came from professional firms. The committee especially loved the playground.
+An engineer inspected the roof last week and says that it could stand for another hundred years. This would save the city about $400,000.
+We would like to exhibit the three designs at the city hall from July 1. Could you come to our office next week with your granddaughter? One of our architects would like to help you prepare a larger drawing.
+Alana Pryce
+? What does the city plan to do on Kent Street?
+Create a public space
+Build a new bus terminal
+Open a school
+Sell some land
+! « create a public square with room for a weekly market ».
+? How does Mr. Moy's design meet the city's requirements?
+It includes enough trees.
+It was drawn by an architect.
+It costs exactly $3 million.
+It removes the old roof.
+! 50 arbres (minimum 40) et une aire de jeux.
+? According to Mr. Moy, what is an advantage of the roof?
+It would protect the market from rain.
+It can be moved easily to another part of the city.
+It was built recently.
+It provides light.
+! Le marché pourrait s'y tenir « even when it rains ».
+? What will happen in July?
+Residents will choose a design.
+The terminal will be torn down.
+The committee will select finalists.
+Mr. Moy will meet an engineer.
+! « residents will vote for the winner in July ».
+? Why does Ms. Pryce want to meet Mr. Moy?
+To help him improve the presentation of his idea
+To ask him to change the playground before the exhibition
+To pay him for his work
+To show him the roof
+! Un architecte l'aidera à préparer un dessin plus grand pour l'exposition.
+
+# Web page
+## Sable Point Lighthouse: stay the night
+Sleep in the former lighthouse keeper's house, twelve kilometers from the nearest town.
+| Season | Price per night
+| January–March | $95
+| April–June | $130
+| July–September | $180
+| October–December | $110
+The house sleeps four. There is a kitchen, but no shop nearby, so please bring your own food. Boats leave from Port Ansel at 10 A.M. and 4 P.M. When the sea is rough, boats may be canceled, and guests may have to stay longer. In this case, extra nights are free.
+# e-mail
+To: stay@sablepoint.example
+From: Colette Fournier
+Date: August 30
+Subject: Question about a booking
+Hello,
+I am a writer, and I am looking for a quiet place to finish my book. I would like to stay for a week, starting on November 3. I will be alone and will not need much, but I cannot work without electricity. Is there enough for a laptop?
+I do not have a car. Is it possible to get to Port Ansel by public transport?
+Colette Fournier
+# review
+## "I didn't want to leave" ★★★★★
+Colette F., November 20
+I came for seven nights and stayed for ten, thanks to a storm that shook the windows for three days. I have never slept so well or written so much. The keeper, Mr. Abara, came through the rain to check that I had enough wood for the fire and brought me a pot of soup.
+Two pieces of advice: take more food than you think you need, and sit on the west side of the house at sunset.
+My only complaint is that the bus from the city stops two kilometers from the harbor, which is a long walk with a suitcase.
+? What is indicated about the house?
+Guests need to bring their own meals.
+It is located in the center of a small town.
+It has a small shop.
+It is closed in winter.
+! « please bring your own food ».
+? What was the price per night of Ms. Fournier's stay?
+$110
+$95
+$130
+$180
+! Séjour en novembre : tarif octobre-décembre.
+? What does Ms. Fournier ask in her e-mail?
+Whether there is a power supply
+Whether she can bring a guest
+Whether the house is quiet
+Whether she can arrive by car
+! « I cannot work without electricity. Is there enough for a laptop? »
+? What is most likely true about Ms. Fournier's last three nights?
+She did not have to pay for them.
+She spent them in Port Ansel.
+She ran out of wood.
+She shared the house with Mr. Abara.
+! Bateaux annulés à cause de la tempête : « extra nights are free ».
+? What was Ms. Fournier dissatisfied with?
+The distance from the bus stop to the harbor
+The condition of the windows during the storm
+The quality of the food
+The behavior of the keeper
+! L'arrêt de bus est à deux kilomètres du port.

@@ -1,0 +1,773 @@
+=== P1
+
+img: t5-1.jpg
+A man is having his hair cut.
+A man is drying his hands.
+A man is buttoning his shirt.
+A man is looking at himself in a mirror.
+! « have + objet + participe passé » : il se fait couper les cheveux. Le sèche-mains est un piège du décor.
+
+img: t5-2.jpg
+Boats are lined up along a canal.
+Boats are being loaded with cargo.
+People are diving into the water.
+A bridge is being built over a canal.
+! Les bateaux sont alignés le long du canal. Aucune autre action n'est visible.
+
+img: t5-3.jpg
+The workers are kneeling on the floor.
+The workers are painting the walls.
+The workers are carrying a roll of carpet upstairs.
+The workers are putting tools into a van.
+! Les deux ouvriers sont à genoux et posent un isolant. Le rouleau est au sol.
+
+img: t5-4.jpg
+People are using an outdoor staircase.
+People are waiting at a bus stop.
+A statue is being cleaned.
+A crowd is entering a stadium.
+! Des passants montent et descendent un escalier en plein air.
+
+img: t5-5.jpg
+Shoppers are standing near some produce.
+Shoppers are pushing carts down an aisle.
+A vendor is closing a market stall.
+Some fruit has fallen on the floor.
+! « produce » (nom) désigne les fruits et légumes. Il n'y a pas de chariot.
+
+img: t5-6.jpg
+Musicians are performing on the street.
+Musicians are packing up their instruments.
+An audience is applauding in a concert hall.
+A shop window is being decorated.
+! Les musiciens jouent dans la rue. Ils n'ont pas rangé leurs instruments.
+
+=== P2
+
+Where are the spare keys kept?
+In a box behind the reception desk.
+He's the best goalkeeper on the team.
+Every evening at six.
+! « Where » attend un lieu. « keeper » reprend le son de « kept ».
+
+Who approved this advertisement?
+The marketing director did.
+You'll find it on page twelve.
+It proved to be true.
+! « Who » attend une personne. « proved » ressemble à « approved ».
+
+When does your contract expire?
+At the end of the year.
+With a new employer.
+I'm quite tired after the trip, too.
+! « When » attend une date. « tired » évoque le son de « expire ».
+
+What's the room rate for one night?
+Eighty dollars, including breakfast.
+On the second floor.
+You're right, it's late and I should go.
+! « rate » signifie ici « tarif ».
+
+Are you going to the workshop on negotiation?
+I went to it last year.
+A new car workshop.
+We get off the train at the next station.
+! Réponse indirecte : non, car il l'a déjà suivi.
+
+How soon can you finish the translation?
+By tomorrow, if nobody interrupts me.
+Into Japanese and Korean.
+I'll wait for you at the main bus station.
+! « How soon » porte sur un délai.
+
+Why was Ms. Grant's flight canceled?
+There was a strike at the airport.
+A flight of stairs.
+She went there to visit her cousin.
+! « Why » attend une cause.
+
+Could you show me how to use this scanner?
+I've never used that model.
+In the shower.
+He works for a used car dealer downtown.
+! Réponse indirecte : il ne peut pas aider car il ne connaît pas ce modèle.
+
+Isn't the restaurant closed on Tuesdays?
+It used to be.
+Two tables by the window.
+These are my best clothes.
+! « It used to be » : c'était le cas avant, mais plus maintenant.
+
+Which route do you take to work?
+The one along the canal.
+That was the root of the whole problem.
+At a quarter to eight.
+! « Which route » : on désigne un itinéraire. « root » est un homophone.
+
+I'm having trouble logging into my account.
+Have you tried resetting your password?
+The accountant is on holiday until Thursday.
+A pile of logs.
+! Un problème technique appelle une suggestion.
+
+Do you want the report by e-mail or on paper?
+A printed copy, please.
+The reporter wrote it for a local newspaper.
+In the newspaper.
+! Question à choix : « a printed copy » correspond à la version papier.
+
+How long have you lived in Denmark?
+Since I was a student.
+Two hours by plane.
+It's about ten meters from here.
+! « How long + present perfect » : on répond avec « since » ou « for ».
+
+She's the new head of research, isn't she?
+No, that's Dr. Banerjee.
+I have a headache.
+We're still searching.
+! Question tag : on corrige l'information.
+
+What happened to the plant that was in the hallway?
+Someone moved it into the sunlight.
+The plant employs more than fifty people.
+All the way down.
+! « What happened to » : on explique ce qu'est devenue la plante.
+
+Shouldn't we call a technician?
+I think I can fix it myself.
+It's a technical term.
+My phone number has changed since last year.
+! Suggestion : la réponse indique que ce n'est pas nécessaire.
+
+Would you like some help carrying those boxes?
+Thanks, they're heavier than they look.
+Careful drivers.
+She likes boxing.
+! Offre d'aide : on accepte en remerciant.
+
+Whose idea was it to redesign the lobby?
+The architect suggested it.
+I have no idea where the lobby is.
+A comfortable sofa.
+! « Whose idea » : l'idée de qui ?
+
+Where will the company picnic be this year?
+We're voting on it tomorrow.
+Everyone should bring sandwiches and lemonade.
+Last year was fun.
+! Réponse indirecte : le lieu n'est pas encore choisi.
+
+The coffee here is excellent.
+They roast the beans themselves.
+No, he's not here.
+Could you bring us a copy of the menu?
+! Un avis appelle un commentaire en rapport. « copy » ressemble à « coffee ».
+
+When did you last speak with the landlord?
+I left him a message on Monday.
+On the island coast.
+For twenty minutes.
+! « When » : lundi. « island » ressemble à « landlord ».
+
+Have the interview questions been prepared?
+Leila is working on them now.
+Three candidates in all.
+The view from the top is spectacular.
+! Réponse indirecte : pas encore, c'est en cours.
+
+How do I turn off the alarm?
+The code is on a card in the drawer.
+Turn left after the bank and go straight.
+No, it's on the farm.
+! « How do I » : on indique où trouver la marche à suivre.
+
+Should we paint the office white or yellow?
+Let's see what the others think.
+Be careful, the paint on the door is still wet.
+A black and white film.
+! Question à choix : on peut répondre en reportant la décision.
+
+Why is there a line outside the bakery?
+They're giving away free samples.
+A straight line.
+The factory is located just outside of town.
+! « Why » : une raison explique la file d'attente.
+
+=== P3
+
+M: Hi, Greta. Did you book the large conference room for this afternoon? I have it reserved from two to four.
+W: That's odd. The system shows my name from three to five. I have a video call with the Tokyo office.
+M: Let me see. Oh, I understand now. I booked it for the ninth of next month by mistake.
+W: That happens. Well, I can't really move my call because of the time difference.
+M: No, of course. It's my fault. There are only four of us, so we'll use the small room on the third floor. Does it have a screen?
+W: It does, but the cable is missing. You can borrow mine until three.
+? What problem are the speakers discussing?
+A scheduling conflict
+A broken screen
+A missed call
+A lost key
+! Tous deux pensaient avoir réservé la salle au même moment.
+? What did the man do by mistake?
+He chose the wrong date.
+He invited too many people.
+He deleted a file.
+He went to the wrong floor.
+! « I booked it for the ninth of next month by mistake ».
+? What does the woman offer to lend the man?
+A cable
+A laptop
+A telephone
+A calendar
+! « the cable is missing. You can borrow mine ».
+
+W: Good morning. I'm here to collect my new glasses. The name is Halloran.
+M: Here they are. Try them on. How do they feel?
+W: The lenses are fine, but the frame keeps sliding down my nose.
+M: I can adjust that for you in a minute. Do you spend a lot of time in front of a computer?
+W: Eight hours a day. I'm an accountant.
+M: Then remember to look away from the screen every twenty minutes. New lenses can cause headaches at first, but that should stop after a few days. If it doesn't, come back and we'll test your eyes again.
+W: Thank you. Do you also sell cleaning spray?
+M: We do, but there's a small bottle in the case already, compliments of the shop.
+? Where does the man most likely work?
+At an optician's shop
+At an accounting firm
+At a computer store
+At a hospital
+! Il remet et ajuste des lunettes : un opticien.
+? What problem does the woman have with the glasses?
+They do not stay in place.
+They are the wrong color.
+They hurt her ears.
+They make everything unclear.
+! « the frame keeps sliding down my nose ».
+? What does the man say is in the case?
+A cleaning product
+A receipt
+A user guide
+A discount card
+! « there's a small bottle in the case already » : du spray nettoyant.
+
+M: Customer service, this is Ivan. How can I help?
+W: Hi. I subscribe to the weekend edition of your newspaper, but it hasn't been delivered for the past two weeks.
+M: I'm so sorry. Can I have your address, please?
+W: It's eighteen Willow Lane. I moved there at the start of the month, and I did change my address online.
+M: I see the problem. You updated your billing address but not your delivery address. The papers have been going to your old home.
+W: Oh, I didn't realize there were two. Can you change it for me?
+M: Done. And I'll add two free weeks to your subscription, since our website isn't very clear about that.
+? Why is the woman calling?
+She has not received a newspaper.
+She wants to end a subscription.
+She was charged twice.
+She would like to place an advertisement.
+! « it hasn't been delivered for the past two weeks ».
+? What caused the problem?
+An address was not updated.
+A payment was late.
+A driver was ill.
+A website was not working.
+! Elle a modifié l'adresse de facturation, pas celle de livraison.
+? What does the man offer the woman?
+A longer subscription
+A full refund
+A copy of an old newspaper
+A discount on advertising
+! « I'll add two free weeks to your subscription ».
+
+W: Pablo, our shipment to Morocco is still at customs. The client called again this morning.
+M: Again? I thought all the paperwork was complete.
+W: So did I. But the customs office says the value on the invoice doesn't match the value on the packing list.
+M: That must be because of the last-minute discount. We changed the invoice, and nobody corrected the list.
+W: That makes sense. How quickly can we fix it?
+M: I can prepare a new packing list in ten minutes, but it has to be signed by Mr. Weber, and he's on a plane until four.
+W: Ms. Lopes can sign as well. She's his deputy. I'll let her know it's coming.
+? What is the problem with the shipment?
+Two documents do not match.
+A box was damaged.
+A client refused it.
+It was sent to the wrong country.
+! La facture et la liste de colisage indiquent des valeurs différentes.
+? What does the man say about Mr. Weber?
+He is traveling.
+He has left the company.
+He made a mistake.
+He is meeting a client.
+! « he's on a plane until four ».
+? What will the woman do next?
+Inform a colleague
+Sign a document
+Call Morocco
+Offer a discount
+! « I'll let her know it's coming » : elle prévient Mme Lopes.
+
+M: Excuse me, my employee badge isn't working. I've tried it on three different doors.
+W: Let me check. Hmm, the system says it expired yesterday. Are you on a temporary contract?
+M: I was, but it was made permanent last week. I'm a lab technician on the sixth floor.
+W: Congratulations! It looks like your manager hasn't told us yet. I can't renew it without an e-mail from her.
+M: She's in a meeting all morning, and I have samples waiting in the refrigerator. If they get too warm, we'll lose a week's work.
+W: Then I'll walk you up and open the door myself. But please ask her to write to me before the end of the day.
+? Why is the man talking to the woman?
+His badge has stopped working.
+He has lost his badge.
+He is looking for the laboratory.
+He wants to change his contract.
+! « my employee badge isn't working ».
+? What happened last week?
+The man received a permanent position.
+The man moved to the sixth floor.
+The locks were replaced.
+A refrigerator broke down.
+! « it was made permanent last week ».
+? What does the woman agree to do?
+Accompany the man
+Interrupt a meeting
+Print a new badge
+Move some samples
+! « I'll walk you up and open the door myself ».
+
+W: Hi. I'm interested in piano lessons, but not for my children. They're for me.
+M: Wonderful! About half of our students are adults. Have you played before?
+W: A little, when I was ten. I still remember one song. But we don't have a piano at home. Would that be a problem?
+M: Not to begin with. You can practice here for free whenever a room is empty. Later, you could rent a digital piano from us. It has headphones, so your neighbors won't complain.
+W: That's a relief. The walls in my building are very thin. When could I start?
+M: Our teacher Agnes has an opening on Tuesday evenings. The first lesson is a trial, so you only pay if you continue.
+? Who are the piano lessons for?
+The woman
+The woman's children
+The woman's neighbor
+The woman's parents
+! « They're for me ».
+? What does the man say about practicing?
+It can be done at the school.
+It should be done every day.
+It requires a teacher.
+It costs extra.
+! « You can practice here for free whenever a room is empty ».
+? What does the man say about the first lesson?
+Payment is not required right away.
+It lasts half an hour.
+It takes place on Monday.
+Headphones must be brought.
+! « The first lesson is a trial, so you only pay if you continue ».
+
+M: Joanna, we've had four more reports about the electric kettle. The handle gets too hot after a few minutes.
+W: Four more? That's eleven altogether. Has anyone been hurt?
+M: Not seriously, no. But I think we should stop selling it immediately and ask customers to return the ones they've bought.
+W: I agree. It'll be expensive, but people's safety comes first. How many have we sold?
+M: Around two thousand, mostly online, so we have the customers' e-mail addresses.
+W: Good, that'll make it easier. Please write a message offering them a full refund. I want to read it before it goes out.
+M: You'll have it within the hour.
+? What are the speakers discussing?
+A faulty product
+A new website
+A successful sale
+An injured employee
+! La poignée de la bouilloire devient brûlante.
+? According to the man, what will make it easier to reach customers?
+Most of them bought the item online.
+They all live in the same city.
+They have complained by telephone.
+They are members of a club.
+! « mostly online, so we have the customers' e-mail addresses ».
+? What will the man do next?
+Write a message
+Test a kettle
+Visit a factory
+Refund a customer
+! « Please write a message offering them a full refund ».
+
+M: Before we move to the new building, I'd like to know if there are any worries in your teams.
+W: Mine is mostly concerned about the journey. The new place is on the other side of the river, and there's no metro station nearby.
+W2: It's the same in my team. Three people told me it'll take them an hour longer.
+M: I know. That's why the company is going to run a minibus from Central Station every fifteen minutes in the mornings and evenings.
+W2: That'll be a relief to them. Can I announce it today?
+M: Please wait until Thursday. We're still choosing the company that'll operate it.
+W: And what about working from home one more day a week? That would help, too.
+M: I'll raise it with the directors.
+? What are employees worried about?
+Their travel time
+Their salaries
+The size of the new offices
+The cost of parking
+! Le nouveau site est mal desservi et rallonge le trajet.
+? What does the company plan to provide?
+A shuttle service
+Free metro tickets
+A larger parking lot
+Bicycles
+! « run a minibus from Central Station ».
+? Why does the man ask the woman to wait until Thursday?
+An operator has not been selected.
+The directors are on vacation.
+The building is not finished.
+A vote will take place.
+! « We're still choosing the company that'll operate it ».
+
+W: Thanks for coming to try our new spring menu. I'd really like your honest opinions before we open tonight.
+M: The mushroom soup was delicious. I'd happily order it again.
+M2: Me too. But I have to say, the fish was a bit dry. And it took a long time to arrive.
+W: I noticed that as well. It's a new oven, and the kitchen team is still getting used to it. What about the desserts?
+M2: The lemon cake was perfect. I'd just make the portion smaller. I couldn't finish it.
+M: Really? I thought it was just right. But I'd mention on the menu that there are almonds in it. A lot of people can't eat them.
+W: That's a very good point. I'll have the menus reprinted this afternoon.
+? What are the men doing?
+Tasting some dishes
+Cooking a meal
+Repairing an oven
+Celebrating a birthday
+! Ils testent la nouvelle carte de printemps avant l'ouverture.
+? What does the woman say about the kitchen team?
+They are learning to use new equipment.
+They need more staff.
+They forgot an order.
+They created the desserts.
+! « It's a new oven, and the kitchen team is still getting used to it ».
+? What will be added to the menu?
+Information about an ingredient
+A smaller soup
+A lower price
+A photograph of a cake
+! Il faut signaler la présence d'amandes.
+
+M: Hello, I'm calling about the solar panels you advertise. My wife and I would like to know if our roof is suitable.
+W: I can help you with that. Which direction does it face?
+M: The back faces south, but there's a tall building next door.
+W: Shade can be a problem. The best thing would be for one of our engineers to come and measure the light. It takes about an hour, and there's no obligation.
+M: Good. And how long does it take before the panels pay for themselves?
+W: Around eight years for most of our customers. If you have a recent electricity bill, please have it ready for the engineer. He'll be able to give you a more exact answer.
+? What does the man want to know?
+Whether his roof is suitable for solar panels
+Whether a building can be sold
+Why his electricity bill is high
+How to repair a roof
+! « would like to know if our roof is suitable ».
+? What could be a problem?
+A neighboring building
+The age of the roof
+The local weather
+The cost of labor
+! L'immeuble voisin fait de l'ombre.
+? What should the man have ready for the engineer?
+An electricity bill
+A ladder
+A photograph of the roof
+A deposit
+! « If you have a recent electricity bill, please have it ready ».
+
+G: Saturday workshops
+| Time | Workshop
+| 9:00 | Bread baking
+| 11:00 | Flower arranging
+| 2:00 | Furniture repair
+| 4:00 | Jewelry making
+W: Hi, I'm calling about Saturday's workshops. I'd like to give my mother one as a birthday present.
+M: What a nice idea. What does she enjoy?
+W: She loves working with her hands. Last month, she repaired two old chairs that she found in the street. So I think I know which one she'd choose.
+M: Good choice. The instructor used to work at the national theater. There's one thing you should know, though. It's in the garage, and it can get cold in there.
+W: OK, I'll tell her to bring a sweater. Can I pay by phone?
+M: Certainly. And I'll send you a gift card that you can print out.
+? Why is the woman calling?
+To buy a gift
+To offer to teach a class
+To cancel a reservation
+To sell some furniture
+! « I'd like to give my mother one as a birthday present ».
+? Look at the graphic. What time will the workshop most likely start?
+At 2:00
+At 9:00
+At 11:00
+At 4:00
+! Sa mère répare des chaises : Furniture repair, à 14 h.
+? What does the man warn the woman about?
+The temperature of a room
+The price of materials
+The length of a workshop
+A lack of parking
+! « it can get cold in there ».
+
+G: Invoice: Delgado Event Rentals
+| Item | Amount
+| Tent | $600
+| Tables and chairs | $350
+| Lighting | $180
+| Delivery | $90
+M: Delgado Event Rentals, Felix speaking.
+W: Hello, I've just received your invoice for our summer party, and there's something I don't understand. We collected everything ourselves in our own van, but you've charged us for bringing it.
+M: Oh, I'm sorry. That's added automatically. I'll take it off and send you a corrected invoice.
+W: Thank you. Apart from that, everything was perfect. The tent saved us when it started raining.
+M: I'm glad to hear it. Would you mind writing a short review on our website? It really helps a small company like ours.
+W: I'd be happy to. We'll need you again in December, by the way. We're planning a winter market.
+? Look at the graphic. Which amount will be removed from the invoice?
+$90
+$600
+$350
+$180
+! Ils sont venus chercher le matériel eux-mêmes : la livraison (90 $) sera retirée.
+? What does the man ask the woman to do?
+Post a review
+Pay by bank transfer
+Return a tent
+Recommend him to a friend
+! « Would you mind writing a short review on our website? »
+? What does the woman say will take place in December?
+A market
+A summer party
+A wedding
+A company dinner
+! « We're planning a winter market ».
+
+G: Visitor parking
+| Area | Location
+| Area 1 | Main entrance
+| Area 2 | Behind the cafeteria
+| Area 3 | Next to the stadium
+| Area 4 | Library
+W: Hello, Eastfield University. How can I help you?
+M: Hi, I'm giving a guest lecture in the science building tomorrow at two, and I was wondering where to park.
+W: Normally I'd tell you to use the main entrance, but there's an open day tomorrow, and it'll be full by nine o'clock. The closest one to the science building is actually behind the cafeteria.
+M: That sounds good. Do I need a ticket?
+W: Visitors do, but as a guest speaker, you're exempt. Just give me your registration number, and I'll add it to the list.
+M: Great. It's a rental car, though, so I won't know the number until tomorrow morning. Can I call you then?
+W: Of course. I'm here from eight.
+? Why is the man going to the university?
+To give a talk
+To attend an open day
+To use the library
+To apply for a course
+! « I'm giving a guest lecture in the science building ».
+? Look at the graphic. Where does the woman recommend parking?
+In Area 2
+In Area 1
+In Area 3
+In Area 4
+! « behind the cafeteria » : zone 2.
+? What will the man do tomorrow morning?
+Call the woman
+Buy a ticket
+Visit the cafeteria
+Return a rental car
+! Il rappellera pour donner le numéro de la voiture de location.
+
+=== P4
+
+# telephone message
+M: Hi, this is a message for Leonard Voss. It's Grace's colleague Tim at Parkway Motors. The blue hatchback you test-drove last weekend is still here, and I have some news about it. The previous owner has just brought us the complete service history, so we now know that it's never been in an accident. I also talked to my manager about the price, and he's prepared to include a set of winter tires. However, a couple from out of town is coming to see it on Saturday. If you leave a small deposit before then, I can hold it for you. We're open until eight tonight. Hope to hear from you soon.
+? What is the speaker trying to sell?
+A car
+A house
+A motorcycle
+A set of tools
+! « The blue hatchback you test-drove last weekend ».
+? What did the speaker recently receive?
+Some records
+A payment
+A complaint
+A new key
+! « the complete service history » : l'historique d'entretien.
+? Why should the listener act before Saturday?
+Other customers are interested.
+A sale will end.
+The store will close.
+The price will go up.
+! « a couple from out of town is coming to see it on Saturday ».
+
+# announcement
+W: Good evening, ladies and gentlemen. This is Simone, your cabin manager. We've now reached our cruising height, and dinner will be served shortly. Tonight, you have a choice of chicken with rice or a vegetable pie. We're carrying more passengers than usual, so if your first choice is no longer available, we ask for your understanding. After dinner, we'll turn down the lights so that you can sleep. If you'd like to read, there's a small lamp above your seat. We expect to land in Cape Town about twenty minutes ahead of schedule, at six ten local time. The captain will tell you more about the weather there in the morning.
+? Who most likely is the speaker?
+A flight attendant
+A restaurant manager
+A pilot
+A travel agent
+! « your cabin manager » : personnel de cabine.
+? What does the speaker apologize for in advance?
+A limited choice of meals
+A late arrival
+A noisy cabin
+A broken lamp
+! « if your first choice is no longer available, we ask for your understanding ».
+? What does the speaker say about the arrival?
+It will be earlier than planned.
+It will be delayed by rain.
+It will be at a different airport.
+It will be announced by e-mail.
+! « about twenty minutes ahead of schedule ».
+
+# podcast
+M: Hello, and welcome to Work Smarter, the show that gives you back your time. I'm Desmond Clarke. Here's a question for you. How many times did you check your messages yesterday? I counted mine once, and the answer was eighty-four. So I tried an experiment. For one month, I only opened my inbox twice a day, at eleven and at four. My colleagues were annoyed for about three days, and then something surprising happened. They started solving small problems without me. In today's episode, I'll describe how to do the same without upsetting your boss. And if you want to try it, there's a free planning sheet on our website. Let's get started.
+? What is the podcast about?
+Managing time well
+Finding a new job
+Repairing computers
+Learning to count
+! « the show that gives you back your time ».
+? What did the speaker do for a month?
+He limited how often he read messages.
+He worked from home.
+He stopped using a telephone.
+He changed his working hours.
+! « I only opened my inbox twice a day ».
+? What can listeners find on the website?
+A planning sheet
+A list of colleagues
+A video interview
+A discount code
+! « there's a free planning sheet on our website ».
+
+# tour information
+W: Hello, and welcome to the Ashdown Botanical Garden. I'm Noor. We have over nine thousand plants here, but today I'll show you my ten favorites. We'll begin in the tropical house. It's thirty degrees in there all year round, so you may want to leave your coats on the hooks outside. The star of the show is a flower that blooms for only two nights every seven years. And you're in luck, because it opened yesterday. I must warn you, though. It smells like old cheese. Children usually love it. After the tour, you're welcome to buy seeds at the kiosk. The money helps us train young gardeners. Shall we?
+? What does the speaker suggest that listeners do?
+Take off their coats
+Bring some water
+Buy a guidebook
+Stay on the path
+! Il fait 30 degrés : « you may want to leave your coats on the hooks outside ».
+? Why does the speaker say the listeners are lucky?
+A rare flower is open.
+The garden is not crowded.
+Admission is free today.
+The weather is warm.
+! La fleur ne s'ouvre que deux nuits tous les sept ans, et elle est ouverte.
+? What is the money from the kiosk used for?
+Training gardeners
+Building a tropical house
+Buying rare plants
+Feeding animals
+! « The money helps us train young gardeners ».
+
+# talk
+M: All right, everybody, let's continue with the second half of our sales training. This morning, we practiced describing our products. This afternoon, I want you to do the opposite. I want you to say nothing. Most salespeople talk for seventy percent of a conversation, but the best ones only talk for forty. They ask a question, and then they listen. So here's the exercise. Work with a partner. One of you is a customer who wants to buy a sofa. The other can ask only five questions. Then write down everything you've learned about that customer. You have ten minutes. Afterward, two or three pairs will share their notes with the group.
+? What did the listeners do in the morning?
+They described products.
+They visited a store.
+They listened to a customer.
+They wrote a report.
+! « This morning, we practiced describing our products ».
+? According to the speaker, what do the best salespeople do?
+They listen more than they talk.
+They offer large discounts.
+They know every product.
+They work with a partner.
+! Ils ne parlent que 40 % du temps.
+? What will the listeners do next?
+Take part in a role play
+Watch a video
+Take a break
+Buy some furniture
+! Un exercice à deux, l'un jouant le client.
+
+# advertisement
+W: When was the last time you heard nothing but the wind? At Hotel Solveig, on the island of Runde, there are no cars, no televisions, and no hurry. Our twelve rooms all look out over the sea, and breakfast is served until noon because that's what holidays are for. Spend the day watching sea birds or borrow one of our rowing boats. In the evening, warm up in our wooden sauna. This winter, stay for three nights and pay for only two. The ferry from the mainland takes forty minutes, and our staff will meet you at the harbor to carry your bags. Call us to make a reservation. Yes, we do have a telephone.
+? What does the advertisement emphasize about the hotel?
+Its peaceful setting
+Its modern technology
+Its city-center location
+Its large size
+! Pas de voitures, pas de télévision, pas de hâte.
+? What is the special offer?
+A free night
+A free boat trip
+A cheaper breakfast
+A sauna treatment
+! « stay for three nights and pay for only two ».
+? What will the staff do for guests?
+Carry their luggage
+Cook their dinner
+Drive them to the hotel
+Teach them to row
+! « our staff will meet you at the harbor to carry your bags ».
+
+# news report
+M: And finally tonight, preparations are under way for the Lantern Festival, which begins on Friday in Castle Park. More than two hundred artists have built giant lanterns in the shape of animals. The largest, a whale, is thirty meters long. The festival was nearly called off last week, when strong winds destroyed about forty of the lanterns. But hundreds of local people came to the park with tape and glue, and by Sunday night, everything had been repaired. To thank them, the organizers have decided to let residents in free on opening night. All you need is something that shows your address. For everyone else, tickets are twelve euros. I'm Joel Baptiste, reporting for Channel Six.
+? What nearly caused the festival to be canceled?
+Bad weather
+A lack of money
+A shortage of artists
+A fire
+! « strong winds destroyed about forty of the lanterns ».
+? Who helped solve the problem?
+Local residents
+Park employees
+Television reporters
+Professional builders
+! « hundreds of local people came to the park with tape and glue ».
+? What must residents bring to enter for free?
+Proof of address
+A lantern
+A printed ticket
+A donation
+! « something that shows your address ».
+
+# excerpt from a meeting
+W: Before you go back to your desks, a quick word about tomorrow's fire drill. At some point in the morning, you'll hear the alarm. I won't tell you when. Please leave everything where it is and walk down the stairs. Don't use the elevators. Last time, it took us eleven minutes to empty the building. The fire department would like it to be under six. The main problem was that people went back for their coats. It's February, I know. But we'll only be outside for a few minutes. Each floor has a safety officer in an orange vest who'll count you in the parking lot. If you have any difficulty using the stairs, please see me now, and we'll arrange something.
+? What is the talk about?
+A safety exercise
+A broken elevator
+A move to a new building
+A change in working hours
+! « tomorrow's fire drill » : un exercice d'évacuation.
+? Why does the speaker say, "It's February, I know"?
+To acknowledge that it is cold outside
+To correct a date
+To remind people of a deadline
+To explain why the office is closed
+! Elle reconnaît qu'il fait froid, mais demande de ne pas aller chercher son manteau.
+? What will the safety officers do?
+Count employees
+Hand out vests
+Check the elevators
+Park the cars
+! « who'll count you in the parking lot ».
+
+# telephone message
+G: Meeting rooms on June 4
+| Room | Seats
+| Maple | 10
+| Oak | 25
+| Willow | 40
+| Cedar | 80
+M: Hello, Ms. Tran. This is Gavin from the Riverside Business Center. I'm calling about your training day on June fourth. You asked for our largest room, but unfortunately a water leak has damaged the ceiling, and it won't be repaired in time. According to your booking, you're expecting thirty-five people. So I'd like to offer you the next size down. It's a bit tighter, but it has a lovely view of the river, and of course the price is lower. We'll also provide coffee for your group free of charge to make up for the change. Please let me know by tomorrow if that's acceptable. Otherwise, I'll be happy to recommend another center nearby.
+? What problem does the speaker mention?
+A room has been damaged.
+A price was wrong.
+A date is not available.
+A trainer is sick.
+! « a water leak has damaged the ceiling ».
+? Look at the graphic. Which room does the speaker offer?
+Willow
+Maple
+Oak
+Cedar
+! La taille juste en dessous de Cedar (80) : Willow, 40 places, pour 35 personnes.
+? What will be provided at no cost?
+Coffee
+Lunch
+A projector
+Parking
+! « We'll also provide coffee for your group free of charge ».
+
+# excerpt from a meeting
+G: Average waiting time in minutes
+| Month | Minutes
+| January | 14
+| February | 19
+| March | 11
+| April | 6
+M: Good morning, everyone. As you know, reducing the waiting time at our clinic has been our main goal this year. Have a look at the chart. In the worst month, half of our receptionists had the flu, and I'd like to thank those of you who worked extra hours. The big improvement came with the online booking system. We introduced it on the first of the month, and waiting times immediately fell to single figures. Some of our older patients still prefer the telephone, and that's fine. So Rosa has offered to prepare a simple leaflet that explains the system step by step. If you have ideas for it, please talk to her at lunch.
+? Look at the graphic. When were many receptionists ill?
+In February
+In January
+In March
+In April
+! « In the worst month » : février, avec 19 minutes d'attente.
+? What led to the improvement?
+A new booking system
+More receptionists
+Longer opening hours
+A larger waiting room
+! « The big improvement came with the online booking system ».
+? What will Rosa do?
+Create a leaflet
+Call older patients
+Work extra hours
+Organize a lunch
+! « Rosa has offered to prepare a simple leaflet ».

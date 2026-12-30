@@ -1,0 +1,767 @@
+=== P1
+
+img: t2-1.jpg
+A man is serving a customer at a counter.
+A man is hanging a menu on the wall.
+A woman is pouring herself some coffee.
+A woman is taking off her backpack.
+! L'homme sert une cliente. Les menus sont déjà accrochés au mur.
+
+img: t2-2.jpg
+Rows of chairs are facing a screen.
+An audience is watching a presentation.
+Some chairs are being carried outside.
+The carpet is being cleaned.
+! Les rangées de chaises sont orientées vers l'écran. Il n'y a personne dans la salle.
+
+img: t2-3.jpg
+A man is using a tool on a piece of wood.
+A man is loading wood onto a truck.
+A man is painting a wooden door.
+A man is hanging up his cap.
+! L'homme travaille le bois avec un ciseau. Il porte sa casquette, il ne l'accroche pas.
+
+img: t2-4.jpg
+A man is standing at the edge of the water.
+A man is swimming across a lake.
+Some people are rowing a boat.
+Some people are walking over a bridge.
+! Un pêcheur se tient au bord de l'eau. Il n'y a ni bateau ni pont.
+
+img: t2-5.jpg
+A large number of bicycles are parked near a building.
+Cyclists are riding along a busy road.
+A bicycle wheel is being replaced.
+A parking sign is being painted.
+! Les vélos sont garés. Le panneau est présent, mais personne ne le peint.
+
+img: t2-6.jpg
+A woman is holding a hair dryer.
+A woman is looking into a shopping bag.
+The women are arranging some flowers.
+The women are leaving a building.
+! La coiffeuse tient un sèche-cheveux. Les fleurs font seulement partie du décor.
+
+=== P2
+
+Who left this umbrella in the lobby?
+One of our guests, I suppose.
+It's supposed to rain all day tomorrow.
+Next to the entrance.
+! « Who » attend une personne. La pluie et l'entrée sont des pièges thématiques.
+
+Where is the annual conference being held this year?
+In Lisbon, I believe.
+Every spring.
+I'm holding the program in my hand right now.
+! « Where » attend un lieu. « holding » reprend « held ».
+
+When can I expect a reply to my application?
+Within ten business days.
+Yes, I applied online.
+To the personnel department on the second floor.
+! « When » attend un délai.
+
+What did you think of the new logo?
+I liked the old one better.
+It's printed at the top of every page.
+It was drawn by Kim.
+! On demande une opinion.
+
+Could you turn down the air conditioning?
+Of course, is it too cold for you?
+Turn left at the corner.
+The weather conditions should be fair this weekend.
+! Demande polie : « turn down » signifie baisser. « Turn left » joue sur le même mot.
+
+Why is the parking lot empty?
+It's a public holiday.
+There are about two hundred parking spaces.
+No, it's not mine.
+! « Why » attend une explication.
+
+Do you want to present first, or should I?
+I'd rather go after you.
+A birthday present.
+The first of June.
+! Question à choix : il préfère passer en second. « present » (cadeau) est un piège.
+
+How often does the shuttle bus run?
+Every twenty minutes.
+From the main gate.
+It usually takes a long time to get there.
+! « How often » porte sur la fréquence.
+
+Isn't Mr. Novak supposed to be at this meeting?
+He's on his way.
+It's on the first floor.
+I met him at a conference last year.
+! « He's on his way » confirme qu'il est attendu et qu'il va arriver.
+
+Who should I give this signed contract to?
+Leave it on Ms. Baker's desk.
+A two-year contract.
+The sign on the door is rather hard to read.
+! Réponse indirecte : on indique la bonne destinataire. « sign » reprend « signed ».
+
+I think we need a bigger storage room.
+I've been saying that for months.
+You can buy one at the hardware store downtown.
+A room with a view, please.
+! Une opinion appelle une réaction : ici, l'accord.
+
+How much does it cost to ship this overseas?
+It depends on the weight.
+By ship or by plane.
+That's much more than I can carry by myself.
+! « How much does it cost » : le prix varie selon le poids.
+
+Have you tried the new Korean restaurant?
+No, but I've heard good things about it.
+I'm trying to rest because I have a cold today.
+She's from Seoul.
+! Question fermée sur une expérience. « rest » ressemble à « restaurant ».
+
+What's wrong with the projector?
+It just needs a new bulb.
+The project ends in May.
+A slide presentation.
+! On demande la nature du problème. « project » est un piège sonore.
+
+You didn't lock the filing cabinet, did you?
+No, I thought you still needed it.
+The files are in the second drawer from the top.
+A member of the cabinet.
+! Question tag négative : « No » confirme qu'il n'est pas fermé à clé.
+
+When was the last time you updated the price list?
+Just before the holidays.
+It's the last one on the shelf.
+Forty-five euros.
+! « When was the last time » attend une date ou une période.
+
+Would you mind watching my bag for a moment?
+Not at all.
+It's half past two.
+A leather one.
+! « Would you mind... ? » : « Not at all » signifie « pas de problème ».
+
+Which department does Ravi work in?
+He was transferred to Purchasing last week.
+He leaves at five thirty.
+The department store is closing in half an hour.
+! « Which department » attend un service : les achats.
+
+Are these files in order of date or by customer name?
+By date, starting with the most recent.
+I'd like to order now.
+Yes, she's a new customer.
+! Question à choix : le classement est fait par date.
+
+The copier has run out of toner.
+There's a spare cartridge in the cabinet.
+I run every morning.
+Two coffees, please.
+! Un problème appelle une solution. « copier » et « coffees » se ressemblent.
+
+How do I get reimbursed for my train tickets?
+Fill out the form on the intranet.
+They were quite expensive.
+The training was useful.
+! « How » porte sur la procédure à suivre.
+
+Did the delivery arrive while I was out?
+I've been in a meeting all morning.
+It's a nice arrival hall, but it's always crowded.
+Yes, let's go out tonight.
+! Réponse indirecte : il n'en sait rien car il était en réunion.
+
+Where do we keep the extra batteries?
+We used the last ones yesterday.
+They last for hours.
+For my camera.
+! Réponse indirecte : il n'y en a plus. « last » a deux sens différents.
+
+Shall we take a short break?
+Let's finish this section first.
+Yes, it's broken.
+About fifty centimeters.
+! Suggestion : la réponse propose d'attendre. « broken » joue sur « break ».
+
+Why was the picnic moved indoors?
+Didn't you see the weather forecast?
+A basket of sandwiches.
+In front of the door.
+! La question en retour sous-entend que la météo est mauvaise.
+
+=== P3
+
+W: Excuse me, I've just arrived on the flight from Madrid, but my suitcase never appeared on the carousel.
+M: I'm sorry about that. Can you describe it for me?
+W: It's a medium-sized suitcase, dark green, with a red ribbon tied around the handle.
+M: Thank you. Let me check the system. OK, it seems your bag was put on a later flight. It should land at around nine tonight.
+W: Tonight? I have a presentation this evening, and all my notes are in there.
+M: I understand. Unfortunately, we can't get it here sooner. But if you give me the address of your hotel, we'll deliver it as soon as it arrives.
+? Where most likely are the speakers?
+At an airport
+At a train station
+At a luggage store
+At a hotel
+! « carousel », « flight » : la scène se passe à l'aéroport.
+? Why is the woman worried?
+She needs some notes for a presentation.
+She has lost her passport.
+She missed her connecting flight.
+She forgot the name of her hotel.
+! « I have a presentation this evening, and all my notes are in there ».
+? What does the man offer to do?
+Have the suitcase delivered
+Pay for a new suitcase
+Call the woman's office
+Arrange a taxi
+! « we'll deliver it as soon as it arrives ».
+
+M: Hi, Ingrid. I just got your expense report from the Chicago trip. Everything looks fine except for one thing. There's no receipt for the dinner on Tuesday.
+W: Oh, that was the dinner with the clients from Orbis. I'm sure I scanned it with the others.
+M: I have the hotel and the taxis, but nothing from the restaurant. I can't approve the payment without it.
+W: I may have thrown the paper copy away. Would a bank statement be enough?
+M: Only if the restaurant can't send you a duplicate. Most of them will do it if you call.
+W: OK, I'll try them this afternoon. They open at five.
+? What is missing from the woman's report?
+A receipt
+A signature
+A hotel address
+A travel date
+! « There's no receipt for the dinner on Tuesday ».
+? What did the woman do on Tuesday?
+She had dinner with clients.
+She flew back from Chicago.
+She changed hotels.
+She lost her wallet.
+! « that was the dinner with the clients from Orbis ».
+? What will the woman probably do later today?
+Call a restaurant
+Go to a bank
+Scan some documents
+Book a table
+! Elle va demander un duplicata au restaurant : « I'll try them this afternoon ».
+
+W: Hello. I bought these tomato plants here two weeks ago, and the leaves are already turning yellow.
+M: Let me have a look. Hmm, how often do you water them?
+W: Every morning and every evening. It's been so hot lately.
+M: That's probably the reason. Too much water damages the roots. Once a day is plenty, even in July.
+W: Really? I thought I was helping them. Is it too late to save them?
+M: Not at all. Let the soil dry for two days, and then give them some of this plant food. It's on that shelf, next to the garden gloves.
+W: Great. I'll take one bottle.
+? What problem does the woman have?
+Her plants look unhealthy.
+Her garden is too small.
+She cannot find a product.
+She bought the wrong seeds.
+! « the leaves are already turning yellow ».
+? What does the man say caused the problem?
+Too much water
+Lack of sunlight
+Insects
+Poor soil
+! « Too much water damages the roots ».
+? What will the woman buy?
+Plant food
+Garden gloves
+A watering can
+More tomato plants
+! « give them some of this plant food », puis « I'll take one bottle ».
+
+M: Hey, Sofia. Did you go to the training on the new inventory software yesterday?
+W: I did. Honestly, I expected it to be boring, but the trainer was excellent. She used examples from our own warehouse.
+M: I had to miss it because I was visiting a supplier. Do you know if there'll be another one?
+W: Not until next month. But I took a lot of notes, and she gave us a user guide. I could go over the main points with you.
+M: That would be a huge help. Are you free after lunch?
+W: I have a call at one, but any time after two is fine.
+? What does the woman say about the trainer?
+She was very good.
+She arrived late.
+She works in the warehouse.
+She spoke too quickly.
+! « the trainer was excellent ».
+? Why did the man miss the training?
+He was visiting a supplier.
+He was on vacation.
+He forgot the date.
+He was on a call.
+! « I had to miss it because I was visiting a supplier ».
+? When will the speakers probably meet?
+After two o'clock
+At one o'clock
+Before lunch
+Next month
+! « any time after two is fine ».
+
+M: Thanks for calling Bristow Kitchen Supply. This is Aaron.
+W: Hi, I own a restaurant called The Copper Pot, and one of our ovens stopped working last night. I need a replacement fast.
+M: I see. Do you know which model you have?
+W: It's a Falco 600. We've had it for eleven years.
+M: That one isn't made anymore, but the Falco 700 is the same size, and it uses about a third less electricity. I have two in stock.
+W: That sounds good. How soon could you install it? We have a wedding party on Saturday.
+M: We could do it tomorrow morning, before you open.
+? Why is the woman calling?
+To replace a broken appliance
+To reserve a table
+To cancel a delivery
+To ask for a user manual
+! « one of our ovens stopped working last night. I need a replacement fast ».
+? What does the man say about the Falco 700?
+It uses less energy.
+It is larger than the old model.
+It is no longer produced.
+It is currently on sale.
+! « it uses about a third less electricity ». C'est le 600 qui n'est plus fabriqué.
+? What event does the woman mention?
+A wedding party
+A cooking competition
+A staff meeting
+A grand opening
+! « We have a wedding party on Saturday ».
+
+W: Hi, Jonas. I've read your article on the island's fishing villages. It's wonderful. I'd like to make it the main story in our September issue.
+M: Thank you! That's great news.
+W: There's just one thing. The pictures you sent are a bit small for a double page. Do you have larger files?
+M: I'm afraid not. I took those with my phone. But I know a photographer who lives on the island. She could probably take some new ones this week.
+W: That would be ideal. What does she charge?
+M: I'm not sure. I'll ask her to send you some samples of her work along with her rates.
+? Who most likely is the woman?
+A magazine editor
+A travel agent
+A photographer
+A fisherman
+! Elle choisit l'article principal du numéro de septembre : rédactrice en chef.
+? What is the problem with the pictures?
+They are not large enough.
+They are too dark.
+They show the wrong village.
+They were published before.
+! « The pictures you sent are a bit small for a double page ».
+? What does the man say he will do?
+Contact a photographer
+Return to the island
+Rewrite an article
+Lower his price
+! Il va lui demander des échantillons et ses tarifs.
+
+M: Ms. Okafor, I've finished walking through the factory. In general, I'm impressed. Everything's clean, and all the workers are wearing safety glasses.
+W: I'm glad to hear it. Was there anything we need to fix?
+M: One thing. Some boxes were stacked in front of the emergency exit near the loading area. That door has to be clear at all times.
+W: You're right. We had a large delivery this morning, and we ran out of space. I'll have them moved immediately.
+M: Good. Then I can sign the inspection certificate today. I'd also suggest painting yellow lines on the floor there, so people know not to leave anything.
+? What is the man doing?
+Inspecting a factory
+Delivering boxes
+Applying for a job
+Repairing a door
+! Il a fait le tour de l'usine et signera le certificat d'inspection.
+? What problem does the man mention?
+An exit is blocked.
+Workers lack safety glasses.
+A certificate has expired.
+A floor is wet.
+! « Some boxes were stacked in front of the emergency exit ».
+? What does the man recommend?
+Marking an area of the floor
+Hiring more workers
+Building a new exit
+Ordering smaller boxes
+! « painting yellow lines on the floor ».
+
+W: OK, let's talk about the new packaging for our herbal teas. Ben, what did the focus group say?
+M: They loved the colors, but several people said the text was hard to read, especially the brewing instructions.
+W2: I was afraid of that. We tried to fit three languages on the back of the box.
+W: Could we print the instructions inside the lid instead?
+W2: We could. That would give us room for a larger font. But it means changing the printing process, so it would cost a little more.
+M: How much more?
+W2: About two cents a box. I can get an exact figure from the printer by tomorrow.
+? What product are the speakers discussing?
+Tea
+Cosmetics
+Medicine
+Cereal
+! « the new packaging for our herbal teas ».
+? What did the focus group dislike?
+The size of the text
+The choice of colors
+The shape of the box
+The price of the product
+! « the text was hard to read ».
+? What will one of the women do by tomorrow?
+Get a cost estimate
+Translate some instructions
+Meet a focus group
+Choose new colors
+! « I can get an exact figure from the printer by tomorrow ».
+
+M: Hi there. My wife and I would like to rent two bicycles for the day.
+W: Sure. City bikes are fifteen euros each, and electric ones are thirty.
+W2: What do you think, Pierre? The guidebook says the road to the lighthouse is really steep.
+M: Then let's go electric. How far can we ride before the battery runs out?
+W: About seventy kilometers, so you won't have any trouble. The lighthouse is only twelve kilometers from here.
+W2: And is there somewhere to have lunch on the way?
+W: There's a lovely fish restaurant in the village just before the hill. If you show them your rental ticket, you'll get a free dessert.
+? Why do the customers choose electric bicycles?
+The route is steep.
+They are cheaper.
+They are in a hurry.
+The other bicycles are all rented.
+! « the road to the lighthouse is really steep ».
+? What does the man ask about?
+How far the bicycles can go
+Where the lighthouse is
+What time the shop closes
+Whether helmets are included
+! « How far can we ride before the battery runs out? »
+? What can the customers get at the restaurant?
+A free dessert
+A map of the village
+A battery charge
+A reduced rental price
+! « you'll get a free dessert » en montrant le ticket de location.
+
+W: Hello, I'd like to get an estimate for moving some office furniture. We're relocating to a building on Pine Street next month.
+M: Certainly. How many people work in your office?
+W: Fourteen. We have the usual desks and chairs, plus a large conference table made of glass.
+M: OK. For the glass table, we'd build a special wooden crate. Our price would depend on the exact number of items, so I'd like to send someone to have a look. Is tomorrow morning possible?
+W: It is, but not before ten. And I should mention there's no elevator at the new place. We'll be on the second floor.
+M: Thanks for telling me. In that case, we'll bring two extra people on the day.
+? What is the woman planning to do?
+Move to a new location
+Buy new furniture
+Hire fourteen employees
+Renovate a building
+! « We're relocating to a building on Pine Street ».
+? What does the man say about the table?
+It will need special packaging.
+It is too heavy to move.
+It should be sold.
+It will not fit in the elevator.
+! « we'd build a special wooden crate ».
+? Why will the man bring extra workers?
+There is no elevator.
+The move is urgent.
+The street is narrow.
+A truck is unavailable.
+! « there's no elevator at the new place ».
+
+G: Evening courses
+| Course | Day
+| Spanish | Monday
+| Accounting | Tuesday
+| Web Design | Wednesday
+| Public Speaking | Thursday
+M: Hi, I'd like to register for an evening course. My company will pay for one as long as it's related to my job.
+W: That's generous. What do you do?
+M: I'm in sales. I thought about Spanish, because we have customers in Mexico, but I play in a band on Monday nights.
+W: How about this one, then? You'd learn to give presentations with more confidence. It's very popular with people in business.
+M: That would really be useful. I get so nervous in front of clients. Is there still space?
+W: There are two places left. I'll need a letter from your employer, though, if they're going to be billed.
+? Why is the man unable to take Spanish?
+He is busy on that day.
+He already speaks it.
+The course is full.
+His company will not pay for it.
+! « I play in a band on Monday nights ».
+? Look at the graphic. When will the man attend class?
+On Thursday
+On Monday
+On Tuesday
+On Wednesday
+! « give presentations with more confidence » correspond à Public Speaking, le jeudi.
+? What does the woman request?
+A letter from an employer
+A copy of a presentation
+A payment in advance
+A language certificate
+! « I'll need a letter from your employer ».
+
+G: Building directory
+| Floor | Company
+| 1 | Bright Smile Dental
+| 2 | Kessler & Partners Law
+| 3 | Atlas Travel
+| 4 | Nova Software
+W: Excuse me, I have a package for a Mr. Winters, but there's no company name on it. Do you know where he works?
+M: Winters? Yes, he's a lawyer. But the directory here is out of date. His firm moved up one floor last week, and the travel agency has closed.
+W: I see. So can I just go up?
+M: I'll need to call them first. All visitors have to be announced. Could you sign the book here, please?
+W: Sure. By the way, is it all right to leave my van in front of the entrance?
+M: For ten minutes, yes. After that, you'd get a ticket.
+? Why is the woman visiting the building?
+To make a delivery
+To see a dentist
+To plan a trip
+To repair a computer
+! « I have a package for a Mr. Winters ».
+? Look at the graphic. On which floor does Mr. Winters currently work?
+Floor 3
+Floor 2
+Floor 1
+Floor 4
+! Le cabinet était au 2e et a déménagé un étage plus haut : le 3e.
+? What does the man ask the woman to do?
+Sign a visitor book
+Move her van
+Come back later
+Show her driver's license
+! « Could you sign the book here, please? »
+
+G: Coupon: Hartley's Electronics
+| Purchase | Discount
+| Over $50 | $5 off
+| Over $100 | $15 off
+| Over $200 | $40 off
+| Over $500 | $120 off
+M: Excuse me, does this coupon work on headphones?
+W: It works on everything in the store except gift cards. Which ones are you interested in?
+M: These wireless ones for a hundred and eighty dollars. I travel a lot, and I'd like to block out the noise on planes.
+W: Good choice. They're light, and the battery lasts thirty hours. Just so you know, if you added a carrying case for twenty-five dollars, you'd reach the next discount level.
+M: Oh, you're right! Then the case would practically be free. I'll do that.
+W: Great. I'll get a new box from the back. The coupon ends today, so you came at the right time.
+? Why does the man want headphones?
+To use while traveling
+To give as a gift
+To make phone calls at work
+To listen to music while running
+! « I travel a lot, and I'd like to block out the noise on planes ».
+? Look at the graphic. What discount will the man receive?
+$40
+$5
+$15
+$120
+! 180 + 25 = 205 $, donc le palier « Over $200 » : 40 $ de remise.
+? What does the woman say about the coupon?
+It expires today.
+It can be used for gift cards.
+It must be printed.
+It is valid online only.
+! « The coupon ends today ».
+
+=== P4
+
+# telephone message
+M: Hello, Ms. Lindgren. This is Oscar from Fairway Furniture. I'm calling about the oak bookcase you ordered on March third. I'm sorry to say the manufacturer has run short of oak, and your order won't be ready for another three weeks. If you don't want to wait, we have the same bookcase in walnut, and I could deliver it this Friday. It normally costs sixty dollars more, but I'd give it to you at the original price. Please let me know what you'd prefer. You can reach me at the store until six, or just reply to the e-mail I sent you a few minutes ago. Again, I apologize for the delay.
+? What problem does the speaker mention?
+A material is in short supply.
+A truck has broken down.
+An address is incorrect.
+A product was damaged.
+! « the manufacturer has run short of oak ».
+? What does the speaker offer?
+A different version at no extra cost
+A full refund
+Free assembly
+A discount on the next order
+! Le modèle en noyer au prix du modèle en chêne.
+? What did the speaker recently do?
+He sent an e-mail.
+He visited a factory.
+He changed the store's hours.
+He delivered some furniture.
+! « the e-mail I sent you a few minutes ago ».
+
+# announcement
+W: Attention, Marlow's shoppers. Our store will be closing in thirty minutes. Please begin taking your purchases to the checkout counters on the first and third floors. The counter on the second floor is already closed. Before you leave, why not stop by the kitchen department? All cookware is forty percent off, and this offer ends tonight. We'd also like to remind you that starting next week, we'll be open on Sundays from eleven to five. If you've parked in our underground garage, don't forget to have your ticket stamped at any counter to receive two hours of free parking. Thank you for shopping at Marlow's, and have a pleasant evening.
+? Where is the announcement being made?
+In a department store
+In a restaurant
+In a parking garage
+In a supermarket
+! Des rayons sur plusieurs étages et un rayon cuisine : un grand magasin.
+? What will change next week?
+The store will open on Sundays.
+Cookware will be discounted.
+A floor will be closed.
+Parking fees will increase.
+! « starting next week, we'll be open on Sundays ».
+? What are listeners reminded to do?
+Get a ticket stamped
+Keep their receipts
+Join a loyalty program
+Return their shopping carts
+! « don't forget to have your ticket stamped ».
+
+# podcast
+M: Welcome back to Green Fingers, the podcast for people who love plants but have no garden. I'm Eddie Marsh. Last week we talked about herbs you can grow on a windowsill, and I got dozens of messages asking about light. So today I've invited Dr. Yuki Sato, who studies how plants grow under electric lamps. Her research team grows lettuce in an old underground station, believe it or not. In a moment, she'll explain which lamps to buy and which are a waste of money. But first, a quick reminder. We're giving away five copies of Dr. Sato's new book. To enter, just leave a review of this podcast before Sunday.
+? Who is the podcast intended for?
+People without a garden
+Professional farmers
+Science teachers
+Owners of flower shops
+! « for people who love plants but have no garden ».
+? What will Dr. Sato talk about?
+Choosing lamps
+Cooking with herbs
+Repairing train stations
+Writing a book
+! « she'll explain which lamps to buy ».
+? How can listeners win a book?
+By leaving a review
+By sending a photograph
+By answering a question
+By making a donation
+! « just leave a review of this podcast before Sunday ».
+
+# tour information
+W: Good afternoon, and welcome to the Bellini pasta factory. Before we go in, please put on the white coat and hat you've been given. We take hygiene very seriously. We'll begin in the mixing room, where flour and water become dough. After that, you'll see our oldest machine, which has been cutting spaghetti since nineteen fifty-two. Some people think we keep it just for tourists, but it still produces a ton of pasta every day. It's rather loud in there, so I'll explain everything before we enter. At the end, our chef will prepare three sauces for you to taste. If you have any food allergies, please tell me now rather than later.
+? What are listeners asked to do first?
+Put on special clothing
+Wash their hands
+Turn off their phones
+Sign a form
+! « please put on the white coat and hat ».
+? What does the speaker say about the oldest machine?
+It is still in use.
+It was recently repaired.
+It is kept in a museum.
+It is very quiet.
+! « it still produces a ton of pasta every day ».
+? What will happen at the end of the tour?
+Food will be served.
+A film will be shown.
+Gifts will be handed out.
+A photograph will be taken.
+! « our chef will prepare three sauces for you to taste ».
+
+# introduction
+M: Good morning, and thank you all for being here so early. It's my pleasure to introduce our keynote speaker, Amara Diallo. Ten years ago, Ms. Diallo was a school teacher who repaired computers in her spare time. She noticed that her students were sharing one old laptop among six people. So she started collecting used machines from local companies, fixing them, and giving them to schools. Today her organization, Second Screen, has delivered more than ninety thousand computers in twelve countries. This morning, she'll tell us how she persuaded large companies to become partners. There'll be time for questions afterward, so please write them down as you think of them. Please welcome Amara Diallo.
+? What was Ms. Diallo's previous job?
+Teacher
+Accountant
+Engineer
+Journalist
+! « Ms. Diallo was a school teacher ».
+? What does Second Screen do?
+It provides computers to schools.
+It designs educational games.
+It trains company managers.
+It sells laptops to students.
+! Elle répare des ordinateurs usagés et les donne aux écoles.
+? What will Ms. Diallo talk about?
+Working with large companies
+Learning to repair computers
+Teaching in twelve countries
+Choosing a career
+! « how she persuaded large companies to become partners ».
+
+# advertisement
+W: It's six o'clock, you're tired, and the fridge is empty. Sound familiar? With Dinner Crate, everything you need arrives at your door, already measured, with recipes that take less than half an hour. Choose from twenty new dishes each week, including options for vegetarians. We buy directly from local farms, so our vegetables are usually picked the day before you receive them. And because we send exactly the right amount, you'll throw away less food. Going on holiday? Skip a week, or as many weeks as you want, with a single click. Order your first crate today using the code hungry, and we'll add a set of kitchen knives at no extra charge.
+? What is being advertised?
+A meal delivery service
+A cooking school
+A restaurant
+A kitchen design company
+! Des ingrédients et des recettes livrés à domicile.
+? What does the speaker say about the vegetables?
+They come from local farms.
+They are already cooked.
+They are frozen.
+They can be ordered separately.
+! « We buy directly from local farms ».
+? What will new customers receive?
+Some knives
+A recipe book
+A free second crate
+A set of plates
+! « we'll add a set of kitchen knives at no extra charge ».
+
+# news report
+M: In local news, work on the Kingsley River bridge will finally begin on Monday. The bridge was built more than eighty years ago for horse carts and a few cars. These days, it carries eleven thousand vehicles a day. The project will add a lane in each direction and, for the first time, a path for cyclists. The mayor said the construction would take fourteen months. Residents may remember that the city hall renovation was supposed to take six. During the work, a free ferry will carry pedestrians across the river every fifteen minutes. A detailed map of detours for drivers can be found on the city's website. Now, over to Rachel for the weather.
+? What will be added to the bridge?
+A path for cyclists
+A toll booth
+New streetlights
+A railway line
+! « for the first time, a path for cyclists ».
+? What does the speaker imply when he says, "the city hall renovation was supposed to take six"?
+The bridge may not be finished on time.
+The city hall is now open.
+The mayor was successful.
+The bridge will be cheap to build.
+! Il rappelle un retard passé pour suggérer que les 14 mois ne seront pas tenus.
+? How will pedestrians be able to cross the river?
+By boat
+By bus
+By using a tunnel
+By using another bridge
+! « a free ferry will carry pedestrians across the river ».
+
+# announcement
+W: Hello, everyone, and welcome to the second day of the National Nursing Conference. I have a few quick announcements. First, the exhibition hall was extremely crowded yesterday at noon, so today we've divided lunch into two groups. If your badge has a blue sticker, please eat at twelve. If it's yellow, please wait until one. Second, someone left a pair of glasses in the Rosewood Room. You can claim them at the information desk. And finally, the slides from yesterday's talks are now online. You'll need the password printed on the back of your badge to open them. Our first speaker today is already here, so please take your seats.
+? Why were changes made to lunch?
+To avoid crowding
+To reduce food waste
+To allow time for a tour
+To save money
+! « the exhibition hall was extremely crowded yesterday at noon ».
+? What was found in the Rosewood Room?
+Eyeglasses
+A badge
+A laptop
+A set of keys
+! « someone left a pair of glasses in the Rosewood Room ».
+? What is printed on the back of the badges?
+A password
+A map
+A schedule
+A phone number
+! « the password printed on the back of your badge ».
+
+# broadcast
+G: Four-day forecast
+| Day | Weather
+| Thursday | Rain
+| Friday | Cloudy
+| Saturday | Sunny
+| Sunday | Strong wind
+M: Good evening, this is Neil Barrow with your local forecast. If you're tired of the rain, I have good news. It'll stop by tomorrow night, and then things slowly improve. The best day by far will be the one with clear skies, and that's exactly when the Riverside Food Festival takes place. Organizers have told us they expect around five thousand visitors, so I'd recommend going by bike or on foot. If you're thinking of sailing this weekend, however, be careful. By the end of it, we'll have gusts of up to eighty kilometers an hour along the coast. I'll be back with an update at ten.
+? Look at the graphic. On which day will the festival take place?
+Saturday
+Thursday
+Friday
+Sunday
+! « the one with clear skies » : samedi, le seul jour ensoleillé.
+? What does the speaker recommend?
+Not driving to the festival
+Arriving at the festival early
+Buying tickets online
+Bringing an umbrella
+! « I'd recommend going by bike or on foot ».
+? What does the speaker warn listeners about?
+Dangerous conditions for sailing
+Flooded roads near the river
+Low temperatures at night
+A canceled event
+! Des rafales de 80 km/h le long de la côte.
+
+# talk
+G: Trail guide
+| Trail | Length
+| Fox Trail | 2 km
+| Lake Trail | 5 km
+| Ridge Trail | 9 km
+| Summit Trail | 14 km
+W: Good morning, hikers, and welcome to Stonefield National Park. I'm Ranger Lucy Hale. We'd planned to walk around the lake today, but part of the path is under water after last week's storm. Instead, we'll take the nine-kilometer route. It's a bit longer, but the view over the valley is worth it, and we'll still be back by three. Please make sure you have at least a liter of water with you. If you don't, you can fill your bottle at the visitor center. One more thing. It's nesting season for eagles, so I'll ask you to keep your voices down when we get near the cliffs. Ready? Let's go.
+? Look at the graphic. Which trail will the group take today?
+Ridge Trail
+Fox Trail
+Lake Trail
+Summit Trail
+! « we'll take the nine-kilometer route » : Ridge Trail.
+? What are listeners asked to carry?
+Water
+A map
+Food
+A raincoat
+! « make sure you have at least a liter of water ».
+? Why should listeners be quiet near the cliffs?
+To avoid disturbing birds
+To hear the guide
+To prevent falling rocks
+To respect other hikers
+! « It's nesting season for eagles ».

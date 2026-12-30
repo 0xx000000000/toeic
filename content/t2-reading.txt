@@ -1,0 +1,877 @@
+=== P5
+
+The warranty covers any repairs that are ------- during the first two years.
+necessary
+necessarily
+necessity
+necessitate
+! [forme] Après le verbe « are », on attend un adjectif attribut.
+
+Ms. Duarte asked the interns to introduce ------- at the beginning of the meeting.
+themselves
+them
+their
+they
+! [pronom] Les stagiaires se présentent eux-mêmes : pronom réfléchi.
+
+The board has not ------- decided where to build the new plant.
+yet
+still
+already
+ever
+! [vocabulaire] « has not yet decided » : pas encore. « still » se placerait avant « has not ».
+
+Orders placed ------- noon will be delivered the same day.
+before
+into
+among
+along
+! [préposition] « before noon » : avant midi.
+
+Every item in the store ------- with a price tag last night.
+was labeled
+labeled
+is labeling
+has labeled
+! [verbe] « every item » subit l'action et « last night » impose le passé : prétérit passif.
+
+The airline is known for its ------- to passenger safety.
+commitment
+committed
+commit
+committing
+! [forme] Après « its », on attend un nom. « commitment to » : engagement envers.
+
+If you have lost your password, click the link below to ------- it.
+reset
+return
+repay
+replay
+! [vocabulaire] « reset a password » : réinitialiser un mot de passe.
+
+The accounting team worked late ------- finish the annual report on time.
+in order to
+in addition to
+as a result
+so that
+! [connecteur] « in order to » + verbe exprime le but. « so that » demande un sujet et un verbe conjugué.
+
+Dr. Lindqvist's lecture was both informative ------- entertaining.
+and
+but
+or
+nor
+! [connecteur] « both... and... » : à la fois... et...
+
+The new regulations will take ------- on the first of January.
+effect
+result
+place
+impact
+! [vocabulaire] « take effect » : entrer en vigueur. « take place » signifie avoir lieu (un événement).
+
+By the time the guests arrived, the staff ------- setting up the banquet room.
+had finished
+has finished
+finishes
+will finish
+! [verbe] Action antérieure à une autre action passée : past perfect.
+
+Our hotel is ------- for families with young children.
+ideal
+ideally
+idealize
+idealism
+! [forme] Un adjectif attribut suit « is ».
+
+Passengers are advised to arrive at least two hours ------- their scheduled departure.
+prior to
+instead of
+except for
+apart from
+! [préposition] « prior to » : avant.
+
+The factory uses ------- half as much water as it did ten years ago.
+approximately
+approximate
+approximation
+approximated
+! [forme] Un adverbe modifie « half as much ».
+
+Mr. Adeyemi is looking forward to ------- the new branch in Nairobi.
+managing
+manage
+managed
+manages
+! [verbe] Dans « look forward to », « to » est une préposition : suivi de la forme en -ing.
+
+The brochure provides a ------- description of each apartment.
+detailed
+detail
+detailing
+details
+! [forme] Un adjectif est nécessaire : « a detailed description ».
+
+Several residents have ------- concerns about the noise from the construction site.
+expressed
+impressed
+compressed
+pressed
+! [vocabulaire] « express concerns » : faire part de ses inquiétudes.
+
+The conference room must be reserved at least one week in -------.
+advance
+progress
+front
+early
+! [vocabulaire] « in advance » : à l'avance.
+
+The candidate ------- résumé impressed us the most lives in Montreal.
+whose
+who
+which
+whom
+! [pronom] « whose » marque la possession : le CV du candidat.
+
+Sales have increased steadily ------- the past three quarters.
+over
+at
+to
+between
+! [préposition] « over the past three quarters » : au cours des trois derniers trimestres.
+
+The cafeteria will remain open ------- the kitchen is being renovated.
+while
+during
+despite
+because of
+! [connecteur] « while » + sujet + verbe. Les trois autres se construisent avec un nom.
+
+The committee will ------- all applications by the end of the week.
+review
+revive
+remind
+reveal
+! [vocabulaire] « review applications » : examiner les candidatures.
+
+Ticket prices vary ------- on the season and the day of the week.
+depending
+dependent
+depend
+dependable
+! [forme] « depending on » : selon.
+
+The company's profits were ------- than analysts had predicted.
+higher
+high
+highest
+highly
+! [forme] « than » impose le comparatif.
+
+All employees are encouraged ------- part in the charity run.
+to take
+taking
+take
+taken
+! [verbe] « be encouraged to + base verbale ».
+
+The delivery driver left the package with a neighbor because ------- was home.
+no one
+anyone
+someone
+everyone
+! [pronom] Il n'y avait personne à la maison, d'où le dépôt chez un voisin.
+
+Please ------- that all windows are closed before you leave the building.
+ensure
+assure
+insure
+secure
+! [vocabulaire] « ensure that » : s'assurer que. « assure » demande une personne comme complément.
+
+The museum's collection of maps is ------- the largest in Europe.
+among
+between
+within
+beside
+! [préposition] « among the largest » : parmi les plus grandes.
+
+The software update was released ------- than the developers had planned.
+earlier
+early
+earliest
+as early
+! [forme] « than » impose le comparatif « earlier ».
+
+Customers will be charged a small ------- for changing their reservation.
+fee
+fare
+wage
+fund
+! [vocabulaire] « fee » : frais de service. « fare » est le prix d'un trajet et « wage » un salaire.
+
+=== P6
+
+# e-mail
+To: Olivia Brandt
+From: Swift Line Couriers
+Subject: Your delivery
+Dear Ms. Brandt,
+We tried to deliver a package to your address this morning, but nobody was [1] to sign for it. The package has been taken to our office at 14 Station Road, where we will keep it for ten days. [2], you can choose a new delivery date on our website.
+If you decide to collect the package yourself, please bring this message and a form of identification. [3]. If you would like someone else to collect it for you, that person must also bring a letter [4] by you.
+Swift Line Couriers
+?
+available
+availability
+availably
+avail
+! [forme] Adjectif attribut après « was ».
+?
+Alternatively
+Therefore
+For example
+In fact
+! [connecteur] On propose une seconde possibilité : choisir une autre date.
+?
+Our office is open until 8 P.M. on weekdays.
+The package was damaged on the way.
+We no longer deliver to your area.
+Your payment has not been received.
+! Information utile pour quelqu'un qui vient retirer son colis en personne.
+?
+signed
+signing
+signs
+to sign
+! [verbe] La lettre est signée par vous : participe passé à valeur passive.
+
+# memo
+To: All drivers
+From: Curtis Boyle, Fleet Manager
+Subject: Vehicle checks
+Starting next week, drivers will be required to check their vehicles every morning before leaving the depot. A short form listing the points to check [1] in each vehicle. The check should take [2] than five minutes.
+If you notice a problem, do not drive the vehicle. [3]. A mechanic will be on duty from 6 A.M. to look at it.
+Last year, three of our trucks broke down on the highway. All three breakdowns could have been [4]. Let's make sure that this year is different.
+?
+will be placed
+placed
+has placed
+placing
+! [verbe] À partir de la semaine prochaine, le formulaire sera placé : futur passif.
+?
+less
+little
+least
+few
+! [forme] « less than five minutes » : moins de cinq minutes.
+?
+Instead, report it to me immediately.
+You may listen to the radio.
+The form is printed on both sides.
+Driving is a useful skill.
+! La phrase dit quoi faire à la place de conduire un véhicule défectueux.
+?
+prevented
+presented
+pretended
+prescribed
+! [vocabulaire] « prevented » : évitées. Les autres mots sont seulement ressemblants.
+
+# advertisement
+## Fresh paint, fresh start
+Is your home ready for a new look? At Colorado Brothers, we have [1] painting homes in this area for more than thirty years. Our experienced team will help you choose the [2] colors for every room.
+We know that having painters in your home can be stressful. [3]. We cover your furniture, work quickly, and clean up at the end of each day.
+Call us before October 31 to receive a free estimate and 15 percent off the total price. This offer applies [4] indoor work only.
+?
+been
+being
+be
+was
+! [verbe] « have been painting » : present perfect continu avec « for more than thirty years ».
+?
+right
+rightly
+righting
+rights
+! [forme] Un adjectif précède « colors » : les bonnes couleurs.
+?
+That is why we do everything we can to make it easy.
+Paint should be stored in a cool place.
+Our office is closed on weekends.
+Many people prefer to live in apartments.
+! La phrase répond au stress évoqué et introduit les mesures décrites ensuite.
+?
+to
+for
+at
+with
+! [préposition] « apply to » : s'appliquer à.
+
+# article
+## City library to lend more than books
+PORTVALE (April 2) — Starting this month, members of the Portvale City Library can borrow tools, musical instruments, and even camping equipment. Library director Samuel Eze got the idea [1] he noticed how many people asked where they could rent a drill. "Most of us need a drill for ten minutes a year," he explained. "It makes no sense for everybody to [2] one."
+Items may be borrowed for one week. [3]. The library is still looking for donations, [4] for children's bicycles and sewing machines.
+?
+when
+unless
+until
+whether
+! [connecteur] L'idée est venue au moment où il a fait ce constat.
+?
+own
+owe
+earn
+allow
+! [vocabulaire] « own » : posséder. « owe » signifie devoir de l'argent.
+?
+There is no charge, but late returns will cost $2 a day.
+The library was built in 1911.
+Camping is not permitted in the city.
+Mr. Eze plays the guitar.
+! La phrase complète les conditions de prêt qui viennent d'être énoncées.
+?
+especially
+special
+specialize
+specialty
+! [forme] Un adverbe : « surtout ».
+
+=== P7
+
+# sign
+## Rooftop pool
+Open daily 7 A.M.–9 P.M. for hotel guests only
+Please shower before entering the water.
+Towels are available from the attendant. Do not take room towels to the pool.
+Food is permitted in the seating area, but glass is not allowed anywhere on the roof.
+Children under 12 must be with an adult.
+? Who may use the pool?
+People staying at the hotel
+Residents of the city
+Members of a club
+Adults only
+! « for hotel guests only ».
+? What is prohibited on the roof?
+Glass containers
+Food
+Children
+Towels
+! « glass is not allowed anywhere on the roof ».
+
+# text-message chain
+Nora Lind (8:41 A.M.) Morning, Sam. The train is stuck outside Weston. They say it's a problem with the doors.
+Sam Oyelowo (8:42 A.M.) Oh no. The Fujimoto people are arriving at nine thirty.
+Nora Lind (8:43 A.M.) I know. Could you start without me? The slides are in the shared folder.
+Sam Oyelowo (8:44 A.M.) No problem. I'll begin with the factory tour. That should give you an extra half hour.
+Nora Lind (8:45 A.M.) Brilliant. I owe you lunch.
+? What problem does Ms. Lind have?
+She will arrive late.
+She has lost some files.
+She cannot find the factory.
+She forgot about a meeting.
+! Son train est immobilisé.
+? At 8:44 A.M., why does Mr. Oyelowo suggest starting with the factory tour?
+To allow Ms. Lind time to arrive
+To avoid using the slides
+To let the visitors rest
+To save time in the afternoon
+! « That should give you an extra half hour ».
+
+# receipt
+## Juniper Garden Center
+Date: April 19  Time: 10:52
+| Item | Price
+| Lavender (3) | $17.97
+| Potting soil, 20 L | $8.50
+| Clay pot, large | $24.00
+| Member discount | –$5.05
+| Total | $45.42
+Plants can be returned within 14 days if they have been cared for properly. Pots and tools can be returned within 60 days. Please bring this receipt.
+Did you know? Our experts give free advice every Saturday from 9 to 11 A.M.
+? What is suggested about the customer?
+The customer is a member of the garden center.
+The customer returned a plant.
+The customer bought three large pots for a garden.
+The customer paid in cash.
+! La remise « Member discount » a été appliquée.
+? What is the last day the clay pot can be returned?
+60 days after April 19
+14 days after April 19
+The following Saturday
+The end of April
+! « Pots and tools can be returned within 60 days ».
+
+# e-mail
+To: Members of the Milltown Running Club
+From: Pia Holm
+Date: September 3
+Subject: Sunday's run
+Hello, runners,
+Because of the food festival in Castle Park, we cannot use our normal route this Sunday. We will meet at the boat house on River Road instead and follow the river to the old mill and back. The distance is about the same, ten kilometers.
+We will start at 8 A.M., an hour earlier than usual, because hot weather is expected. There is no drinking water on this route, so please bring your own.
+Pia
+? Why has the meeting place been changed?
+An event is being held.
+A road is being repaired.
+The park closes early.
+A boat house has opened.
+! Le festival gastronomique occupe Castle Park.
+? What time does the club usually start on Sundays?
+At 9 A.M.
+At 7 A.M.
+At 8 A.M.
+At 10 A.M.
+! Départ à 8 h, « an hour earlier than usual » : d'habitude 9 h.
+
+# letter
+Dear Ms. Castellan,
+I have been a customer of your bank for sixteen years, and I have always been satisfied with the service at the Orchard Street branch. I was therefore sorry to read that it will close in March.
+I understand that most people now do their banking online. However, my mother, who is 84, does not use a computer. The nearest branch will be seven kilometers away, and there is no direct bus. Many of her neighbors are in the same position.
+Could the bank send a mobile branch to our area once or twice a week? I have seen this done by other banks in the region, and it seems to work well.
+I look forward to your reply.
+Martin Okoro
+? Why did Mr. Okoro write the letter?
+To express concern about a closure
+To open a new account
+To complain about an employee at a branch
+To ask for a loan
+! Il regrette la fermeture de l'agence d'Orchard Street.
+? What is suggested about Mr. Okoro's mother?
+She lives near the Orchard Street branch.
+She works for a bank.
+She recently moved.
+She enjoys using a computer to do her banking.
+! La fermeture l'éloigne de sept kilomètres de l'agence la plus proche.
+? What does Mr. Okoro propose?
+A bank that travels to customers
+A new bus route
+Computer lessons for older people
+Longer opening hours
+! « a mobile branch » qui viendrait une ou deux fois par semaine.
+
+# article
+## Taste of success for school project
+What began as a science lesson has turned into a business. Three years ago, students at Lyndale High School planted a few pepper plants to study how they grow. When they ended up with far more peppers than expected, their teacher, Rosa Guzman, suggested making hot sauce.
+The first fifty bottles sold out in a single afternoon at the school fair. Today, Lyndale Fire is sold in twenty-three shops. Students run every part of the company, from designing labels to dealing with orders.
+The money pays for school trips. Last month, forty students traveled to a chili festival, where their sauce won second prize. "The judges didn't know we were a school until they came to give us the medal," said Ms. Guzman.
+? Why did the students first grow peppers?
+To learn about plants
+To prepare for a competition
+To raise money for a trip
+To supply local shops
+! « to study how they grow », dans un cours de sciences.
+? The word "run" in paragraph 2 is closest in meaning to
+manage
+race
+hurry
+pour
+! « run a company » : diriger une entreprise.
+? What is indicated about the festival judges?
+They were unaware that the makers were students.
+They bought fifty bottles of sauce for their families.
+They visited the school.
+They had tasted the sauce before.
+! « The judges didn't know we were a school ».
+
+# notice
+## Lift replacement at Marlborough House
+The two lifts in the building are forty years old and need to be replaced. The work will be done in two stages so that one lift is always in service.
+| Stage | Lift | Dates
+| 1 | East lift | February 3–28
+| 2 | West lift | March 10–April 4
+During this time, please allow a few extra minutes in the mornings, when the lifts are busiest. Furniture and other large objects may only be moved on weekends. If you are planning to move in or out, contact the building manager, Agnes Pohl, at least a week beforehand.
+The new lifts will use 40 percent less electricity, and the savings will be used to lower the monthly building charge.
+? What is indicated about the project?
+It will be completed in two parts.
+It will take forty days.
+It will require residents to move out.
+It will be done at night.
+! « The work will be done in two stages ».
+? What are residents who are moving asked to do?
+Inform the building manager
+Use the stairs
+Pay an additional charge
+Wait until April
+! Prévenir Agnes Pohl au moins une semaine avant.
+? What is mentioned as a benefit of the new lifts?
+They will reduce costs for residents.
+They will be larger.
+They will be quieter.
+They will arrive more quickly in the mornings.
+! L'économie d'électricité fera baisser les charges mensuelles.
+
+# e-mail
+To: Joanna Fields
+From: Victor Amsel
+Date: May 6
+Subject: Your visit to our vineyard
+Dear Ms. Fields,
+We are delighted that you have chosen our vineyard for your company's outing on June 12. I am writing to confirm the details.
+Your group of 28 will arrive at 10 A.M. —[1]—. We will begin with a walk through the vines, followed by a visit to the cellar. The cellar is kept at 12 degrees all year. —[2]—. Lunch will be served at one o'clock under the walnut trees.
+After lunch, you will be able to choose between a tasting and a workshop in which participants create their own label for a bottle. —[3]—. The workshop is limited to twelve people, so please let me know who would like to attend.
+You mentioned that some of your colleagues will be coming by train. —[4]—. Our driver can meet them at Altdorf station if you tell me the time of their arrival.
+Kind regards,
+Victor Amsel
+? What is the purpose of the e-mail?
+To provide information about an event
+To advertise a new wine
+To apologize for a cancellation
+To invite Ms. Fields to a job interview
+! « I am writing to confirm the details ».
+? What does Mr. Amsel offer to do?
+Arrange transportation from a station
+Send a menu
+Change the date
+Lower the price
+! « Our driver can meet them at Altdorf station ».
+? What is Ms. Fields asked to send?
+The names of workshop participants
+A payment of a deposit
+A drawing for a label
+A list of food allergies
+! « please let me know who would like to attend ».
+?< We therefore recommend bringing a light jacket.
+[2]
+! « therefore » découle de la température de 12 degrés dans la cave : position [2].
+
+# article
+## The town that turned off its lights
+Visitors to Corran, a village of 600 people in the hills, are often surprised when evening comes. There are no streetlights. They were switched off eleven years ago, and the villagers have never looked back.
+It started with a broken cable. For two weeks, the streets were dark, and people began to notice the stars. "I was sixty-one, and I had never seen the Milky Way from my own garden," says retired nurse Edith Garrow. When the cable was fixed, she went from door to door with a petition to leave the lights off.
+Not everyone agreed at first. Some feared that there would be more accidents or crime. Neither happened. Instead, astronomers arrived, then photographers, and then families. The village, which had one guesthouse at the time, now has nine.
+Other places have asked Corran for advice. Mrs. Garrow's is simple. "Try it for two weeks," she tells them. "You can always turn them back on."
+? What caused the streetlights to go out originally?
+A technical fault
+A decision by the villagers
+A lack of money
+A request from astronomers
+! « It started with a broken cable ».
+? The phrase "looked back" in paragraph 1 is closest in meaning to
+regretted it
+turned around
+remembered
+returned
+! « never looked back » : ils ne l'ont jamais regretté.
+? What is indicated about tourism in Corran?
+It has increased.
+It has caused more accidents.
+It is limited to the summer.
+It began before the lights went out.
+! D'une à neuf maisons d'hôtes.
+? What does Mrs. Garrow recommend to other places?
+Trying the idea for a short time
+Repairing old cables
+Building more guesthouses
+Asking photographers for help
+! « Try it for two weeks ».
+
+# online chat discussion
+Petra Nowak (2:15 P.M.) Hi, everyone. The client loved the garden design, but she wants it finished by May 20 instead of June 5.
+Dominic Shaw (2:16 P.M.) That's two weeks less. The stone for the terrace won't even get here until May 9.
+Petra Nowak (2:17 P.M.) Could we get it somewhere else?
+Dominic Shaw (2:18 P.M.) Not that color. She was very clear about it.
+Hye-jin Lee (2:20 P.M.) What if we plant first and build the terrace last? The plants are ready at the nursery. I checked yesterday.
+Dominic Shaw (2:21 P.M.) We'd be walking over the new flower beds with heavy stones.
+Hye-jin Lee (2:22 P.M.) Not if we start at the back of the garden and leave a path along the wall.
+Dominic Shaw (2:24 P.M.) That could work. I'd need two extra people for the terrace, though.
+Petra Nowak (2:25 P.M.) I'll find the money for that. She has offered to pay more for the earlier date. Hye-jin, can you draw up a new schedule?
+Hye-jin Lee (2:26 P.M.) You'll have it by five.
+? What does the client want to change?
+The completion date
+The color of the stone
+The size of the terrace
+The type of plants
+! Le 20 mai au lieu du 5 juin.
+? At 2:18 P.M., what does Mr. Shaw mean when he writes, "Not that color"?
+Other suppliers do not have the right stone.
+The client dislikes the design.
+The plants in the garden should be a different color.
+He prefers another kind of stone.
+! On ne trouve pas cette couleur de pierre ailleurs.
+? What does Ms. Lee suggest?
+Changing the order of the work
+Using lighter stones
+Hiring another company
+Removing a wall
+! Planter d'abord et construire la terrasse à la fin.
+? What will Ms. Lee do by five o'clock?
+Prepare a schedule
+Visit the nursery
+Contact the client
+Order some stone
+! « can you draw up a new schedule? » – « You'll have it by five ».
+
+# Web page
+## Blue Door Language School
+Study in the heart of Valencia. All levels, small classes, experienced teachers.
+| Course | Hours per week | Price per week
+| Standard | 15 | €180
+| Intensive | 25 | €270
+| Evening | 6 | €80
+| Private lessons | Flexible | €35 per hour
+New courses begin every Monday. Prices do not include course books (€25). Students who book four weeks or more receive a free cooking class. We can also arrange a room with a local family for €160 a week.
+# e-mail
+To: info@bluedoor.example
+From: Kenji Watanabe
+Date: March 15
+Subject: Booking
+Hello,
+I would like to book four weeks of Spanish lessons starting on Monday, April 7. I work remotely for a software company and have to be online every afternoon from two o'clock, so I can only study in the mornings. For this reason, I think 25 hours a week would be too much.
+I studied Spanish at university, but that was ten years ago. Is there a test I could take to find out my level?
+I would also like to stay with a family. Would it be possible to have one with a fast internet connection? I need it for my work.
+Thank you,
+Kenji Watanabe
+? How much will Mr. Watanabe probably pay per week for his lessons?
+€180
+€80
+€270
+€160
+! 25 heures seraient trop et il n'étudie que le matin : cours Standard à 180 €.
+? What will Mr. Watanabe receive at no additional cost?
+A cooking class
+A course book
+A week of lessons
+A private lesson
+! Offert à partir de quatre semaines réservées.
+? What does Mr. Watanabe ask about?
+Checking his language ability
+Finding a job in Valencia
+Studying in the evening
+Changing his start date
+! « Is there a test I could take to find out my level? »
+? What is important to Mr. Watanabe about his accommodation?
+A good internet connection
+A quiet neighborhood
+A short walk to the school
+A low price
+! Il en a besoin pour travailler à distance.
+? What is true about the school?
+Courses start once a week.
+Books are free of charge.
+It is located outside the city.
+It only accepts beginners.
+! « New courses begin every Monday ».
+
+# letter
+Dear Mr. Pereira,
+Thank you for bringing your grandfather's violin to our workshop on January 8. I have now examined it carefully. It was made in Bohemia around 1890, and the wood is in excellent condition. The following repairs would be needed to make it playable again.
+| Repair | Cost
+| New strings | $60
+| Closing a crack in the back | $240
+| New bridge | $95
+| Cleaning and polishing | $80
+The crack is the most important, as it will grow if nothing is done. The cleaning is optional. I would need about three weeks for the work.
+For insurance purposes, I estimate the value of the violin at $4,500 once it has been repaired.
+Yours sincerely,
+Helga Brandstetter
+# e-mail
+To: Helga Brandstetter
+From: Rui Pereira
+Date: January 20
+Subject: Violin
+Dear Ms. Brandstetter,
+Thank you for your letter. I had no idea the violin was so old! My daughter wants to learn to play it, so please go ahead with everything except the optional work. We like the way it looks. My grandfather's hands made those marks.
+Could it be ready by February 14? It is my daughter's birthday, and she has a concert at school on February 20.
+Also, would you be able to give me an official document stating the value? My insurance company says that a letter is not enough.
+Best regards,
+Rui Pereira
+? What is suggested about the violin?
+It cannot be played at the moment.
+It was made by Mr. Pereira's grandfather.
+It has already been repaired once.
+It is worth less than the repairs.
+! Des réparations sont nécessaires « to make it playable again ».
+? According to the letter, why should the crack be repaired?
+It will get bigger.
+It affects the color.
+It makes a noise.
+It is dangerous.
+! « it will grow if nothing is done ».
+? Which repair does Mr. Pereira NOT want?
+Cleaning and polishing
+New strings
+Closing a crack
+A new bridge
+! Il veut tout sauf le travail facultatif : le nettoyage.
+? Why does Mr. Pereira mention his grandfather's hands?
+To explain why he likes the violin's appearance
+To describe how the crack was made
+To show that the violin is too large for his daughter
+To praise his grandfather's playing
+! Les marques laissées par son grand-père ont une valeur sentimentale.
+? What does Mr. Pereira request?
+An official certificate
+A lower price
+A music teacher
+A new case
+! « an official document stating the value ».
+
+# brochure
+## Whitcombe Castle: rooms for your event
+| Room | Capacity | Details
+| Great Hall | 200 | Fireplace, stage
+| Rose Room | 60 | View of the gardens
+| Library | 25 | Large table, screen
+| Terrace | 120 | Outdoor, May to September only
+Prices include tables, chairs, and staff. Catering must be ordered from our own kitchen. Visitors may explore the castle free of charge on the day of their event.
+# e-mail
+To: events@whitcombe-castle.example
+From: Farida Aziz
+Date: October 2
+Subject: Company dinner
+Hello,
+I am planning a dinner for my company on December 5 to celebrate our tenth anniversary. There will be about fifty of us. We do not need a stage, just a pleasant room and good food. Last year, my sister held her wedding on your terrace, and she still talks about the dessert.
+We would like to give each guest a small box of chocolates made by a friend of mine. Would that be allowed? I noticed your rule about catering.
+Farida Aziz
+# e-mail
+To: Farida Aziz
+From: Duncan Reid
+Date: October 3
+Subject: RE: Company dinner
+Dear Ms. Aziz,
+Congratulations on your anniversary! The room that would suit you best is free on December 5. Although it will be too dark to see much through the windows, the trees outside are lit with hundreds of small lamps in December.
+Your chocolates are no problem at all. The rule only concerns meals. As for the dessert, I asked our chef, and he thinks your sister must mean his pear and ginger cake. He would be delighted to make it for you.
+If you would like to look around before deciding, I can show you the castle any weekday after 3 P.M.
+Duncan Reid
+? What is NOT included in the price of the rooms?
+Food
+Staff
+Tables
+A visit to the castle
+! « Catering must be ordered from our own kitchen » : à commander en plus.
+? Which room will Ms. Aziz most likely use?
+The Rose Room
+The Great Hall
+The Library
+The Terrace
+! 50 personnes, décembre, sans scène, vue sur le jardin : Rose Room (60 places).
+? What is suggested about Ms. Aziz's sister?
+She was married between May and September.
+She works at the castle.
+She makes chocolates.
+She will attend the company dinner in December.
+! La terrasse n'est ouverte que de mai à septembre.
+? Why did Ms. Aziz mention the rule about catering?
+She wants to bring some sweets.
+She wants to hire her own chef.
+She has a food allergy.
+She thinks the food is too expensive.
+! Elle veut offrir des chocolats faits par une amie.
+? What does Mr. Reid offer to do?
+Give Ms. Aziz a tour
+Turn on the lamps in the garden
+Bake a cake himself
+Reduce the price on weekdays
+! « I can show you the castle any weekday after 3 P.M. »
+
+# memo
+To: All staff, Brightwater Swimming Center
+From: Lena Fors, Director
+Date: January 14
+Subject: Staff changes
+Three of our swimming teachers are leaving at the end of the month. Until we have hired new ones, the following changes will apply from February 1.
+| Class | Current teacher | New teacher
+| Beginners (adults) | Tom Hale | Ruth Sato
+| Beginners (children) | Mina Kaur | Alan Petrie
+| Water fitness | Jo Baines | Class suspended
+Thank you for your flexibility.
+# job advertisement
+## Swimming teacher
+Brightwater Swimming Center is looking for three swimming teachers, starting in March. You will teach groups of up to ten people and help organize our summer competition.
+You must have a national teaching certificate and be available on Saturdays. Experience in teaching water fitness would be welcome, as we hope to restart this class in the spring.
+In return, we offer free use of the center for you and your family. To apply, write to Lena Fors at lfors@brightwater.example.
+# e-mail
+To: Lena Fors
+From: Bastien Roche
+Date: February 9
+Subject: Swimming teacher
+Dear Ms. Fors,
+I saw your advertisement on the notice board when I was picking up my son from his Saturday lesson. He talks about Alan all the time!
+I received my teaching certificate in 2015 and taught at a hotel in Nice for five years. My most popular class there was water fitness for people over sixty. I am free every day of the week, including Saturdays, but I would not be able to start until March 15 because of a family trip.
+I would be happy to give a trial lesson.
+Bastien Roche
+? Why was the memo written?
+To announce temporary arrangements
+To introduce new members of staff
+To change the opening hours
+To invite staff to a competition
+! Des remplacements « Until we have hired new ones ».
+? What class does Mr. Roche's son most likely attend?
+Beginners (children)
+Beginners (adults)
+Water fitness
+A competition class
+! Son professeur est Alan (Petrie), qui enseigne aux enfants débutants.
+? What is offered to teachers in addition to their pay?
+Free access to the center
+A national certificate
+Free holidays
+Lunch on Saturdays
+! « free use of the center for you and your family ».
+? Why might Ms. Fors be particularly interested in Mr. Roche?
+He could restart a class that was suspended.
+He used to work at Brightwater several years ago.
+He speaks several languages.
+He can start immediately.
+! Il a enseigné le water fitness, que le centre espère relancer.
+? What does Mr. Roche say he will do before March 15?
+Travel with his family
+Take a course
+Work at a hotel
+Teach a trial week
+! « because of a family trip ».
+
+# article
+## New life for old station
+NORTHAM (May 11) — After standing empty for twenty years, Northam's old railway station will open again, not for trains but for shoppers. The Northam Station Market will have thirty stalls selling food, clothes, and crafts made within fifty kilometers of the town.
+"We have had more than eighty requests for stalls," said project manager Claudia Weiss. "We will choose a good mix, and we will save five places for people who have never had a business before."
+The market opens on September 1. Requests can be sent until June 15.
+# form
+## Northam Station Market: request for a stall
+Name: Hassan Idris
+Product: Soap made with olive oil
+Where is it made? In my kitchen in Eastbrook, 12 km from Northam
+Have you had a business before? No. I have worked as a chemist for 15 years. I sell to friends.
+Preferred stall size: Small (4 m²)
+Special needs: A sink, so that customers can try the soap
+Date: June 2
+# e-mail
+To: Hassan Idris
+From: Claudia Weiss
+Date: July 1
+Subject: Your request
+Dear Mr. Idris,
+I am very pleased to offer you a stall at the Northam Station Market. The committee was impressed by the samples you sent, and my colleague Peter has already asked where he can buy more.
+We can give you what you asked for in the form, except that only the medium-sized stalls (6 m²) have running water. We are happy to let you have one for the price of a small one during your first year.
+All new stallholders are invited to a free course on running a small business on August 20 and 21. I hope you can join us.
+Claudia Weiss
+? What is mentioned about the products sold at the market?
+They will be made locally.
+They will all be food.
+They will be sold online as well.
+They will be inexpensive.
+! « made within fifty kilometers of the town ».
+? What is suggested about Mr. Idris?
+He may have received one of the five reserved places.
+He is a professional cook.
+He sent his form too late.
+He owns a shop that sells olive oil in Eastbrook.
+! Il n'a jamais eu d'entreprise, comme les personnes visées par les cinq places.
+? Why does Mr. Idris want a sink?
+For product demonstrations
+For washing dishes
+For making soap at the market
+For storing olive oil
+! « so that customers can try the soap ».
+? How will Mr. Idris's stall differ from the one he requested?
+It will be larger.
+It will be more expensive.
+It will be outdoors.
+It will have no water.
+! 6 m² au lieu de 4 m², au même prix.
+? What can Mr. Idris do in August?
+Attend a course
+Open his stall
+Meet Peter for lunch
+Send more samples
+! Cours gratuit les 20 et 21 août.

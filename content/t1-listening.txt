@@ -1,0 +1,774 @@
+=== P1
+
+img: t1-1.jpg
+Some cooks are working side by side at a counter.
+Some cooks are washing a stack of plates.
+Some customers are being seated in a dining room.
+Some shelves are being installed in a kitchen.
+! Les cuisiniers travaillent côte à côte. Les assiettes sont empilées, mais personne ne les lave.
+
+img: t1-2.jpg
+Fruit is on display at an outdoor market.
+A man is climbing onto a table.
+Some vegetables are being cooked in a pot.
+The market umbrellas have been folded up.
+! Les fruits sont exposés sur un étal en plein air. Le parasol est ouvert, pas replié.
+
+img: t1-3.jpg
+A woman is kneeling to take a photograph.
+A woman is putting on a backpack.
+A woman is buying a camera in a shop.
+A woman is tying her shoelaces.
+! Elle est à genoux et photographie. « is putting on » décrirait l'action d'enfiler le sac, déjà porté ici.
+
+img: t1-4.jpg
+Chairs have been arranged around long tables.
+People are gathering in a meeting room.
+Chairs are being stacked in a corner.
+A projector is being repaired on a table.
+! La salle est vide : toute réponse avec une personne ou une action en cours est fausse.
+
+img: t1-5.jpg
+Workers are spreading material on a road.
+Workers are climbing out of a vehicle.
+Workers are planting trees along a street.
+Workers are taking off their safety vests.
+! Les ouvriers étalent de l'asphalte. Ils portent leurs gilets, ils ne les enlèvent pas.
+
+img: t1-6.jpg
+A woman is wearing gloves in a laboratory.
+A woman is cleaning her glasses.
+A woman is printing some documents.
+A woman is opening a cabinet door.
+! Elle porte des gants. L'imprimante et le placard sont visibles, mais elle ne les utilise pas.
+
+=== P2
+
+Where did you put the visitor badges?
+In the top drawer of the front desk.
+At least fifteen visitors.
+Yes, I met all of them in the lobby this morning.
+! « Where » demande un lieu. « visitors » reprend un mot de la question pour piéger.
+
+When does the marketing seminar start?
+Right after lunch.
+In the main auditorium on the first floor.
+About product branding.
+! « When » attend un moment. Les autres réponses donnent un lieu et un sujet.
+
+Who's responsible for ordering office supplies?
+Mr. Tanaka takes care of that.
+They were all delivered to the office yesterday.
+Some folders and envelopes.
+! « Who » attend une personne.
+
+Why was the train delayed this morning?
+Because of a signal problem.
+At platform six.
+I'd like two tickets for this afternoon, please.
+! « Why » attend une cause.
+
+How long will the repairs take?
+Two or three days.
+A broken window.
+It's not very far from the train station.
+! « How long » porte sur une durée.
+
+Would you like me to print a copy of the agenda?
+No thanks, I have it on my tablet.
+Ten people attended.
+The copy machine is at the end of the hall, on the left.
+! Une proposition appelle une acceptation ou un refus poli.
+
+Which of these jackets is on sale?
+The one with the silver buttons.
+In the new shopping center near the stadium.
+Yes, it fits well.
+! « Which » demande de choisir un élément précis.
+
+Haven't you finished the budget report yet?
+I'm still waiting for some figures.
+A budget airline.
+The reporter called earlier.
+! Réponse indirecte : le rapport n'est pas fini car il manque des chiffres.
+
+Should we take a taxi or walk to the restaurant?
+It's a beautiful evening for a walk.
+The seafood at that restaurant was delicious.
+A table for four.
+! Question à choix : la réponse indique implicitement la marche.
+
+You've worked with this supplier before, haven't you?
+Yes, on two different projects.
+The supplies are in the closet.
+It's surprisingly heavy.
+! Question tag : on confirme ou on infirme. « supplies » ressemble à « supplier ».
+
+What's the fastest way to get to the airport?
+I'd take the express train.
+Around four thirty.
+My flight was long, but it was quite comfortable.
+! On demande un moyen de transport.
+
+The elevator is out of order again.
+I'll call the maintenance team.
+In alphabetical order.
+My office is on the ninth floor of this building.
+! Une affirmation signalant un problème appelle une solution. « order » est repris dans un autre sens.
+
+Do you know who won the design award?
+They haven't announced it yet.
+Yes, the new model was designed last year.
+A cash prize.
+! Question indirecte sur une personne : l'information n'est pas encore connue.
+
+How did the interview go?
+Better than I expected.
+By bus, I think.
+At the head office.
+! « How did it go » demande une appréciation, pas un moyen de transport.
+
+Can you help me move this table?
+Sure, just give me a minute.
+It seats eight people.
+She moved to Boston with her family last summer.
+! Une demande d'aide appelle un accord ou un refus.
+
+Where can I get a new parking permit?
+Have you tried the security office?
+It expires in December.
+The park is closed on Mondays.
+! Répondre par une question est possible : elle suggère un lieu.
+
+Didn't Ms. Alvarez approve the floor plan?
+Only after a few changes.
+The third floor.
+I plan to go there soon.
+! La réponse confirme l'approbation, avec une nuance.
+
+Why don't we invite the new interns to lunch?
+That's a great idea.
+Because they were hungry.
+The internship lasted for almost three months.
+! « Why don't we » est une suggestion, pas une vraie question sur la cause.
+
+What time do you usually close on Saturdays?
+We're open until nine.
+It's quite close to here.
+Every week.
+! L'heure de fermeture est donnée sous une autre forme. « close » (proche) est un piège sonore.
+
+How many chairs do we need for the workshop?
+Let me check the registration list.
+In the workshop next door.
+They're made of wood and quite comfortable.
+! Réponse indirecte : il faut d'abord vérifier le nombre d'inscrits.
+
+I can't find the client's phone number anywhere.
+It's at the bottom of her e-mail.
+Yes, a new smartphone.
+Number seven is the best.
+! La personne indique où trouver l'information.
+
+Whose laptop is this?
+I think it belongs to Priya.
+On top of the cabinet.
+It's a lightweight model with a long battery life.
+! « Whose » demande à qui appartient l'objet.
+
+Is the cafeteria open, or is it still being renovated?
+It reopens next Monday.
+A cup of coffee, please.
+Those are some new recipes from the chef.
+! « It reopens next Monday » signifie que les travaux ne sont pas terminés.
+
+When will the new brochures be ready?
+The printer promised them by Thursday.
+There are twelve pages.
+I already read that book about modern printing.
+! « When » : la date de livraison est jeudi. « printer » désigne ici l'imprimeur.
+
+Who's going to replace Mr. Olsen when he retires?
+The board is meeting about that tomorrow.
+Yes, he's quite tired.
+In a nice place near the coast.
+! Réponse indirecte : la décision sera prise demain. « tired » ressemble à « retires ».
+
+=== P3
+
+W: Hi, this is Dana in accounting. The printer on our floor keeps jamming, and I have to print invoices for a client meeting this afternoon.
+M: Sorry to hear that. We've had several complaints about that model. I can send a technician, but he won't be free until three o'clock.
+W: That's too late. My meeting is at two.
+M: In that case, why don't you send the files to me? I can print them down here in the IT office, and you can pick them up in about twenty minutes.
+W: That would be wonderful. I'll e-mail them right now.
+? Why is the woman calling?
+To report an equipment problem
+To request a refund
+To postpone a meeting
+To order more paper
+! « The printer on our floor keeps jamming » : elle signale une panne.
+? What does the man say about the technician?
+He is not available until later.
+He works at another company.
+He has already repaired the machine.
+He is attending a client meeting.
+! « he won't be free until three o'clock ».
+? What will the woman do next?
+Send some files
+Visit a client
+Call a supplier
+Install a program
+! « I'll e-mail them right now » : elle va envoyer les fichiers.
+
+M: Good morning. I have a reservation under the name Kowalski. I know check-in isn't until three, but my flight landed early.
+W: Welcome, Mr. Kowalski. Let me see. I'm afraid your room is still being cleaned, but it should be ready around noon.
+M: That's fine. Could I leave my suitcase here? I'd like to look around the city.
+W: Of course. We have a storage room behind the desk. And if you're going out, I'd recommend the walking tour of the old harbor. It leaves from our lobby at ten.
+M: Oh, that sounds perfect. How much is it?
+W: It's free for hotel guests. I'll just add your name to the list.
+? Where most likely does the woman work?
+At a hotel
+At an airport
+At a travel agency
+At a museum
+! Réservation, check-in et chambre : elle est réceptionniste d'hôtel.
+? What does the man ask to do?
+Leave his luggage
+Change his room
+Extend his stay
+Pay in cash
+! « Could I leave my suitcase here? »
+? What does the woman say about the tour?
+There is no charge for guests.
+It lasts all afternoon.
+It is fully booked.
+It starts at the harbor.
+! « It's free for hotel guests ». Le départ se fait dans le hall, pas au port.
+
+W: Hello, Greenleaf Catering. How can I help you?
+M: Hi, I'm organizing a lunch for our sales team next Friday. We'd like sandwiches and salads for about forty people.
+W: We can certainly do that. Are there any dietary restrictions we should know about?
+M: Yes, six people are vegetarian, and one can't eat nuts.
+W: No problem. We label every tray clearly. Would you like us to deliver, or will you pick up the order? Delivery is free for orders over three hundred dollars.
+M: Delivery, please. Our office is on the fifth floor, though, and the building requires a visitor pass.
+W: Then please e-mail me the instructions for getting in, and I'll pass them on to our driver.
+? What is the man planning?
+A team lunch
+A product launch
+A cooking class
+A company picnic
+! « I'm organizing a lunch for our sales team ».
+? What does the woman ask about?
+Food restrictions
+A payment method
+The size of a room
+The name of a building
+! « Are there any dietary restrictions we should know about? »
+? What does the woman ask the man to send?
+Access instructions
+A signed contract
+A guest list
+A list of recipes
+! « e-mail me the instructions for getting in ».
+
+M: Hello, Ms. Farouk? This is Leo Brandt from Halden Architects. I'm calling about your interview on Wednesday.
+W: Yes, I'm looking forward to it.
+M: Unfortunately, our director has to visit a construction site that day. Would you be able to come in on Thursday at the same time instead?
+W: Thursday at ten? I have a class until eleven that day. Could we make it in the afternoon?
+M: Let me look. Yes, two o'clock works. And please remember to bring samples of your drawings. The director is particularly interested in your work on public libraries.
+W: Of course. Should I bring printed copies, or is a digital file all right?
+M: Printed copies are better. She likes to spread them out on the table.
+? Why does the interview have to be rescheduled?
+A director is unavailable.
+An office is being renovated.
+The woman is traveling.
+A document is missing.
+! Le directeur doit visiter un chantier ce jour-là.
+? What time will the interview most likely take place?
+At two o'clock
+At ten o'clock
+At eleven o'clock
+At three o'clock
+! « Yes, two o'clock works ». Dix heures était l'horaire initial.
+? What is the woman asked to bring?
+Printed work samples
+A letter of reference
+A digital camera
+A copy of her diploma
+! « samples of your drawings » et « Printed copies are better ».
+
+W: Excuse me. I'm looking for a book called The Silent Orchard. I checked the fiction section, but I couldn't find it.
+M: That one's been incredibly popular since the author appeared on television. We sold our last copy yesterday.
+W: Oh, that's too bad. It's a birthday gift for my brother.
+M: When's his birthday? We're getting another delivery on Friday.
+W: It's on Sunday, so that would work.
+M: Great. I can put one aside for you. I'll just need your name and phone number, and we'll send you a text message as soon as it arrives.
+W: Perfect. Do I need to pay now?
+M: No, you can pay when you pick it up.
+? According to the man, why is the book popular?
+The author was on television.
+It won a national prize.
+It was made into a film.
+The price was reduced.
+! « since the author appeared on television ».
+? When will the store receive more copies?
+On Friday
+On Sunday
+On Monday
+On Thursday
+! « We're getting another delivery on Friday ». Dimanche est le jour de l'anniversaire.
+? What will the man most likely do next?
+Write down some contact details
+Process a payment
+Wrap a gift
+Search the fiction section
+! Il a besoin du nom et du numéro de téléphone de la cliente.
+
+M: Hi, I dropped off my car this morning. The name's Rahman. I got a message that you found something else.
+W: Yes, Mr. Rahman. We've changed the oil as you asked, but while we were checking the car, we noticed the front brakes are quite worn.
+M: Really? Is it dangerous?
+W: Not yet, but I wouldn't wait more than a month. If you'd like, we can replace them today. It would add about two hours.
+M: Hmm. I need to pick up a colleague at the station at five.
+W: You could borrow one of our courtesy cars. There's no charge as long as you return it by tomorrow morning.
+M: Oh, then go ahead and do the brakes.
+? What did the mechanic discover?
+Some parts are worn.
+A tire is flat.
+The oil is leaking.
+A light is broken.
+! « the front brakes are quite worn ».
+? What is the man concerned about?
+Being able to meet a colleague
+Paying a parking fine
+Missing a flight
+Losing a receipt
+! Il doit aller chercher un collègue à la gare à cinq heures.
+? What does the woman offer the man?
+The use of a vehicle
+A discount on repairs
+A ride to the station
+A free oil change
+! « You could borrow one of our courtesy cars » : un véhicule de prêt.
+
+W: Marcus, have you seen the numbers from our online campaign? Website visits went up thirty percent last month.
+M: I saw that. But I was a little surprised that sales barely changed.
+W: Me too. I think a lot of people leave when they reach the checkout page. It asks them to create an account before they can pay.
+M: That would annoy me as well. Can we let customers check out as guests?
+W: That's what I'd like to suggest. The web team says they could make the change in a week.
+M: Then let's bring it up at the managers' meeting tomorrow. Could you put together a couple of slides?
+W: Sure. I'll have them ready tonight.
+? What surprised the man?
+Sales did not increase much.
+The campaign was canceled.
+Fewer people visited the website.
+The budget was exceeded.
+! « sales barely changed » malgré la hausse des visites.
+? What problem does the woman mention?
+Customers must create an account.
+A page contains spelling mistakes.
+Delivery takes too long.
+Prices are not displayed.
+! « It asks them to create an account before they can pay ».
+? What does the man ask the woman to do?
+Prepare some slides
+Contact the web team
+Cancel a meeting
+Test a new product
+! « Could you put together a couple of slides? »
+
+M: Thanks for meeting with me, both of you. As you know, we're moving to an open office next month, and I'd like your opinion on the plan.
+W: I like that there's more natural light. But I'm worried about noise. My team is on the phone with customers all day.
+W2: I agree with Helen. My programmers need quiet to concentrate, and they'd be sitting right next to her group.
+M: That's a good point. What if we put the meeting rooms between the two teams?
+W2: That would certainly help.
+W: And could we get some of those sound-absorbing panels? My sister's company installed them, and it made a big difference.
+M: I'll find out how much they cost.
+? What are the speakers discussing?
+An office layout
+A phone system
+A hiring plan
+A company merger
+! « we're moving to an open office » : l'aménagement des bureaux.
+? What are the women concerned about?
+Noise
+Cost
+Lighting
+Privacy
+! « I'm worried about noise », et l'autre femme est d'accord.
+? What does the man say he will do?
+Check some prices
+Visit another company
+Hire more programmers
+Rearrange a meeting
+! « I'll find out how much they cost ».
+
+W: So, are we ready for the trade show in Milan?
+M: Almost. The booth has been shipped, and the brochures are being printed in Italian and English.
+M2: There's one issue, though. We only have three people scheduled to work at the booth, and last year we were overwhelmed.
+W: You're right, we had lines all afternoon. Who else could go?
+M: What about Elena from customer support? She speaks Italian.
+M2: She'd be ideal. And she knows the products better than anyone.
+W: OK, I'll talk to her manager this afternoon. If he agrees, someone needs to book her a flight soon. Prices are going up every day.
+M: I can do that as soon as you let me know.
+? What are the speakers preparing for?
+A trade show
+A language course
+A staff party
+A store opening
+! « are we ready for the trade show in Milan? »
+? What problem is mentioned?
+There may not be enough staff.
+The brochures contain errors.
+The booth was damaged.
+A hotel is fully booked.
+! Seulement trois personnes sont prévues, alors qu'ils étaient débordés l'an dernier.
+? What does the woman say she will do?
+Speak with a manager
+Book a flight
+Translate a brochure
+Ship some products
+! « I'll talk to her manager this afternoon ». C'est l'homme qui réservera le vol.
+
+M: Hello, I'm calling about the two-bedroom apartment on Linden Street. Is it still available?
+W: It is. Actually, it was just listed yesterday, and I've already had six calls.
+M: I'm not surprised. The photos look great, and I could walk to work from there. Could I see it this week?
+W: I'm showing it tomorrow evening between six and seven. Would that suit you?
+M: Yes, I'll come straight from the office. Is there anything I should bring?
+W: If you're serious about it, bring proof of employment and a bank statement. The owner wants to make a decision by the weekend.
+M: Good to know. I'll get those together tonight.
+? What does the man like about the apartment?
+Its location
+Its low rent
+Its large kitchen
+Its modern furniture
+! « I could walk to work from there » : la proximité avec son travail.
+? Why does the woman say, "I've already had six calls"?
+To indicate that there is a lot of interest
+To complain about her workload
+To explain why she was late
+To apologize for a mistake
+! Elle sous-entend que l'appartement est très demandé.
+? What does the woman recommend bringing?
+Some documents
+A deposit
+A family member
+A tape measure
+! « bring proof of employment and a bank statement ».
+
+G: Trains to Westbridge
+| Train | Departs | Arrives
+| 204 | 8:10 | 9:25
+| 318 | 8:45 | 9:40
+| 422 | 9:15 | 10:30
+| 530 | 9:50 | 10:45
+M: I can't believe the highway is closed. We'll never get to Westbridge in time by car.
+W: Let's take the train instead. The client presentation isn't until ten thirty, and the station is only five minutes from their office.
+M: Good thinking. It's eight o'clock now, though. We can't make the first one. It leaves in ten minutes.
+W: No, but the next one gets us there before ten. That leaves enough time to set up the projector.
+M: All right. I'll buy the tickets on my phone while you call a taxi to the station.
+W: OK. And I'll let the client know we're on our way.
+? Why do the speakers change their plans?
+A road is closed.
+A car has broken down.
+A meeting was moved.
+A client is sick.
+! « I can't believe the highway is closed ».
+? Look at the graphic. Which train will the speakers most likely take?
+Train 318
+Train 204
+Train 422
+Train 530
+! Le 204 part trop tôt. « the next one gets us there before ten » : le 318 arrive à 9:40.
+? What will the man do next?
+Purchase tickets
+Call a taxi
+Set up a projector
+Contact a client
+! « I'll buy the tickets on my phone ».
+
+G: Fabric prices per meter
+| Fabric | Price
+| Cotton | $12
+| Linen | $18
+| Wool | $25
+| Velvet | $30
+W: Welcome to Corner Fabrics. Are you looking for anything in particular?
+M: Yes, I run a small café, and I'd like to make new curtains. I need about fifteen meters.
+W: How nice. Well, velvet is popular this year, and it keeps out the cold.
+M: It's lovely, but it's too dark for my café. I want something that lets the light in. And I'd like to stay under twenty dollars a meter.
+W: Then you have two choices. I'd avoid cotton for a café because it shrinks when you wash it often.
+M: In that case, I'll go with the other one. Do you have it in light green?
+W: I believe so. Let me check in the back.
+? What is the man going to make?
+Curtains
+Tablecloths
+Uniforms
+Cushions
+! « I'd like to make new curtains ».
+? Look at the graphic. How much will the man pay per meter?
+$18
+$12
+$25
+$30
+! Moins de 20 $ sans prendre le coton : c'est le lin, à 18 $.
+? What will the woman do next?
+Look for a color
+Measure a window
+Calculate a total
+Cut some fabric
+! Il demande du vert clair et elle va vérifier dans la réserve.
+
+G: Community center
+| Room | Activity
+| Room A | Painting
+| Room B | Yoga
+| Room C | Photography
+| Room D | Computer skills
+M: Hi, I signed up for the evening photography class, but I've never been here before. Could you tell me where to go?
+W: Sure, it's normally listed on this board. But there's been a change tonight. The lights in that room aren't working, so the class has switched places with yoga.
+M: OK, thanks. And do I need to bring my own camera?
+W: For the first session, no. The instructor has several you can borrow. But you'll want your own by week three.
+M: Good, that gives me time to shop around.
+W: Actually, the instructor gives students a list of recommended shops. Some of them offer a discount to our members.
+? Look at the graphic. Where will the man's class be held tonight?
+In Room B
+In Room A
+In Room C
+In Room D
+! La photographie (salle C) échange sa place avec le yoga, donc salle B.
+? What does the woman say about cameras?
+Some can be borrowed.
+They are sold at the front desk.
+They must be registered.
+Students need one tonight.
+! « The instructor has several you can borrow ».
+? What will the instructor provide?
+A list of stores
+A printed photograph
+A membership card
+A class schedule
+! « a list of recommended shops ».
+
+=== P4
+
+# telephone message
+W: Hello, this is a message for Mr. Osborne. I'm calling from Lakeside Dental Clinic to remind you about your appointment this Tuesday at nine fifteen. Please note that we've recently moved. Our new clinic is at forty-two Harbor Road, just across from the public library. Parking is available behind the building. Since this is your first visit with Dr. Mehta, we'd like you to arrive fifteen minutes early to fill out a medical form. You can also download it from our website and bring it with you. If you need to change your appointment, please call us at least twenty-four hours in advance. Thank you.
+? What is the purpose of the message?
+To confirm an appointment
+To offer a new treatment
+To request a payment
+To announce a job opening
+! « to remind you about your appointment ».
+? What does the speaker say about the clinic?
+It has changed location.
+It has extended its hours.
+It is next to a train station.
+It has no parking area.
+! « we've recently moved ».
+? Why should the listener arrive early?
+To complete a form
+To meet a new nurse
+To find a parking space
+To pay a bill
+! « arrive fifteen minutes early to fill out a medical form ».
+
+# announcement
+M: Attention, passengers on Northwind Airlines flight six eighteen to Vancouver. Due to heavy snow, our incoming aircraft has been delayed, and we now expect to begin boarding at approximately seven forty. In addition, your departure gate has changed. The flight will now leave from gate twenty-two, not gate fourteen. While you wait, please feel free to visit any restaurant in the terminal. Simply show your boarding pass at our service desk to receive a ten-dollar meal voucher. Passengers with connecting flights in Vancouver should also speak to one of our agents at the desk. We apologize for the inconvenience and thank you for your patience.
+? What has caused the delay?
+Bad weather
+A technical problem
+A missing crew member
+A security check
+! « Due to heavy snow ».
+? What does the speaker say has changed?
+The gate number
+The destination
+The seating plan
+The flight number
+! « your departure gate has changed ».
+? How can listeners get a voucher?
+By showing a boarding pass
+By filling in a survey
+By calling a hotline
+By visiting a website
+! « Simply show your boarding pass at our service desk ».
+
+# broadcast
+W: Good morning, this is Carla Dunn with your traffic update on Radio Metro. If you're heading downtown, avoid Grant Avenue. A water pipe burst there overnight, and two lanes are closed while crews make repairs. The city says the work should be finished by six this evening. Drivers coming from the north should use the Mill Street bridge instead. On a brighter note, the new bus line to the university opens today, and rides are free all week. So this might be the perfect time to leave the car at home. Stay tuned. After the break, we'll be talking to chef Paul Nakamura about his new television series.
+? Why are some lanes closed?
+A pipe is being repaired.
+A parade is taking place.
+A bridge is being built.
+An accident occurred.
+! « A water pipe burst there overnight ».
+? What are listeners encouraged to do?
+Try a new bus line
+Visit a university
+Download an application
+Report traffic problems
+! La nouvelle ligne est gratuite toute la semaine, le bon moment pour laisser la voiture.
+? What will listeners hear next?
+An interview
+A weather report
+Some music
+A sports update
+! « After the break, we'll be talking to chef Paul Nakamura ».
+
+# tour information
+M: Welcome to the Harrow Museum of Industry. My name is Tom, and I'll be your guide this morning. This building was once a glass factory, and at its busiest, more than six hundred people worked here. We'll start on the ground floor with the original furnaces, and then go up to the workshop, where you'll see an artist blowing glass by hand. Please stay behind the yellow line in that area because the equipment gets extremely hot. Photography is allowed everywhere except in the archive room. At the end of the tour, you'll have a chance to visit our shop. Everything on sale there was made in this building. All right, follow me, please.
+? What was the building originally used for?
+Making glass
+Storing grain
+Training artists
+Printing books
+! « This building was once a glass factory ».
+? Why should listeners stay behind a yellow line?
+For safety reasons
+To take better pictures
+To hear the guide
+To keep the floor clean
+! L'équipement devient extrêmement chaud.
+? What does the speaker say about the shop?
+Its products are made on site.
+It is closed in the morning.
+It gives discounts to groups.
+It sells historical photographs.
+! « Everything on sale there was made in this building ».
+
+# excerpt from a meeting
+W: Before we finish, I'd like to talk about the new time-tracking software. Starting on the first of next month, everyone will record their hours in the program instead of on paper forms. I know some of you have used similar tools and found them complicated. I felt the same way at first. But it took me five minutes to enter a whole week. There will be two training sessions next week, one on Tuesday and one on Thursday. You only need to attend one. Please write your name on the sheet by the door as you leave. If you can't make either session, let me know, and I'll send you a link to a recorded version.
+? What is the talk mainly about?
+A new software program
+A change in working hours
+A paper shortage
+A salary increase
+! « the new time-tracking software ».
+? What does the speaker imply when she says, "it took me five minutes to enter a whole week"?
+The program is easy to use.
+She needs more training.
+Some data is missing.
+The forms are too short.
+! Elle rassure ses collègues : le logiciel est simple.
+? What are listeners asked to do before leaving?
+Sign up for a session
+Return some forms
+Watch a video
+Hand in a report
+! « write your name on the sheet by the door as you leave ».
+
+# advertisement
+M: Have you been meaning to get in shape but can't find the time? At Pulse Fitness, we've designed a program for busy people like you. Our thirty-minute classes start every half hour, from five in the morning until eleven at night, so you can always find one that fits your day. And unlike other gyms, we never ask you to sign a long-term contract. Pay by the month and stop whenever you like. Visit any of our four locations before the end of March and mention this advertisement, and you'll receive a free consultation with one of our personal trainers. Pulse Fitness. Because half an hour is all it takes.
+? What is special about the classes?
+They are short.
+They take place outdoors.
+They are taught online.
+They are for beginners only.
+! « Our thirty-minute classes » : des cours courts pour les personnes occupées.
+? According to the speaker, how is Pulse Fitness different from other gyms?
+It does not require a long contract.
+It never closes.
+It offers child care.
+It has a swimming pool.
+! « we never ask you to sign a long-term contract ».
+? What can listeners receive by mentioning the advertisement?
+A free consultation
+A sports bag
+A month of classes
+A discount on equipment
+! « a free consultation with one of our personal trainers ».
+
+# speech
+W: Good evening, everyone. We're here tonight to celebrate Victor Lindqvist, who is retiring after thirty-one years with the company. When Victor joined us as a delivery driver, we had one truck and four employees. Today we have eighty trucks, and Victor manages all of them. Many of you know that he designed our current route system, which cut our fuel costs by a quarter. What you may not know is that he drew the first version on the back of a restaurant menu. We've had that menu framed, Victor, and we'd like you to have it. So please come up to the stage. And afterward, everyone, don't forget to sign the card on the table near the entrance.
+? What is the purpose of the event?
+To celebrate a retirement
+To open a new office
+To introduce a new manager
+To launch a delivery service
+! « Victor Lindqvist, who is retiring after thirty-one years ».
+? What did Victor accomplish?
+He reduced fuel costs.
+He founded the company.
+He designed a truck.
+He opened a restaurant.
+! Son système d'itinéraires a réduit les coûts de carburant d'un quart.
+? What will Victor receive?
+A framed menu
+A watch
+A plane ticket
+A painting
+! « We've had that menu framed, Victor, and we'd like you to have it ».
+
+# telephone message
+M: Hi, Ms. Petrov, it's Daniel Cho from Crestview Realty. I have some good news about the office space you visited on Fifth Street. I spoke with the owner this morning, and he's willing to lower the monthly rent if you sign a three-year lease. He's also agreed to repaint the walls before you move in. The only thing he won't do is replace the carpet, but frankly, it's in good condition. I know you were also considering the place near the stadium. However, someone else signed for it yesterday. So if you're still interested in Fifth Street, I'd suggest acting quickly. I'll be in meetings until four, so a text message would be the best way to reach me. Thanks.
+? What has the owner offered to do?
+Reduce the rent
+Replace the carpet
+Shorten the lease
+Install new windows
+! « he's willing to lower the monthly rent ». Il refuse de changer la moquette.
+? What does the speaker say about the place near the stadium?
+It is no longer available.
+It is being repainted.
+It is too expensive.
+It is smaller than expected.
+! « someone else signed for it yesterday ».
+? How should the listener contact the speaker?
+By text message
+By e-mail
+By visiting his office
+By calling before noon
+! « a text message would be the best way to reach me ».
+
+# talk
+G: Workshop schedule
+| Time | Session
+| 9:00 | Writing Clear Reports
+| 10:30 | Speaking with Confidence
+| 1:00 | Managing Your Time
+| 2:30 | Working in Teams
+W: Good morning, and welcome to our professional skills day. I'm Joanna Reyes, and I'm delighted to see so many of you. Before we begin, there's one change to the program. Dr. Lund, who was going to lead the session right after lunch, has missed her train. She'll now speak in the last time slot, and the teamwork session will take place at one o'clock instead. Everything else stays the same. Lunch will be served on the terrace, and if you've requested a special meal, please give your name to the staff there. Finally, you'll find an evaluation form in your folder. We'd really appreciate it if you could complete it before you go home.
+? Look at the graphic. What session will Dr. Lund lead?
+Managing Your Time
+Writing Clear Reports
+Speaking with Confidence
+Working in Teams
+! Elle devait animer la séance juste après le déjeuner (1:00) : Managing Your Time.
+? What should people with special meal requests do?
+Give their names to the staff
+Go to the registration desk
+Bring their own lunch
+Send an e-mail
+! « please give your name to the staff there ».
+? What are listeners asked to complete?
+An evaluation form
+A job application
+A writing exercise
+A parking request
+! « you'll find an evaluation form in your folder ».
+
+# excerpt from a meeting
+G: Customer survey: areas to improve
+| Area | Votes
+| Delivery speed | 42%
+| Product range | 27%
+| Packaging | 19%
+| Customer service | 12%
+M: Thanks for coming, everyone. Let's look at the results of last month's customer survey. As you can see, the biggest concern is one we already knew about, and the new warehouse in Leeds should solve it by summer. So today I'd like to focus on the second most common answer. Our customers love what we sell, but they'd like more choice. Naomi has some interesting ideas about that, and she'll present them in a moment. First, though, I want to thank the customer service team. Only twelve percent of people mentioned you, and two years ago it was almost forty. That's an amazing improvement, and there's cake in the break room to celebrate.
+? Look at the graphic. Which area will the speaker focus on today?
+Product range
+Delivery speed
+Packaging
+Customer service
+! La deuxième réponse la plus fréquente (27 %) : « they'd like more choice ».
+? What does the speaker say about the warehouse in Leeds?
+It will help solve a problem.
+It will close in the summer.
+It is too small.
+It needs more workers.
+! « the new warehouse in Leeds should solve it by summer ».
+? Why does the speaker thank a team?
+Its performance has improved.
+It organized a survey.
+It prepared a presentation.
+It opened a new office.
+! Le service client est passé de presque 40 % à 12 % de mentions négatives.

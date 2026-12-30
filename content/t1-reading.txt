@@ -1,0 +1,869 @@
+=== P5
+
+All visitors must sign in at the front desk ------- entering the laboratory.
+before
+until
+during
+despite
+! [connecteur] « before + -ing » : avant d'entrer. « during » et « despite » ne conviennent pas à cette succession d'actions.
+
+Ms. Hartono ------- the quarterly figures to the board at yesterday's meeting.
+presented
+presents
+will present
+is presenting
+! [verbe] « yesterday's » impose le prétérit.
+
+The new assembly line has made production ------- more efficient.
+considerably
+considerable
+consideration
+considering
+! [forme] Un adverbe est nécessaire pour modifier le comparatif « more efficient ».
+
+Employees who wish to work from home should submit ------- request by Thursday.
+their
+them
+they
+themselves
+! [pronom] Un adjectif possessif précède le nom « request ».
+
+The hotel is ------- located within walking distance of the convention center.
+conveniently
+convenient
+convenience
+conveniences
+! [forme] L'adverbe modifie le participe « located ».
+
+Because of a ------- in demand, the factory will reduce its hours in January.
+decline
+refusal
+descent
+rejection
+! [vocabulaire] « a decline in demand » : une baisse de la demande.
+
+The training manual has been revised ------- the comments we received from new employees.
+according to
+in case
+as though
+even if
+! [préposition] « according to » (d'après) est suivi d'un groupe nominal.
+
+Mr. Benitez was hired because he has extensive ------- in international trade.
+experience
+experienced
+experiencing
+experiences
+! [forme] Après l'adjectif « extensive », on attend le nom indénombrable « experience ».
+
+The museum will be closed on Monday ------- the public holiday.
+due to
+because
+so that
+although
+! [connecteur] « due to » + nom. « because » demanderait un verbe conjugué.
+
+Please keep your receipt, as it is ------- for all returns and exchanges.
+required
+acquired
+inquired
+retired
+! [vocabulaire] « required for » : exigé pour. Les autres mots se ressemblent mais n'ont pas ce sens.
+
+Neither the manager nor the assistants ------- informed about the change in schedule.
+were
+was
+has been
+is
+! [verbe] Avec « neither... nor », le verbe s'accorde avec le sujet le plus proche : « assistants ».
+
+The company offers a discount to customers ------- order more than fifty units.
+who
+whose
+which
+whom
+! [pronom] « who » est sujet et reprend des personnes (« customers »).
+
+The keynote speech is scheduled to begin ------- at nine o'clock.
+promptly
+prompt
+prompted
+promptness
+! [forme] « begin promptly » : l'adverbe modifie le verbe.
+
+If the shipment ------- by Friday, we will contact the supplier.
+does not arrive
+will not arrive
+did not arrive
+had not arrived
+! [verbe] Après « if » avec un futur dans la principale, on emploie le présent.
+
+The two companies have reached an ------- on the terms of the contract.
+agreement
+appointment
+argument
+amount
+! [vocabulaire] « reach an agreement » : parvenir à un accord.
+
+Our customer service team is available ------- 8 A.M. and 6 P.M. on weekdays.
+between
+from
+among
+within
+! [préposition] « between... and... ». « from » se construirait avec « to ».
+
+Ms. Okoye completed the entire project by -------, without any assistance.
+herself
+her
+hers
+she
+! [pronom] « by herself » : toute seule.
+
+The restaurant has received ------- reviews since its new chef arrived.
+favorable
+favorite
+favorably
+favoring
+! [forme] Un adjectif est attendu avant « reviews ». « favorite » signifie « préféré ».
+
+------- the heavy rain, the outdoor concert attracted a large audience.
+Despite
+Although
+However
+Unless
+! [connecteur] « despite » + nom exprime l'opposition. « although » introduirait un verbe.
+
+The technician will ------- the air-conditioning system twice a year.
+inspect
+expect
+insist
+respect
+! [vocabulaire] « inspect » : contrôler, vérifier un équipement.
+
+Sales of electric vehicles are expected ------- next year.
+to rise
+rising
+rise
+risen
+! [verbe] « be expected to + base verbale ».
+
+The report must be submitted ------- the end of the month at the latest.
+by
+until
+since
+for
+! [préposition] « by » indique une date limite. « until » indique une durée qui se prolonge.
+
+Applicants should have at least three years of experience in a ------- position.
+similar
+same
+likely
+alike
+! [vocabulaire] « a similar position ». « same » demanderait « the », et « alike » ne précède pas un nom.
+
+The renovation of the lobby took ------- than the contractor had estimated.
+longer
+long
+longest
+length
+! [forme] « than » impose le comparatif.
+
+The marketing department is looking for ways to ------- younger customers.
+attract
+attach
+attend
+attain
+! [vocabulaire] « attract customers » : attirer des clients.
+
+Mr. Fujita has worked for the firm ------- it was founded in 2008.
+since
+for
+while
+during
+! [connecteur] « since » + point de départ, avec le present perfect.
+
+All safety equipment ------- every six months by a certified inspector.
+is checked
+checks
+is checking
+has checked
+! [verbe] L'équipement subit l'action : voix passive.
+
+The ------- of the new software will begin in the accounting department.
+installation
+install
+installed
+installer
+! [forme] Entre « the » et « of », on attend un nom. « installer » désigne une personne ou un programme.
+
+We apologize for any ------- that the construction may cause.
+inconvenience
+disadvantage
+incapacity
+unfamiliarity
+! [vocabulaire] Formule figée : « We apologize for any inconvenience ».
+
+Members may bring one guest ------- no additional charge.
+at
+in
+by
+with
+! [préposition] « at no additional charge » : sans frais supplémentaires.
+
+=== P6
+
+# e-mail
+To: All staff
+From: Renata Silva, Office Manager
+Date: March 3
+Subject: New coffee area
+I am pleased to announce that the new coffee area on the second floor [1] next Monday. It will have two espresso machines, a refrigerator, and seating for twenty people. All drinks will be free of charge. [2], we ask everyone to help keep the area clean. Please wash your cup after using it and throw away any food you no longer want. [3].
+The old coffee machine on the first floor will be removed on Friday. If you have any suggestions about snacks we should offer, please send [4] to me by Wednesday.
+?
+will open
+opened
+has opened
+to open
+! [verbe] « next Monday » impose le futur.
+?
+In return
+For instance
+Otherwise
+Similarly
+! [connecteur] Les boissons sont offertes ; « en échange », on demande de garder les lieux propres.
+?
+The refrigerator will be emptied every Friday evening.
+Lunch is served in the main cafeteria.
+The meeting has been moved to the second floor.
+Coffee is grown in more than fifty countries.
+! Cette phrase poursuit l'idée d'entretien du nouvel espace et reprend le réfrigérateur cité plus haut.
+?
+them
+it
+him
+these ones
+! [pronom] Reprend le pluriel « suggestions ».
+
+# notice
+## Notice to residents of Elm Court
+The water supply will be turned off on Tuesday, May 14, from 9 A.M. to 1 P.M. This is necessary so that our plumbers can [1] several old pipes in the basement. We recommend that you fill a few bottles with water [2] the work begins.
+When the supply is turned back on, the water may look slightly brown for a few minutes. [3]. Simply let the tap run until the water is clear.
+We thank you for your [4]. If you have any questions, please call the building office at 555-0142.
+?
+replace
+replacing
+replacement
+replaced
+! [forme] Après le modal « can », base verbale.
+?
+before
+once
+while
+after
+! [connecteur] Il faut remplir les bouteilles avant la coupure.
+?
+This is normal and not harmful.
+The basement is closed to visitors.
+Bottled water is sold in most stores.
+Please report the color of your door.
+! La phrase rassure au sujet de la couleur brune de l'eau.
+?
+patience
+patient
+patiently
+patients
+! [forme] Après « your », on attend un nom : « patience ». « patients » désigne des malades.
+
+# article
+## Local bakery to expand
+HARTFIELD (June 8) — Golden Crust Bakery announced yesterday that it will open two new shops this autumn. The family business, [1] was founded in 1974, currently has a single location on Bridge Street. According to owner Louise Marchetti, customers have been asking for [2] shops for years. "People drive for an hour to buy our bread," she said. [3].
+The new shops will be located in Ashton and Port Reed. Each one will [4] about ten people. Applications will be accepted from July 1.
+?
+which
+who
+where
+what
+! [pronom] « which » reprend « the family business » dans une relative non restrictive.
+?
+additional
+addition
+additionally
+add
+! [forme] Un adjectif est attendu devant « shops ».
+?
+"Now we are finally going to them."
+"Our ovens are repaired once a year."
+"Bread is cheaper in other cities."
+"We have decided to close on Sundays."
+! La citation répond à l'idée des clients qui viennent de loin : la boulangerie se rapproche d'eux.
+?
+employ
+apply
+occupy
+work
+! [vocabulaire] « employ ten people » : employer dix personnes.
+
+# letter
+Dear Mr. Lindholm,
+Thank you for your recent stay at the Bayview Hotel. We were sorry to learn that your room was not ready when you arrived. Our hotel was [1] full that weekend, and the cleaning team was unable to finish on time. This is not the level of service we aim to provide.
+To apologize, we would like to offer you a free night on your next visit. [2]. To use it, simply mention this letter when you [3] your reservation.
+We are also taking steps to make sure this does not happen again. We have [4] hired four new members of staff.
+We hope to welcome you back soon.
+Sincerely,
+Carol Whitfield, General Manager
+?
+completely
+completed
+complete
+completing
+! [forme] L'adverbe modifie l'adjectif « full ».
+?
+This offer is valid for twelve months.
+Breakfast is served from seven o'clock.
+Your room had a view of the bay.
+We look forward to your payment.
+! La phrase précise l'offre (nuit gratuite), et « To use it » s'y rapporte ensuite.
+?
+make
+do
+take
+have
+! [vocabulaire] « make a reservation » est la collocation correcte.
+?
+already
+yet
+still
+ever
+! [vocabulaire] « have already hired » : l'action est déjà accomplie.
+
+=== P7
+
+# notice
+## Lost and found
+Items found on trains or in stations are kept at our Central Station office for 60 days. After that, they are given to charity.
+To claim an item, bring photo identification and be ready to describe what you lost. There is a $5 handling fee.
+Open Monday to Friday, 8 A.M.–6 P.M.
+? What happens to items after 60 days?
+They are donated.
+They are thrown away.
+They are sold at a store.
+They are sent to another station.
+! « they are given to charity » : ils sont donnés à une œuvre.
+? What must people do to collect an item?
+Show identification
+Fill in an online form
+Present a train ticket
+Make an appointment
+! « bring photo identification ».
+
+# text-message chain
+Mia Tennant (1:12 P.M.) Hi Raj. I'm at the client's office, but I left the sample tiles in the meeting room. Are you still at your desk?
+Raj Patel (1:13 P.M.) I am. The box with the blue label?
+Mia Tennant (1:14 P.M.) That's the one. The presentation starts at two.
+Raj Patel (1:15 P.M.) I've got the car today. I can be there in twenty minutes.
+Mia Tennant (1:15 P.M.) You're a lifesaver! I'll wait for you at the entrance.
+? At 1:13 P.M., what does Mr. Patel mean when he writes, "I am"?
+He is still in the office.
+He is meeting a client.
+He is ready to give a presentation.
+He is looking for a label.
+! Il répond à « Are you still at your desk? ».
+? What will Mr. Patel most likely do next?
+Deliver a box
+Start a presentation
+Call a client
+Order some tiles
+! Il propose de venir en voiture avec la boîte d'échantillons.
+
+# advertisement
+## Greystone Storage
+Need more space? We offer clean, dry storage units in six sizes, from a small cupboard to a double garage.
+Monthly rental, with no minimum contract
+Security cameras 24 hours a day
+Free use of our van on the day you move in
+Rent before April 30 and pay nothing for the first month. Visit us at 90 Dock Road or call 555-0177.
+? What is offered to all new customers?
+Use of a vehicle
+Free boxes
+Help with packing
+A security camera
+! « Free use of our van on the day you move in ».
+? What is indicated about contracts?
+Customers can rent for as little as a month.
+Customers must sign for a year.
+Contracts end on April 30.
+Contracts are available online only, not by telephone.
+! « Monthly rental, with no minimum contract ».
+
+# e-mail
+To: Hana Suzuki
+From: Orders, Papercraft Direct
+Date: October 9
+Subject: Order 88213
+Dear Ms. Suzuki,
+Thank you for your order. The gift boxes and ribbon were shipped this morning and should reach you by October 12. Unfortunately, the gold envelopes are out of stock until November. We have not charged you for them. If you would still like to receive them, reply to this e-mail, and we will send them without a delivery fee as soon as they are available.
+Kind regards,
+Papercraft Direct
+? Why was the e-mail sent?
+To explain that part of an order is unavailable
+To ask for a payment
+To confirm that an address has been changed recently
+To advertise a new product
+! Les enveloppes dorées sont en rupture de stock.
+? What should Ms. Suzuki do if she still wants the envelopes?
+Answer the e-mail
+Place a new order
+Pay a delivery fee
+Call the store in November
+! « reply to this e-mail ».
+
+# article
+## Quiet carriages prove popular
+Six months after Westline Rail introduced quiet carriages on its longest routes, the company says they are now the first seats to sell out. Phone calls, music, and loud conversations are not allowed in these carriages, which are marked with a green sticker.
+"We expected business travelers to like the idea," said spokesperson Ewan Price. "What surprised us was the number of students. They tell us it is easier to study on our trains than at home."
+Westline will add a second quiet carriage to its trains from January. Ticket prices will not change. However, passengers will have to reserve a seat in advance, which was not necessary before.
+? What surprised the company?
+How many students use the carriages
+How few business travelers use them
+How quickly the stickers were removed
+How much noise passengers make
+! « What surprised us was the number of students ».
+? What will change in January?
+Seat reservations will be required.
+Ticket prices will go up.
+Music will be allowed.
+Some of the longest routes will be shortened.
+! « passengers will have to reserve a seat in advance ».
+? The word "marked" in paragraph 1 is closest in meaning to
+identified
+damaged
+corrected
+noticed
+! Ici, « marked with a green sticker » : signalées par un autocollant.
+
+# memo
+To: Warehouse staff
+From: Dimitri Vance
+Date: August 2
+Subject: Delivery area
+From August 9, trucks will enter through the south gate only. The north gate will be closed for about three weeks while the road surface is repaired.
+Drivers have been told about the change, but some may still arrive at the wrong gate. If this happens, please give them one of the printed maps from the security office.
+Because all trucks will be using one entrance, we expect lines in the early morning. For this reason, two deliveries that normally arrive at 6 A.M. have been moved to the afternoon. An updated delivery schedule is on the notice board.
+? What is the purpose of the memo?
+To describe a temporary change
+To introduce a driver from another company
+To report an accident
+To ask for volunteers
+! Fermeture temporaire du portail nord pendant environ trois semaines.
+? What should employees give to some drivers?
+A map
+A key
+A parking permit
+A new schedule
+! « give them one of the printed maps ».
+? Why were two deliveries moved?
+To avoid delays in the morning
+To give staff a longer break
+To allow repairs to a truck
+To save fuel
+! On s'attend à des files d'attente tôt le matin.
+
+# Web page
+## Tarrow Valley Cooking School
+Our weekend courses take place in a restored farmhouse, forty minutes from the city. Groups are limited to ten, so everyone gets personal attention.
+| Course | Dates | Price
+| Fresh Pasta | May 4–5 | $220
+| Indian Classics | May 18–19 | $240
+| Bread and Pastry | June 1–2 | $210
+| Cooking with Fish | June 15–16 | $260
+The price includes all ingredients, lunch on both days, and a recipe booklet. Accommodation is not included, but we can recommend several guesthouses in the village. If you cancel at least two weeks before the course, we will refund the full price. After that, you may send a friend in your place.
+? What is indicated about the courses?
+The number of participants is small.
+They are held in the city center.
+They are taught in the evening.
+They are only for professionals.
+! « Groups are limited to ten ».
+? What is NOT included in the price?
+A place to stay
+Meals
+Ingredients
+Written recipes
+! « Accommodation is not included ».
+? What can participants do if they cancel one week before a course?
+Let another person attend
+Receive a full refund
+Choose a different date
+Get a discount on another course
+! Moins de deux semaines avant : « you may send a friend in your place ».
+
+# e-mail
+To: Lucas Meyer
+From: Adaeze Nwosu
+Date: February 11
+Subject: Your proposal
+Dear Lucas,
+Thank you for sending your proposal for the staff newsletter. The team enjoyed reading it, and we would like to go ahead with it. —[1]—.
+I have two small suggestions. First, a weekly newsletter may be too much work for one person. Would you consider making it monthly instead? —[2]—. Second, several colleagues said they would love to see a section about our offices abroad. Many of us exchange e-mails with people in Lima and Osaka every day without knowing what they look like. —[3]—.
+Could we meet next week to discuss the details? I am free on Tuesday and Thursday mornings. —[4]—. I would also like to introduce you to Petra Lang, who takes excellent photographs and has offered to help.
+Best wishes,
+Adaeze
+? What is the main purpose of the e-mail?
+To accept an idea
+To apply for a job
+To announce a new office
+To request photographs
+! « we would like to go ahead with it » : la proposition est acceptée.
+? What does Ms. Nwosu suggest about the newsletter?
+It should appear less often.
+It should be shorter.
+It should be printed in color.
+It should be sent to customers.
+! Mensuelle plutôt qu'hebdomadaire.
+? What is suggested about Ms. Lang?
+She is a skilled photographer.
+She works in Osaka.
+She wrote the proposal.
+She is Mr. Meyer's manager.
+! « who takes excellent photographs ».
+?< A short interview in each issue would change that.
+[3]
+! « that » renvoie au fait de ne pas savoir à quoi ressemblent les collègues à l'étranger : position [3].
+
+# article
+## From rooftop to restaurant
+Four years ago, Simone Achterberg had never grown so much as a tomato. Today she runs a farm of 2,000 square meters on top of a parking garage in the center of Rotterdam.
+The idea came to her while she was working as an engineer. She was asked to calculate how much weight the roof could carry, and the answer was a great deal more than cars. She left her job, borrowed money from her brother, and carried the first bags of soil up five floors herself.
+Her vegetables are now served in fourteen restaurants, all less than three kilometers away. She delivers them by cargo bike, usually within two hours of picking them. "Chefs can taste the difference," she says.
+The farm also holds rainwater that would otherwise flood the streets below. For this reason, the city now pays part of her costs. Two other garages have contacted her for advice.
+? What was Ms. Achterberg's previous profession?
+Engineer
+Chef
+Driver
+Farmer
+! « while she was working as an engineer ».
+? The word "carry" in paragraph 2 is closest in meaning to
+support
+transport
+wear
+win
+! Il s'agit du poids que le toit peut supporter.
+? What is indicated about the restaurants?
+They are close to the farm.
+They are owned by one company.
+They collect the vegetables themselves.
+They opened four years ago.
+! « all less than three kilometers away ».
+? Why does the city give money to the farm?
+It helps to prevent flooding.
+It creates parking spaces.
+It trains young engineers.
+It attracts tourists.
+! La ferme retient l'eau de pluie qui inonderait les rues.
+
+# online chat discussion
+Theo Brandt (9:02 A.M.) Good morning, all. The printer needs the final text of the museum guide by noon. Where are we?
+Ifeoma Obi (9:04 A.M.) Chapters 1 to 4 are done. I'm still checking the dates in chapter 5. Two of them don't match the signs in the museum.
+Carlos Rey (9:05 A.M.) The signs are right. The curator corrected them last month.
+Ifeoma Obi (9:06 A.M.) Good to know. That saves me a phone call.
+Theo Brandt (9:08 A.M.) And the map? The old one still shows the café on the ground floor.
+Carlos Rey (9:09 A.M.) I sent the new version to the designer last night. She hasn't replied yet.
+Theo Brandt (9:10 A.M.) She starts at ten. I'd rather not wait.
+Carlos Rey (9:11 A.M.) I have her mobile number. Leave it to me.
+Ifeoma Obi (9:12 A.M.) I'll be finished in half an hour. Shall I send everything directly to the printer?
+Theo Brandt (9:13 A.M.) Send it to me first, please. I want to read it once more.
+? What are the writers working on?
+A publication for a museum
+A sign for a café
+A website for a printer
+A map of a city
+! « the final text of the museum guide ».
+? What problem does Ms. Obi mention?
+Some information is not consistent.
+A chapter is missing.
+A sign has been damaged.
+The guide is too long.
+! Deux dates ne correspondent pas aux panneaux.
+? At 9:11 A.M., what does Mr. Rey most likely mean when he writes, "Leave it to me"?
+He will call the designer.
+He will draw a new map.
+He will visit the café.
+He will send the text to the printer.
+! Il a son numéro de portable : il va s'en charger.
+? What will Ms. Obi probably do next?
+Finish checking a chapter
+Contact the curator
+Meet Mr. Brandt
+Correct some signs
+! « I'll be finished in half an hour » : elle termine le chapitre 5.
+
+# job advertisement
+## Assistant Event Coordinator — Larkspur Events
+We organize conferences and private parties for up to 500 guests. We are looking for an organized and friendly person to join our team of eight.
+Duties include answering client calls, booking venues, and being present at events. You will work two or three Saturdays a month and will receive a weekday off in return.
+Candidates need at least one year of experience in hospitality or events and a driver's license. Knowledge of a second language is an advantage.
+Please send a résumé and a short letter to Tessa Grove at jobs@larkspur-events.example by September 15.
+# e-mail
+To: jobs@larkspur-events.example
+From: Milan Kovac
+Date: September 10
+Subject: Assistant Event Coordinator
+Dear Ms. Grove,
+I would like to apply for the position advertised on your website. For the past two years, I have worked at the reception desk of the Alder Hotel, where I also help prepare the rooms for weddings and business meetings. In fact, I met your team there last June when you organized the Medina wedding, and I was impressed by how calm everyone remained when the power went out.
+I speak Croatian and German in addition to English. I am taking driving lessons, and my test is on September 28. My résumé is attached. I must give my current employer one month's notice, so I could start in early November.
+Sincerely,
+Milan Kovac
+? What is mentioned as part of the job?
+Working on some weekends
+Traveling abroad
+Cooking for guests
+Managing a team of eight
+! « You will work two or three Saturdays a month ».
+? In the advertisement, the word "present" in paragraph 2 is closest in meaning to
+in attendance
+current
+gift
+introduced
+! « being present at events » : être sur place.
+? What requirement does Mr. Kovac currently NOT meet?
+Having a driver's license
+Having worked in hospitality
+Speaking a second language
+Applying before the deadline
+! Il prend encore des leçons ; son examen est le 28 septembre.
+? What is suggested about Larkspur Events?
+It has organized an event at the Alder Hotel.
+It recently moved its offices to the Alder Hotel.
+It has offices in Croatia.
+It only organizes weddings.
+! Mr. Kovac a vu l'équipe à l'hôtel lors du mariage Medina.
+? What does Mr. Kovac say happened last June?
+There was a power failure.
+He started a new job.
+He took a driving test.
+He got married.
+! « when the power went out ».
+
+# schedule
+## Fernhill Community Theater: spring season
+| Play | Dates | Director
+| The Clockmaker | March 7–16 | Ola Berg
+| Summer in Ravenna | April 4–13 | Jin Park
+| A House of Paper | April 25–May 4 | Ola Berg
+| The Last Ferry | May 16–25 | Mara Quist
+Tickets: $18. Members: $12. Performances start at 7:30 P.M. Sunday performances start at 3 P.M.
+# e-mail
+To: Members of Fernhill Community Theater
+From: Philippa Dunn
+Date: March 20
+Subject: News from the theater
+Dear members,
+Thank you to everyone who came to see The Clockmaker. All nine performances were sold out, which has never happened before.
+I have one change to announce. Jin Park has broken his leg and will not be able to direct his play. Mara Quist has kindly agreed to take his place, so she will now direct two plays this season. The dates remain the same.
+We are also looking for volunteers to help paint the scenery for A House of Paper. No experience is needed. We will meet in the workshop every Saturday morning in April, and lunch will be provided. As a thank-you, each volunteer will receive two free tickets.
+Philippa Dunn
+Theater Manager
+? How much do theater members pay for a ticket?
+$12
+$18
+$7.30
+$16
+! « Members: $12 ».
+? What is suggested about The Clockmaker?
+It was more successful than earlier plays.
+It was performed in April.
+It was directed by Ms. Quist and Mr. Park together.
+Its dates were changed.
+! Complet à chaque représentation, « which has never happened before ».
+? What play will Ms. Quist direct in addition to The Last Ferry?
+Summer in Ravenna
+The Clockmaker
+A House of Paper
+A new play in June
+! Elle remplace Jin Park, metteur en scène de Summer in Ravenna.
+? What are volunteers asked to do?
+Paint scenery
+Sell tickets
+Prepare lunch
+Repair the workshop
+! « help paint the scenery ».
+? When does the play that volunteers will help with open?
+On April 25
+On March 7
+On April 4
+On May 16
+! A House of Paper commence le 25 avril.
+
+# Web page
+## Solano Office Chairs
+| Model | Features | Price
+| Basic | Adjustable height | $95
+| Comfort | Adjustable height, armrests | $140
+| Active | Adjustable height, armrests, back support | $210
+| Executive | All of the above, leather | $390
+Orders of ten chairs or more receive a 10 percent discount. Delivery is free within the city. All chairs come with a five-year guarantee.
+# e-mail
+To: sales@solano-chairs.example
+From: Beth Carrigan
+Date: April 6
+Subject: Order inquiry
+Hello,
+I am the office manager at a small accounting firm. We would like to replace our twelve chairs. Several of my colleagues have back problems, so we need a model with proper support, but leather is not necessary.
+Our office is in Marlow, about thirty kilometers outside the city. Could you tell me how much delivery would cost? We would also like to know if you can take away our old chairs.
+Thank you,
+Beth Carrigan
+# e-mail
+To: Beth Carrigan
+From: Omar Reyes
+Date: April 7
+Subject: RE: Order inquiry
+Dear Ms. Carrigan,
+Thank you for your interest. Delivery to Marlow is normally $60, but one of our trucks goes there on April 15 for another customer. If you can accept your order on that day, we will not charge you for delivery.
+We do take old chairs. Those in good condition are repaired and given to local schools, and the rest are recycled. This service costs $5 per chair.
+If you would like to try the model you are interested in before you decide, you are welcome to visit our showroom on Quay Street.
+Best regards,
+Omar Reyes
+? Which model will Ms. Carrigan most likely order?
+Active
+Basic
+Comfort
+Executive
+! Soutien du dos nécessaire, mais pas de cuir : « Active ».
+? What is suggested about Ms. Carrigan's order?
+It qualifies for a discount.
+It will take five years to pay.
+It is her second order.
+It is too large for one truck.
+! Douze chaises : au-delà de dix, remise de 10 %.
+? What does Ms. Carrigan ask about?
+The removal of old furniture
+The color of the chairs
+The length of the guarantee
+The opening hours of a showroom
+! « if you can take away our old chairs ».
+? How can Ms. Carrigan avoid a delivery fee?
+By accepting delivery on a certain day
+By ordering more chairs
+By visiting the showroom
+By paying in advance
+! Livraison gratuite si elle accepte la date du 15 avril.
+? According to Mr. Reyes, what happens to some of the old chairs?
+They are donated to schools.
+They are sold in the showroom.
+They are returned to the factory.
+They are rented to other offices.
+! « repaired and given to local schools ».
+
+# notice
+## Harbor Street closure
+Harbor Street will be closed to cars from June 10 to June 28 while new trees are planted and the sidewalks are made wider. Shops will stay open, and pedestrians will be able to reach them at all times. Deliveries can be made before 8 A.M. For questions, contact Nils Aakre at the city's Department of Streets.
+# e-mail
+To: Nils Aakre
+From: Yasmin Daher
+Date: May 27
+Subject: Harbor Street
+Dear Mr. Aakre,
+I own Daher Flowers at 16 Harbor Street. I fully support the plan, but I am worried about one thing. My flowers come from the auction in Lindau, and the truck cannot get here before 9:30 A.M. Without fresh flowers, I would have to close for almost three weeks, and June is the busiest month of the year because of weddings.
+Is there any way to make an exception? The truck needs only ten minutes to unload.
+Yasmin Daher
+# e-mail
+To: Yasmin Daher
+From: Nils Aakre
+Date: May 29
+Subject: RE: Harbor Street
+Dear Ms. Daher,
+Thank you for writing. You are not the only one with this problem. The fish shop at number 22 has a similar one. We cannot allow trucks into the street during working hours for safety reasons. However, we will reserve a space for you both at the corner of Mill Lane, about fifty meters from your door, between 9 and 10 A.M. each day. The workers will help carry your boxes if they are heavy.
+I would also like to ask you something. We have not yet chosen the flowers that will grow under the new trees. As an expert, would you be willing to advise us? We would of course pay for your time.
+Nils Aakre
+? Why will Harbor Street be closed?
+To carry out improvements
+To hold a flower market
+To repair a water pipe
+To build new shops
+! Plantation d'arbres et trottoirs élargis.
+? What is Ms. Daher's problem?
+Her deliveries arrive too late in the morning.
+Her customers cannot find parking.
+Her shop is too small to store flowers for weddings.
+Her truck has broken down.
+! Livraisons possibles avant 8 h, or son camion arrive à 9 h 30.
+? What is suggested about the shop at 22 Harbor Street?
+It will also use the space on Mill Lane.
+It will be closed for the whole month of June.
+It belongs to Ms. Daher.
+It sells flowers.
+! « we will reserve a space for you both ».
+? In the second e-mail, the word "reserve" in paragraph 1 is closest in meaning to
+set aside
+hold back
+order
+delay
+! Mettre de côté un emplacement pour eux.
+? What does Mr. Aakre ask Ms. Daher to do?
+Give professional advice
+Carry some boxes
+Choose some trees
+Pay a fee
+! « would you be willing to advise us? »
+
+# e-mail
+To: All department heads
+From: Ingrid Solberg, Human Resources
+Date: November 4
+Subject: Training courses
+Dear colleagues,
+The following courses will be offered in January. Each department may send up to three people to each course.
+| Course | Trainer | Date
+| Handling Complaints | R. Osei | January 12
+| Basic Accounting | M. Laurent | January 14
+| Giving Feedback | R. Osei | January 20
+| Project Planning | S. Imai | January 26
+Please send me the names of participants by November 25. Courses with fewer than eight participants will be canceled.
+Ingrid Solberg
+# e-mail
+To: Ingrid Solberg
+From: George Attwell
+Date: November 18
+Subject: RE: Training courses
+Hi Ingrid,
+Here are the names from the customer service department. Lily Tran, Owen Marsh, and Ada Bright would like to attend Handling Complaints. I would like to take Giving Feedback myself because I have my first team reviews in February.
+I have a question, too. Ben Foley would like to join the other three. I know that makes four people, but he started last month and would benefit the most.
+George
+# e-mail
+To: George Attwell
+From: Ingrid Solberg
+Date: November 26
+Subject: RE: RE: Training courses
+Hi George,
+Good news for Ben. The sales department is sending only one person, so there is room for him.
+I am afraid the course you chose for yourself had only five participants. However, the trainer has written an excellent book on the subject, and we have a copy in our office. You are welcome to borrow it. She also told me that she will teach the same course at our Bergen branch in January. If your budget allows it, you could attend it there.
+Ingrid
+? What information are department heads asked to provide?
+Names of participants
+Names of trainers
+Dates of vacations
+Costs of courses
+! « Please send me the names of participants ».
+? On what date will Ms. Tran attend a course?
+January 12
+January 14
+January 20
+January 26
+! Elle suit Handling Complaints, le 12 janvier.
+? What rule does Mr. Attwell ask Ms. Solberg to relax?
+The limit on participants per department
+The deadline for registration
+The minimum age of the people taking part
+The length of a course
+! Maximum trois personnes par service, or il en propose quatre.
+? What is suggested about the Giving Feedback course?
+It has been canceled.
+It has been moved to February.
+It is fully booked.
+It will be taught by Ms. Solberg.
+! Moins de huit participants : le cours est annulé, il n'y avait que cinq inscrits.
+? Who wrote the book Ms. Solberg mentions?
+R. Osei
+M. Laurent
+S. Imai
+G. Attwell
+! L'auteur est la formatrice de Giving Feedback : R. Osei.
